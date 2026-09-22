@@ -1,0 +1,250 @@
+# Anonymis
+
+MVP d'anonymisation locale : une extension Chrome/Edge remplace les informations
+détectées dans un champ, après un clic explicite. Aucun formulaire n'est envoyé.
+Sans cloud d'analyse, base de données, entraînement ou stockage des textes.
+
+## Structure
+
+```text
+backend/app/         API FastAPI, regex, NER, fusion et remplacement
+backend/tests/       tests indépendants du téléchargement du modèle
+extension/           extension Manifest V3 sans framework
+samples/             phrases fictives et page de démonstration
+```
+
+## Installation — Windows PowerShell
+
+Prérequis : Python 3.11+ 64 bits, Chrome ou Edge, Internet pour l'installation
+et le téléchargement initial du modèle. Plusieurs centaines de Mo de disque
+sont nécessaires pour PyTorch, le modèle et leurs dépendances. Le CPU suffit.
+Node.js est facultatif, utilisé uniquement pour vérifier le JavaScript.
+
+### État vérifié dans ce workspace
+
+- Python 3.14.6 : 51 tests backend réussis, sans télécharger le modèle.
+- Extension : 6 tests Node réussis ; syntaxe des trois scripts et manifest vérifiés.
+- Véritable serveur Uvicorn : `/health` et anonymisation HTTP vérifiés en mode regex.
+- Dépendances principales installées dans `.venv` ; `pip check` réussi.
+- SentencePiece et Protobuf installés après autorisation ; modèle NER téléchargé
+  et comparaison locale exécutée avec `HF_HUB_OFFLINE=1`, seuil 0,70.
+  Voir le [bilan de comparaison](docs/comparaison-ner.md) : plusieurs données
+  restent visibles malgré le NER.
+- Le parcours regex de l'extension a été testé par l'utilisateur ; le parcours
+  navigateur avec NER reste à essayer.
+
+Pour tester le NER dans l'extension, arrêter le backend existant, définir
+`$env:ANONYMIS_NER_ENABLED = "true"` dans le terminal puis suivre la commande
+de démarrage hors ligne ci-dessous. Aucune modification des regex n'a été faite
+pour la comparaison.
+
+Depuis le dossier `anonymis/` :
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r backend\requirements.txt
+```
+
+Si PowerShell refuse l'activation, utiliser directement
+`.venv\Scripts\python.exe` à la place de `python` dans les commandes suivantes.
+Cela évite de changer la politique d'exécution.
+
+### Premier démarrage : télécharger le modèle
+
+Le téléchargement est explicite. Aucun texte utilisateur n'est transmis pour cela.
+Les fichiers du modèle sont conservés dans le cache Hugging Face du compte Windows.
+
+Téléchargement seul, sans laisser un serveur ouvert :
+
+```powershell
+python backend\scripts\download_model.py
+```
+
+Ou téléchargement au premier démarrage de l'API :
+
+```powershell
+$env:ANONYMIS_ALLOW_DOWNLOAD = "true"
+$env:HF_HUB_DISABLE_TELEMETRY = "1"
+python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Attendre `Application startup complete`. Le téléchargement peut prendre plusieurs
+minutes. Arrêter ensuite avec Ctrl+C. Les exécutions suivantes utilisent uniquement
+le cache local ; aucun accès distant n'est nécessaire pour l'analyse :
+
+```powershell
+$env:ANONYMIS_ALLOW_DOWNLOAD = "false"
+$env:HF_HUB_OFFLINE = "1"
+python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Pour télécharger ultérieurement un autre modèle, remettre `HF_HUB_OFFLINE` à `0`
+et `ANONYMIS_ALLOW_DOWNLOAD` à `true`. Le modèle choisi doit fournir un tokenizer
+rapide, des poids safetensors et des catégories compatibles avec le détecteur.
+
+### Démarrage sans modèle, pour vérifier les regex
+
+```powershell
+$env:ANONYMIS_NER_ENABLED = "false"
+python -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+Dans ce mode, les noms, organisations et lieux ne sont pas reconnus par NER.
+Pour réactiver : `$env:ANONYMIS_NER_ENABLED = "true"`, puis redémarrer.
+Si l'installation de PyTorch est bloquée, le parcours regex/tests fonctionne avec :
+
+```powershell
+python -m pip install fastapi uvicorn pydantic pytest
+python -m pytest backend\tests -v
+```
+
+### Configuration
+
+| Variable | Défaut | Rôle |
+|---|---|---|
+| `ANONYMIS_MODEL` | `cmarkea/distilcamembert-base-ner` | modèle NER |
+| `ANONYMIS_MIN_SCORE` | `0.70` | confiance minimale entre 0 et 1 |
+| `ANONYMIS_NER_ENABLED` | `true` | activer le NER |
+| `ANONYMIS_ALLOW_DOWNLOAD` | `false` | autoriser le téléchargement initial |
+| `ANONYMIS_DEMO_MODE` | `true` | renvoyer `original_text` et `value` |
+
+En dehors d'une démonstration, définir `ANONYMIS_DEMO_MODE=false` pour retirer
+les valeurs originales des réponses. Le moteur ne conserve jamais la table de
+correspondance entre deux requêtes. Des portions non détectées peuvent néanmoins
+rester dans `anonymized_text`.
+
+## Installer l'extension
+
+1. Ouvrir `chrome://extensions` ou `edge://extensions`.
+2. Activer le **Mode développeur**.
+3. Choisir **Charger l'extension non empaquetée** et sélectionner `extension/`.
+4. Épingler Anonymis puis ouvrir son popup et cliquer **Tester la connexion**.
+5. Recharger les pages déjà ouvertes après l'installation ou une modification.
+
+L'extension autorise seulement l'API `http://127.0.0.1:8000/*` pour les appels
+réseau. Son script de contenu fonctionne sur les pages HTTP/HTTPS pour couvrir
+les formulaires web. Aucun accès à `chrome.storage`, aux cookies ou à l'historique.
+Le service worker effectue l'appel local ; la page n'a pas à contourner CORS.
+Chrome peut demander une autorisation d'accès au réseau local : l'autoriser pour
+le moteur local si cette demande apparaît.
+
+## Démonstration complète
+
+1. Démarrer l'API avec NER activé et le modèle disponible.
+2. Dans un second terminal, servir la page de démonstration :
+
+```powershell
+python -m http.server 8080 --bind 127.0.0.1 --directory samples
+```
+
+3. Ouvrir `http://127.0.0.1:8080/demo.html`.
+4. Cliquer dans le textarea et saisir cette phrase synthétique :
+
+```text
+Bonjour, je suis Emmanuel Ahiabor. Mon numéro est +228 92 34 56 78 et mon email est emmanuel@example.com.
+```
+
+5. Cliquer sur **Anonymiser**. L'email et le téléphone deviennent `[EMAIL_1]` et
+`[TELEPHONE_1]`. Le nom devient `[PERSONNE_1]` si le modèle le reconnaît au seuil
+choisi ; la détection NER est probabiliste. Le nombre de remplacements s'affiche.
+6. Tester également le champ texte et l'éditeur contenteditable. Le champ mot
+de passe est ignoré. Vérifier que les compteurs `input` et `change` augmentent.
+7. Ouvrir `http://127.0.0.1:8000/docs`, puis **Try it out** sur
+`POST /api/detect` ou `POST /api/anonymize`. Utiliser `{"text": "..."}`.
+8. Vérifier `/health` : `status=ok`, `model_loaded=true`, `ner_enabled=true`.
+
+La documentation interactive FastAPI charge ses ressources Swagger depuis un
+CDN : elle peut nécessiter Internet. L'API et l'extension restent autonomes.
+Alternative entièrement locale à Swagger, depuis PowerShell :
+
+```powershell
+$body = @{ text = "Contact test@example.com, +228 92 34 56 78." } | ConvertTo-Json
+Invoke-RestMethod http://127.0.0.1:8000/api/anonymize -Method Post -ContentType "application/json; charset=utf-8" -Body ([System.Text.Encoding]::UTF8.GetBytes($body))
+```
+
+`samples/test_cases.json` propose au moins quinze phrases fabriquées, dont des
+contrôles sans données sensibles. Les numéros sont synthétiques, sans garantie
+qu'ils ne correspondent à aucun abonné : ne pas les appeler.
+
+## API et algorithmes
+
+- `GET /health` : disponibilité, état réel du modèle, mode NER.
+- `POST /api/detect` : entités sans modification du texte.
+- `POST /api/anonymize` : texte remplacé et entités avec pseudonymes.
+
+**Regex** : reconnaissent des formats structurés (email, téléphone, IPv4, URL,
+IBAN, carte potentielle) et des libellés explicites (naissance, CNI, passeport,
+numéro de compte). Les préfixes locaux 2/7/9 limitent les candidats togolais.
+
+**NER** : modèle français sur CPU, chargé une seule fois au démarrage. Agrégation
+`simple` des tokens, normalisation PER/PERSON, ORG, LOC/LOCATION et MISC.
+Des fenêtres avec recouvrement de 64 tokens couvrent les textes longs.
+
+**Fusion** : regex avant NER ; formats structurés englobants avant séquences
+numériques ; puis longueur, confiance et ordre déterministe. Les chevauchements
+et doublons sont supprimés. Les positions sont des indices Unicode Python,
+`start` inclus et `end` exclus, pas des indices UTF-16 JavaScript.
+
+**Remplacement** : indépendant de la détection, de droite à gauche. Compteurs par
+type et par requête. Une valeur identique reçoit le même pseudonyme. Les espaces
+et tirets des téléphones/cartes/IBAN sont ignorés pour comparer ces valeurs ; les
+autres valeurs sont comparées après normalisation Unicode NFC. Ni réécriture ni
+normalisation du texte environnant.
+
+## Tests et vérifications
+
+```powershell
+python -m pytest backend\tests -v
+python backend\scripts\smoke_check.py
+python backend\scripts\smoke_check.py --ner
+node --check extension\background.js
+node --check extension\content.js
+node --check extension\popup.js
+node --test extension\tests\background.test.cjs
+python -m json.tool extension\manifest.json
+```
+
+Les tests du backend désactivent ou simulent le NER : aucun téléchargement.
+Ils vérifient chaque famille regex, la fusion, les accents, la ponctuation,
+la réutilisation des pseudonymes, les erreurs et le parcours API avec un faux NER.
+Les tests JavaScript utilisent uniquement les modules de test fournis par Node.
+La vérification manuelle de la page de démonstration reste nécessaire pour le DOM
+du navigateur et les éditeurs de chaque site.
+`smoke_check.py` lance temporairement Uvicorn sur un port local libre et vérifie
+un véritable échange HTTP, puis arrête le serveur. L'option `--ner` exige le vrai
+modèle déjà en cache et interdit le téléchargement pendant la vérification.
+
+## Limites et sécurité du prototype
+
+- Anonymis est une aide manuelle. Aucun blocage d'envoi : il faut cliquer et relire.
+- Faux positifs et faux négatifs possibles, notamment les noms africains moins
+  présents dans l'entraînement. Aucun score ne garantit l'absence de données.
+- Les cartes/IBAN sont des candidats de format : pas de validation Luhn ou
+  bancaire. La date explicite est un format, pas une validation de calendrier.
+  Les IBAN de pays non répertoriés sont reconnus de façon heuristique.
+- Les pseudonymes constituent une pseudonymisation du texte, pas une garantie
+  juridique ou statistique d'anonymat. Le contexte peut identifier une personne.
+- L'extension couvre textarea, input text et contenteditable classiques. Les
+  éditeurs complexes peuvent rétablir leur état ; les iframes et shadow DOM ne
+  sont pas couverts. Le formatage riche du contenteditable est aplati en texte.
+  Compatibilité avec chaque version de ChatGPT/Claude/Gemini/Copilot à vérifier.
+- Le texte existe déjà dans la page avant le clic : le site peut l'avoir lu ou
+  enregistré. L'extension ne protège pas d'un site malveillant ou d'un keylogger.
+- Un texte modifié pendant l'analyse n'est pas écrasé. Aucun mot de passe n'est
+  traité ; les champs vides, masqués et non éditables sont ignorés.
+- API liée à `127.0.0.1`, CORS limité aux origines localhost et extensions
+  Chromium. Les origines web externes sont aussi refusées côté serveur, et les
+  POST exigent JSON. Les hôtes sont vérifiés pour limiter le DNS rebinding.
+- Pas d'authentification pour ce MVP : les autres processus locaux et extensions
+  restent dans le périmètre de confiance. Ne pas exposer avec un tunnel ou sur LAN.
+  CORS n'est pas une authentification. Pas de quotas ni limitation de débit.
+- Maximum 20 000 caractères et 256 000 octets pour le corps HTTP. Aucune donnée
+  utilisateur dans les logs applicatifs, la console ou un stockage persistant.
+  Les logs d'accès sont désactivés dans les commandes conseillées.
+
+Références techniques : [modèle](https://huggingface.co/cmarkea/distilcamembert-base-ner),
+[pipelines Transformers](https://huggingface.co/docs/transformers/main_classes/pipelines),
+[appels réseau des extensions](https://developer.chrome.com/docs/extensions/develop/concepts/network-requests).
+#   A N O N Y M I S  
+ 

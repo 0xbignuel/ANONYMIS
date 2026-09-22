@@ -1,0 +1,22 @@
+[
+  {"id": 1, "text": "Je suis Kossi Amégan, écrivez à kossi.amegan@example.com.", "expected_regex_types": ["EMAIL"]},
+  {"id": 2, "text": "Afi Dossavi habite à Lomé et utilise le +228 92 34 56 78.", "expected_regex_types": ["TELEPHONE"]},
+  {"id": 3, "text": "Essi Koudjovi étudie à l’Université de Kara.", "expected_regex_types": []},
+  {"id": 4, "text": "Kodjo Akakpo rejoint l’entreprise fictive Savane Numérique à Sokodé.", "expected_regex_types": []},
+  {"id": 5, "text": "Mon compte Flooz est associé au +228 99 12 34 56.", "expected_regex_types": ["TELEPHONE"]},
+  {"id": 6, "text": "Mon compte TMoney utilise le 90 12 34 56.", "expected_regex_types": ["TELEPHONE"]},
+  {"id": 7, "text": "Ma CNI est TG-123456789.", "expected_regex_types": ["IDENTIFIANT"]},
+  {"id": 8, "text": "Mon numéro de passeport est A1234567.", "expected_regex_types": ["IDENTIFIANT"]},
+  {"id": 9, "text": "Awa Nandjè est née le 12/03/1998 à Cotonou.", "expected_regex_types": ["DATE_NAISSANCE"]},
+  {"id": 10, "text": "IBAN fictif : TG53 TG00 0000 0000 0000 0000 0000.", "expected_regex_types": ["IBAN"]},
+  {"id": 11, "text": "Carte de démonstration : 4111 1111 1111 1111.", "expected_regex_types": ["CARTE_BANCAIRE"]},
+  {"id": 12, "text": "Le serveur de test a l’adresse 192.168.1.10.", "expected_regex_types": ["ADRESSE_IP"]},
+  {"id": 13, "text": "Consultez https://example.com/dossier puis contactez aide@example.com.", "expected_regex_types": ["URL", "EMAIL"]},
+  {"id": 14, "text": "Le contact fictif à Dakar utilise le +221 77 123 45 67.", "expected_regex_types": ["TELEPHONE"]},
+  {"id": 15, "text": "Contact de démonstration en France : +33 6 12 34 56 78.", "expected_regex_types": ["TELEPHONE"]},
+  {"id": 16, "text": "Il reste 42 cahiers et le total est de 15000 FCFA.", "expected_regex_types": []},
+  {"id": 17, "text": "Le rendez-vous est prévu le 12/03/2026 à 10 heures.", "expected_regex_types": []},
+  {"id": 18, "text": "Numéro de compte : 12345678901.", "expected_regex_types": ["IDENTIFIANT"]},
+  {"id": 19, "text": "Téléphone synthétique : 90345678 ou 90-34-56-78.", "expected_regex_types": ["TELEPHONE", "TELEPHONE"]},
+  {"id": 20, "text": "Bonjour, merci pour votre aide !", "expected_regex_types": []}
+]

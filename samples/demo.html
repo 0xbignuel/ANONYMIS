@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anonymis — démonstration locale</title>
+  <style>
+    body { max-width: 800px; margin: 48px auto; padding: 0 24px; font: 17px/1.6 system-ui; color: #173530; background: #f5faf8; }
+    h1 { margin-bottom: 0; } label { display: block; margin-top: 24px; font-weight: 600; }
+    textarea, input, [contenteditable] { box-sizing: border-box; width: 100%; padding: 16px; font: inherit; border: 1px solid #b7cec5; border-radius: 10px; background: white; }
+    textarea { min-height: 150px; } [contenteditable] { min-height: 100px; }
+    output { display: block; margin-top: 24px; } small { color: #49665c; }
+  </style>
+</head>
+<body>
+  <h1>Anonymis · démonstration</h1>
+  <p>Clique dans un champ puis sur <strong>Anonymiser</strong>. Données synthétiques uniquement.</p>
+  <label for="message">Textarea</label>
+  <textarea id="message">Bonjour, je suis Emmanuel Ahiabor. Mon numéro est +228 92 34 56 78 et mon email est emmanuel@example.com.</textarea>
+  <label for="contact">Champ texte</label>
+  <input id="contact" type="text" value="Contact : test@example.com, 90 12 34 56.">
+  <label id="editor-label">Éditeur contenteditable</label>
+  <div contenteditable="true" role="textbox" aria-labelledby="editor-label" aria-multiline="true">Écris à afi@example.com.<br>Mon passeport est A1234567.</div>
+  <label for="password">Mot de passe — doit être ignoré</label>
+  <input id="password" type="password" value="faux-secret">
+  <input type="hidden" value="ignoré">
+  <output id="events" aria-live="polite">Événements : input 0 · change 0</output>
+  <small>Aucune soumission de formulaire ni requête réseau dans cette page.</small>
+  <script>
+    const counts = { input: 0, change: 0 };
+    for (const name of Object.keys(counts)) {
+      document.addEventListener(name, () => {
+        counts[name]++;
+        document.querySelector('#events').textContent = `Événements : input ${counts.input} · change ${counts.change}`;
+      });
+    }
+  </script>
+</body>
+</html>
