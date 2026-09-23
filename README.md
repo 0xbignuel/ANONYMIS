@@ -22,7 +22,7 @@ Node.js est facultatif, utilisé uniquement pour vérifier le JavaScript.
 
 ### État vérifié dans ce workspace
 
-- Python 3.14.6 : 51 tests backend réussis, sans télécharger le modèle.
+- Python 3.14.6 : 68 tests backend réussis, sans télécharger le modèle.
 - Extension : 6 tests Node réussis ; syntaxe des trois scripts et manifest vérifiés.
 - Véritable serveur Uvicorn : `/health` et anonymisation HTTP vérifiés en mode regex.
 - Dépendances principales installées dans `.venv` ; `pip check` réussi.
@@ -35,8 +35,7 @@ Node.js est facultatif, utilisé uniquement pour vérifier le JavaScript.
 
 Pour tester le NER dans l'extension, arrêter le backend existant, définir
 `$env:ANONYMIS_NER_ENABLED = "true"` dans le terminal puis suivre la commande
-de démarrage hors ligne ci-dessous. Aucune modification des regex n'a été faite
-pour la comparaison.
+de démarrage hors ligne ci-dessous.
 
 Depuis le dossier `anonymis/` :
 
@@ -173,9 +172,21 @@ qu'ils ne correspondent à aucun abonné : ne pas les appeler.
 - `POST /api/detect` : entités sans modification du texte.
 - `POST /api/anonymize` : texte remplacé et entités avec pseudonymes.
 
-**Regex** : reconnaissent des formats structurés (email, téléphone, IPv4, URL,
-IBAN, carte potentielle) et des libellés explicites (naissance, CNI, passeport,
-numéro de compte). Les préfixes locaux 2/7/9 limitent les candidats togolais.
+**Regex** : reconnaissent les formats structurés et catégories suivantes :
+
+- coordonnées : `EMAIL`, `TELEPHONE`, `URL`, `ADRESSE_IP` ;
+- identité : `DATE_NAISSANCE`, `NUMERO_CNI`, `NUMERO_PASSEPORT`,
+  `NUMERO_PERMIS`, `NUMERO_SECURITE_SOCIALE` ;
+- banque : `IBAN`, `BIC`, `CARTE_BANCAIRE`, `NUMERO_COMPTE` ;
+- secrets et identifiants techniques : `CLE_API`, `TOKEN_SECRET`, `UUID`,
+  `ADRESSE_MAC`, `IDENTIFIANT_UTILISATEUR` ;
+- autres références : `PLAQUE_IMMATRICULATION`, `CODE_POSTAL`,
+  `DATE_EXPIRATION`, `IDENTIFIANT`.
+
+Les formats ambigus exigent un libellé explicite, par exemple `passeport`,
+`permis`, `BIC`, `clé API` ou `code postal`. Les clés possédant un préfixe connu,
+les UUID et les adresses MAC peuvent être détectés directement. Les préfixes
+locaux 2/7/9 limitent les candidats téléphoniques togolais.
 
 **NER** : modèle français sur CPU, chargé une seule fois au démarrage. Agrégation
 `simple` des tokens, normalisation PER/PERSON, ORG, LOC/LOCATION et MISC.
@@ -220,9 +231,11 @@ modèle déjà en cache et interdit le téléchargement pendant la vérification
 - Anonymis est une aide manuelle. Aucun blocage d'envoi : il faut cliquer et relire.
 - Faux positifs et faux négatifs possibles, notamment les noms africains moins
   présents dans l'entraînement. Aucun score ne garantit l'absence de données.
-- Les cartes/IBAN sont des candidats de format : pas de validation Luhn ou
-  bancaire. La date explicite est un format, pas une validation de calendrier.
-  Les IBAN de pays non répertoriés sont reconnus de façon heuristique.
+- Les cartes sont validées avec l'algorithme de Luhn. Cela réduit les faux
+  positifs sans garantir que la carte existe. Les IBAN restent des candidats de
+  format sans validation bancaire complète ; ceux des pays non répertoriés sont
+  reconnus de façon heuristique. Les dates explicites ne sont pas validées comme
+  dates de calendrier.
 - Les pseudonymes constituent une pseudonymisation du texte, pas une garantie
   juridique ou statistique d'anonymat. Le contexte peut identifier une personne.
 - L'extension couvre textarea, input text et contenteditable classiques. Les
@@ -246,5 +259,3 @@ modèle déjà en cache et interdit le téléchargement pendant la vérification
 Références techniques : [modèle](https://huggingface.co/cmarkea/distilcamembert-base-ner),
 [pipelines Transformers](https://huggingface.co/docs/transformers/main_classes/pipelines),
 [appels réseau des extensions](https://developer.chrome.com/docs/extensions/develop/concepts/network-requests).
-#   A N O N Y M I S  
- 

@@ -1,8 +1,15 @@
 from app.models.schemas import Entity
 
 # Les formats englobants/explicites priment sur les séquences numériques.
-PRIORITY = {"URL": 6, "EMAIL": 5, "IBAN": 4, "IDENTIFIANT": 4,
-            "DATE_NAISSANCE": 4, "ADRESSE_IP": 3, "CARTE_BANCAIRE": 2, "TELEPHONE": 1}
+PRIORITY = {
+    "URL": 10, "EMAIL": 10, "CLE_API": 9, "TOKEN_SECRET": 9,
+    "IBAN": 8, "BIC": 8, "UUID": 8, "NUMERO_PASSEPORT": 8,
+    "NUMERO_PERMIS": 8, "NUMERO_CNI": 8, "NUMERO_SECURITE_SOCIALE": 8,
+    "NUMERO_COMPTE": 8, "IDENTIFIANT_UTILISATEUR": 8,
+    "DATE_NAISSANCE": 7, "DATE_EXPIRATION": 7, "ADRESSE_MAC": 7,
+    "PLAQUE_IMMATRICULATION": 7, "CODE_POSTAL": 6, "IDENTIFIANT": 5,
+    "ADRESSE_IP": 4, "CARTE_BANCAIRE": 3, "TELEPHONE": 2,
+}
 
 
 def merge_entities(entities: list[Entity]) -> list[Entity]:

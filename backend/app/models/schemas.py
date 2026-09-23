@@ -4,7 +4,11 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 EntityType = Literal["PERSONNE", "ORGANISATION", "LIEU", "AUTRE", "EMAIL",
                      "TELEPHONE", "ADRESSE_IP", "URL", "CARTE_BANCAIRE",
-                     "IBAN", "DATE_NAISSANCE", "IDENTIFIANT"]
+                     "IBAN", "BIC", "DATE_NAISSANCE", "DATE_EXPIRATION",
+                     "CLE_API", "TOKEN_SECRET", "UUID", "NUMERO_PASSEPORT",
+                     "NUMERO_PERMIS", "NUMERO_CNI", "NUMERO_SECURITE_SOCIALE",
+                     "NUMERO_COMPTE", "IDENTIFIANT_UTILISATEUR", "ADRESSE_MAC",
+                     "PLAQUE_IMMATRICULATION", "CODE_POSTAL", "IDENTIFIANT"]
 
 
 class TextRequest(BaseModel):
