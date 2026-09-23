@@ -22,7 +22,7 @@ Node.js est facultatif, utilisé uniquement pour vérifier le JavaScript.
 
 ### État vérifié dans ce workspace
 
-- Python 3.14.6 : 68 tests backend réussis, sans télécharger le modèle.
+- Python 3.14.6 : 75 tests backend réussis, sans télécharger le modèle.
 - Extension : 6 tests Node réussis ; syntaxe des trois scripts et manifest vérifiés.
 - Véritable serveur Uvicorn : `/health` et anonymisation HTTP vérifiés en mode regex.
 - Dépendances principales installées dans `.venv` ; `pip check` réussi.
@@ -121,6 +121,20 @@ rester dans `anonymized_text`.
 4. Épingler Anonymis puis ouvrir son popup et cliquer **Tester la connexion**.
 5. Recharger les pages déjà ouvertes après l'installation ou une modification.
 
+### Anonymiser un fichier depuis l'extension
+
+1. Démarrer le backend local.
+2. Ouvrir le popup Anonymis depuis la barre d'extensions.
+3. Dans **Anonymiser un fichier**, choisir ou déposer un `.docx` ou `.pdf`.
+4. Cliquer sur **Anonymiser et télécharger**.
+5. Ouvrir la copie `_anonymise.docx` ou `_anonymise.pdf`, la relire puis la
+   sélectionner sur le site destinataire.
+
+Le navigateur ne remplace jamais silencieusement le fichier choisi dans un
+formulaire : il télécharge une nouvelle copie que l'utilisateur doit contrôler.
+Le fichier est envoyé uniquement à `127.0.0.1`, traité en mémoire et n'est pas
+conservé par le backend. La taille maximale est de 10 Mo.
+
 L'extension autorise seulement l'API `http://127.0.0.1:8000/*` pour les appels
 réseau. Son script de contenu fonctionne sur les pages HTTP/HTTPS pour couvrir
 les formulaires web. Aucun accès à `chrome.storage`, aux cookies ou à l'historique.
@@ -171,6 +185,8 @@ qu'ils ne correspondent à aucun abonné : ne pas les appeler.
 - `GET /health` : disponibilité, état réel du modèle, mode NER.
 - `POST /api/detect` : entités sans modification du texte.
 - `POST /api/anonymize` : texte remplacé et entités avec pseudonymes.
+- `POST /api/files/anonymize` : fichier multipart `.docx` ou `.pdf`, puis copie
+  anonymisée renvoyée en téléchargement.
 
 **Regex** : reconnaissent les formats structurés et catégories suivantes :
 
@@ -202,6 +218,16 @@ type et par requête. Une valeur identique reçoit le même pseudonyme. Les espa
 et tirets des téléphones/cartes/IBAN sont ignorés pour comparer ces valeurs ; les
 autres valeurs sont comparées après normalisation Unicode NFC. Ni réécriture ni
 normalisation du texte environnant.
+
+**Fichiers Word** : analyse des paragraphes, tableaux, en-têtes, pieds de page,
+notes de bas de page et notes de fin. Les métadonnées personnelles, commentaires,
+identifiants de révision et relations externes sont retirés. Les macros et objets
+incorporés sont refusés. Le texte présent dans une image n'est pas analysé.
+
+**Fichiers PDF** : traitement des PDF possédant une couche texte, redaction réelle
+du contenu détecté, insertion des pseudonymes et suppression des métadonnées,
+scripts, pièces jointes et contenus masqués. Les PDF chiffrés sont refusés. Un PDF
+entièrement scanné nécessite un futur module OCR.
 
 ## Tests et vérifications
 
@@ -255,6 +281,17 @@ modèle déjà en cache et interdit le téléchargement pendant la vérification
 - Maximum 20 000 caractères et 256 000 octets pour le corps HTTP. Aucune donnée
   utilisateur dans les logs applicatifs, la console ou un stockage persistant.
   Les logs d'accès sont désactivés dans les commandes conseillées.
+- Les fichiers sont limités à 10 Mo. Une archive DOCX anormalement compressée,
+  contenant des macros ou des objets incorporés est refusée. Les images présentes
+  dans Word ou PDF peuvent contenir du texte non détecté sans OCR.
+
+### Dépendances et licence PDF
+
+- `python-docx` et `python-multipart` gèrent les documents Word et les imports HTTP.
+- `pdfplumber` participe à l'outillage PDF local.
+- `PyMuPDF` réalise la redaction PDF. Cette dépendance est distribuée sous licence
+  AGPL ou licence commerciale : vérifier sa compatibilité avant toute distribution
+  du produit en dehors de ce prototype local.
 
 Références techniques : [modèle](https://huggingface.co/cmarkea/distilcamembert-base-ner),
 [pipelines Transformers](https://huggingface.co/docs/transformers/main_classes/pipelines),

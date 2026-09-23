@@ -36,6 +36,24 @@
         <span id="check-label">Tester la connexion</span>
       </button>
     </section>
+    <section class="file-tool" aria-labelledby="file-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WORD OU PDF</p>
+          <h3 id="file-title">Anonymiser un fichier</h3>
+        </div>
+        <span class="file-limit">10 Mo max.</span>
+      </div>
+      <input id="file-input" class="visually-hidden" type="file" accept=".docx,.pdf">
+      <label class="drop-zone" id="drop-zone" for="file-input" tabindex="0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M9.5 14h5M12 11.5v5"/></svg>
+        <span><strong id="file-name">Choisir un fichier</strong><small id="file-detail">DOCX ou PDF avec couche texte</small></span>
+      </label>
+      <button id="anonymize-file" class="secondary-button" type="button" disabled>
+        <span id="file-button-label">Anonymiser et télécharger</span>
+      </button>
+      <p id="file-status" class="file-status" role="status" aria-live="polite"></p>
+    </section>
     <section class="how-to" aria-labelledby="how-title">
       <h3 id="how-title">Un geste simple.</h3>
       <ol>
@@ -45,7 +63,7 @@
       </ol>
     </section>
     <footer>
-      <p class="privacy-note"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="9" width="10" height="8" rx="2"/><path d="M7 9V6a3 3 0 0 1 6 0v3m-3 3v2"/></svg>Aucun texte stocké. Aucun envoi automatique.</p>
+      <p class="privacy-note"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="9" width="10" height="8" rx="2"/><path d="M7 9V6a3 3 0 0 1 6 0v3m-3 3v2"/></svg>Aucun texte ou fichier stocké.</p>
       <div class="endpoint"><span>API LOCALE</span><span>http://127.0.0.1:8000</span></div>
     </footer>
   </main>

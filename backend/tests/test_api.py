@@ -44,7 +44,7 @@ async def request(app, path, payload=None, method=None, extra_headers=None, raw=
     await app(scope, receive, send)
     response = b"".join(item.get("body", b"") for item in sent)
     status = next(item["status"] for item in sent if item["type"] == "http.response.start")
-    return status, json.loads(response) if response.startswith(b"{") else response.decode()
+    return status, json.loads(response) if response.startswith(b"{") else response
 
 
 def call(path, payload=None, **options):
@@ -137,3 +137,25 @@ def test_startup_failure_is_not_silently_ignored():
             async with app.router.lifespan_context(app):
                 pytest.fail("Le démarrage aurait dû échouer")
     asyncio.run(scenario())
+
+
+def test_docx_upload_returns_anonymized_file():
+    from io import BytesIO
+    from docx import Document
+
+    document = Document()
+    document.add_paragraph("Contact : test@example.com")
+    stream = BytesIO()
+    document.save(stream)
+    boundary = "anonymis-boundary"
+    body = (
+        f"--{boundary}\r\n"
+        'Content-Disposition: form-data; name="file"; filename="dossier.docx"\r\n'
+        "Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document\r\n\r\n"
+    ).encode() + stream.getvalue() + f"\r\n--{boundary}--\r\n".encode()
+    status, output = call("/api/files/anonymize", raw=body, extra_headers={
+        "content-type": f"multipart/form-data; boundary={boundary}",
+    })
+    assert status == 200
+    anonymized = Document(BytesIO(output))
+    assert anonymized.paragraphs[0].text == "Contact : [EMAIL_1]"

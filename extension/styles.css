@@ -35,7 +35,21 @@ button:focus-visible { outline: 3px solid #80bca1; outline-offset: 3px; }
 button:disabled { cursor: wait; opacity: .75; }
 .refresh-icon { width: 15px; height: 15px; }
 button:disabled .refresh-icon { animation: rotate 1.5s linear infinite; }
-.how-to { margin: 20px 1px 18px; }
+.file-tool { margin-top: 16px; padding: 14px; background: #f1f6f2; border: 1px solid #dde8df; border-radius: 16px; }
+.section-heading { display: flex; align-items: start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.section-heading .eyebrow { margin-bottom: 2px; }
+.file-limit { color: #76857c; font-size: 9px; white-space: nowrap; }
+.visually-hidden { position: fixed; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.drop-zone { display: flex; align-items: center; gap: 10px; min-height: 58px; padding: 10px 12px; border: 1px dashed #a8bdb0; border-radius: 11px; background: #fff; cursor: pointer; transition: border-color .18s, background .18s; }
+.drop-zone:hover, .drop-zone:focus-visible, .drop-zone[data-dragging="true"] { border-color: #28765a; background: #f9fcfa; outline: none; }
+.drop-zone svg { width: 25px; height: 25px; color: #4d806c; flex-shrink: 0; }
+.drop-zone span { min-width: 0; display: grid; }
+.drop-zone strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.drop-zone small { color: #738078; font-size: 10px; margin-top: 2px; }
+.secondary-button { margin-top: 9px; background: #fff; color: #225e49; }
+.secondary-button:hover:not(:disabled) { color: #fff; }
+.file-status { min-height: 16px; margin-top: 7px; color: #64766c; font-size: 10px; line-height: 1.45; }
+.how-to { margin: 18px 1px 16px; }
 .how-to h3 { margin-bottom: 10px; }
 ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
 li { display: flex; align-items: center; gap: 12px; color: #6b7b72; font-size: 12px; }

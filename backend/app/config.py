@@ -16,6 +16,7 @@ class Settings:
     demo_mode: bool = field(default_factory=lambda: env_bool("ANONYMIS_DEMO_MODE", True))
     max_text_length: int = 20_000
     max_body_bytes: int = 256_000
+    max_file_bytes: int = 10_000_000
 
     def __post_init__(self):
         if not 0 <= self.min_score <= 1:
