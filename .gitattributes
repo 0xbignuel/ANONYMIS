@@ -1,0 +1,3 @@
+# L'empreinte du test set doit rester identique sous Windows et Linux.
+benchmark/data/*.jsonl text eol=lf
+benchmark/holdout/* text eol=lf

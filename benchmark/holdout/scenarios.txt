@@ -1,0 +1,207 @@
+# identity
+Lors de la permanence, une enveloppe fermée a été remise à [[PERSONNE|Irène Bosquet]]. Merci de noter la remise dans son dossier personnel.
+Le formulaire comporte deux signatures : celle de [[PERSONNE|Nassim Laroque]] et celle de sa mandataire [[PERSONNE|Clémence Vignal]].
+J'ai besoin d'une attestation pour ma fille [[PERSONNE|Mélina Ferrand]]. Son prénom a été mal saisi lors de l'inscription.
+À l'attention du service social\nBénéficiaire : [[PERSONNE|Ruben Dalcourt]]\nMerci de rappeler cette personne en privé.
+Le nom affiché sur mon badge, [[PERSONNE|Zohra Belrive]], doit être masqué avant la publication de la photo.
+« [[PERSONNE|Théo Armandel]] », c'est le nom que j'ai donné à l'accueil. Le dossier est confidentiel.
+Les résultats de [[PERSONNE|Yasmina Corbel]] ont été joints au mauvais courriel ; prépare une notification.
+Madame [[PERSONNE|Agnès de Kerlan]] ne souhaite pas apparaître dans la liste des participants diffusée au groupe.
+À la fin de sa lettre, mon père a signé simplement [[PERSONNE|Basile]]. Ne conserve pas cette signature dans l'extrait.
+La fiche familiale indique [[PERSONNE|Sonia Benalière]] comme personne à prévenir, et non comme titulaire du contrat.
+Un message privé de [[PERSONNE|Jean-Malo Perrivel]] est arrivé pendant la réunion ; je le traiterai ensuite.
+Dans ce récit personnel, je me présente : [[PERSONNE|Hanaë Montclar]], diplômée depuis peu.
+L'aide a été attribuée à [[PERSONNE|Nouria Favennec]] après examen de son dossier financier.
+Vérifie que l'attestation indique [[PERSONNE|Étienne Rosnay]] exactement comme sur mes papiers.
+L'autorisation parentale concerne [[PERSONNE|Aline Ndembé]] et son enfant [[PERSONNE|Élio Ndembé]].
+Deux fiches concernent [[PERSONNE|Moussa Bréval]] ; [[PERSONNE|Moussa Bréval]] apparaît sous deux orthographes dans le texte saisi.
+Le responsable m'a demandé mon nom complet. J'ai répondu [[PERSONNE|Inaya Maurelle]], puis il a fermé le dossier.
+Pour mon certificat, la date de naissance est [[DATE_NAISSANCE|22 janvier 1979]]. Merci de ne pas l'afficher dans la copie publique.
+La salariée est née le [[DATE_NAISSANCE|04/05/1986]], mais sa date d'embauche est le 2 juin 2020.
+Naissance : [[DATE_NAISSANCE|16-12-2003]]. Le champ est privé même dans la version de démonstration.
+Ma carte nationale d'identité porte [[NUMERO_CNI|TG-Z482951]]. Il faut recopier le numéro, sans le titre du document.
+Pièce fournie : CNI\n[[NUMERO_CNI|AB6935824]]\nCopie réservée au bureau d'inscription.
+Le numéro CNI de ma tutrice est [[NUMERO_CNI|CT5281937]] ; il accompagne sa procuration.
+Passeport n° [[NUMERO_PASSEPORT|LJ5829364]]\nLe voyageur demande de retirer cette pièce de l'archive partagée.
+Au guichet, mon permis de conduire [[NUMERO_PERMIS|TR-683951]] a servi de justificatif.
+Mon dossier de pension mentionne la sécurité sociale [[NUMERO_SECURITE_SOCIALE|2 79 01 33 582 641 09]].
+Sur mon certificat d'immatriculation, plaque : [[PLAQUE_IMMATRICULATION|ZX 6395 CD]]. C'est le véhicule de ma famille.
+Adresse de correspondance personnelle, code postal [[CODE_POSTAL|45270]]. Le nom de la rue a déjà été retiré.
+Mon abonnement nominatif expire le [[DATE_EXPIRATION|23/07/2031]] ; ne joins pas le justificatif complet au ticket.
+Le service médical m'identifie par identifiant dossier : [[IDENTIFIANT|MED-358194]], même quand mon nom est absent.
+# contact
+Pour le prochain rendez-vous, mon portable sera [[TELEPHONE|+228 95 38 72 06]]. Le numéro de mon ancien message n'est plus utilisé.
+La destinataire a laissé [[EMAIL|iris.suivi203@example.net]] dans le champ de réponse ; c'est sa boîte personnelle.
+Je suis en déplacement et je ne lis que les SMS envoyés au [[TELEPHONE|+33 (0)7 26 85 49 03]].
+Adresse à ne pas publier : [[EMAIL|dossier+prive203@courrier.example.org]]. Le signe plus fait partie de l'adresse.
+Le livreur m'a demandé où me joindre : [[TELEPHONE|95.08.72.36]], au nom figurant sur mon colis.
+Numéro copié depuis mon traitement de texte : [[TELEPHONE|+228 98 37 50 26]]. Les espaces semblent plus fins que d'habitude.
+Si la ligne [[TELEPHONE|+228 72 58 03 96]] ne répond pas, laisse un message ; je suis au travail.
+Le parent référent a écrit « [[TELEPHONE|+237 6 83 25 97 40]] » dans la zone réservée aux contacts familiaux.
+Le secrétariat m'a envoyé ma convocation à [[EMAIL|convocation.perso203@example.com]], merci de supprimer cette adresse de l'extrait.
+Coordonnées privées\nMobile : [[TELEPHONE|+228-93-57-20-86]]\nCourriel : [[EMAIL|mobile.prive203@example.net]]
+Ce courriel doit revenir à [[EMAIL|réponse203@example.org]] si la pièce jointe est illisible.
+Mon numéro est [[TELEPHONE|+44 (0)7700 900582]], avec l'indicatif tel qu'il figure sur mon dossier.
+Le contact d'urgence est joignable au [[TELEPHONE|+49 (0)151 58273946]] pendant mon déplacement.
+J'ai écrit [[EMAIL|prenom_203.nom@example.net]] en minuscules dans le formulaire de candidature.
+Désolée jai oublié le numéro dans le dernier message : [[TELEPHONE|98 36 05 72]], c'est ma ligne personnelle.
+Le médecin doit utiliser [[TELEPHONE|+22895387206]] pour le rappel, pas le standard.
+J'ai reçu le contrat dans [[EMAIL|contrat-prive203@example.org]] et je veux en extraire les conditions générales.
+Mon contact est écrit « [[TELEPHONE|+228.96.05.73.28]] » dans le relevé de livraison.
+Je conserve [[EMAIL|archive.perso203@example.com]] pour mes démarches administratives uniquement.
+Sur ma fiche étrangère, téléphone personnel : [[TELEPHONE|+212 6 38 75 20 96]].
+La note privée contient [[TELEPHONE|+41 79 358 20 46]] entre parenthèses ; ne diffuse pas cette note entière.
+Mon email de stage est [[EMAIL|stagiaire203@formation.example.net]] ; il permet de m'identifier.
+On m'a appelé au [[TELEPHONE|22-38-70-56]] pour confirmer la visite à mon domicile.
+L'ancien contact [[EMAIL|ancien203@example.org]] est remplacé par [[EMAIL|nouveau203@example.org]] ; les deux m'appartiennent.
+Le numéro personnel est [[TELEPHONE|+228 97 53 08 26]], je le répète : [[TELEPHONE|+228 97 53 08 26]].
+☎ [[TELEPHONE|+228 73 85 20 96]]\nNe pas afficher mes coordonnées dans le compte rendu de réunion.
+La carte manuscrite donne [[TELEPHONE|+33 6 52 83 07 49]] et rien d'autre. Elle était jointe à ma demande privée.
+Le formulaire de secours contient [[EMAIL|contact.privé203@example.com]] ; la validation refuse peut-être l'accent.
+Pour une conversation confidentielle, rappelle sur [[TELEPHONE|+221 76 358 20 49]] après le déjeuner.
+J'ai indiqué [[TELEPHONE|+228 94 07 53 86]] dans une case prévue pour mon téléphone et [[EMAIL|saisie203@example.net]] dans celle du mail.
+# african_context
+La famille de [[PERSONNE|Akpéné Djanou]] attend une réponse à sa demande d'aide ; aucune liste nominative ne doit circuler.
+À la réunion, [[PERSONNE|Kokouvi Lantam]] a remis un pli contenant ses résultats médicaux.
+Mon domicile se trouve à [[LIEU|Totsi]], dans une concession avec une petite boutique devant.
+Grand frère, c'est [[PERSONNE|Sélom Gakpé]]. Le papier que je t'ai donné hier contient mon nom et doit rester privé.
+La commerçante [[PERSONNE|Ayélé Tchibo]] a demandé un duplicata de son justificatif de paiement.
+Je pars de chez moi à [[LIEU|Kégué]] ; le taxi doit venir devant le portail gris, pas au carrefour.
+Mon dossier de bourse est enregistré au nom de [[PERSONNE|Komivi Dagnon]]. Une pièce manque encore.
+La patiente [[PERSONNE|Délali Nouwé]] réside à [[LIEU|Notsè]] pendant son traitement.
+Le village indiqué dans mon acte de naissance est [[LIEU|Agbodrafo]]. Cette information ne doit pas apparaître dans le résumé public.
+Mme [[PERSONNE|Ablavi Ségbé]] m'a confié la lettre destinée à son propriétaire ; elle y explique sa situation familiale.
+Mon père [[PERSONNE|Boni Tchagna]] a rempli la fiche à la main ; peux-tu la retranscrire ?
+Le dossier d'apprentissage de [[PERSONNE|Esi Koudémé]] contient une attestation de son employeur fictif [[ORGANISATION|Menuiserie Lune de Cèdre]].
+La navette doit récupérer [[PERSONNE|Kpatcha Sondé]] devant sa maison à [[LIEU|Dapaong]].
+Mon nom est [[PERSONNE|Naki Kpobli]], pas celui de la personne qui a déposé l'enveloppe au bureau.
+Mon quartier de résidence est [[LIEU|Sanguéra]] ; j'ai indiqué le kiosque voisin comme point de repère.
+[[PERSONNE|Fadima Lanké]] a payé les frais de dossier pour sa petite sœur. Le reçu est nominatif.
+La fiche privée de [[PERSONNE|Issifou Tchondé]] précise qu'il habite à [[LIEU|Bassar]].
+Je travaille chez l'entreprise fictive [[ORGANISATION|Pirogue Digitale]], dont le nom figure sur mon bulletin de salaire.
+Mon cousin [[PERSONNE|Cheikh Diambé]] a quitté son domicile à [[LIEU|Saint-Louis]] pour venir m'aider.
+Le courrier personnel de [[PERSONNE|Aminou Fofané]] doit être remis à son frère, sous enveloppe fermée.
+La bénéficiaire [[PERSONNE|Ramatou Sanné]] souhaite recevoir sa décision en main propre à [[LIEU|Parakou]].
+J'ai confié ma demande à [[PERSONNE|Sessi Hounkpon]], qui m'a promis de ne pas la diffuser.
+La mutuelle a enregistré [[PERSONNE|Béatrice N'Gorané]] sous un mauvais nom ; voici le dossier à rectifier.
+Le dossier familial de [[PERSONNE|Yao Kpessou]] est arrivé du [[LIEU|Ghana]] avec une traduction.
+Patron, [[PERSONNE|Mawunyo Agbazi]] demande juste une copie de son attestation, pas celles des autres employés.
+Mon adresse familiale est à [[LIEU|Koumassi]], près du terrain où les enfants jouent le soir.
+La convocation de [[PERSONNE|Nafissatou Dialané]] doit être envoyée à son adresse privée, jamais au groupe de discussion.
+Je signe mes documents [[PERSONNE|Atsouvi Mékou]] ; le surnom inscrit sur cette fiche ne suffit pas.
+Le service social suit [[PERSONNE|Awa Bissoko]] et son enfant à [[LIEU|Bobo-Dioulasso]], mais leur situation ne doit pas être publiée.
+Le carnet professionnel de [[PERSONNE|Kafui Sossoumé]] est resté dans le véhicule de livraison ; il contient ses coordonnées privées.
+# mobile_money
+Sur mon reçu [[ORGANISATION?|Flooz]], le numéro destinataire est [[TELEPHONE|+228 96 53 70 28]] ; j'ai envoyé 6 800 FCFA.
+Je conteste un retrait sur [[ORGANISATION?|Mixx]] : mon portefeuille est lié au [[TELEPHONE|+228 91 75 03 68]].
+Le rapprochement demande le compte [[NUMERO_COMPTE|582039471628]] de ma tante, sans son solde.
+Mon compte [[NUMERO_COMPTE|306582947103]] apparaît sur la deuxième page du relevé, à côté du montant du loyer.
+Merci de reporter le virement sur compte bancaire n° [[NUMERO_COMPTE|BK-2958371]], conformément à ma demande signée.
+Le RIB privé transmis par mail contient IBAN [[IBAN|FR14 2004 1010 0505 0001 3M02 606]].
+Sur le contrat de prélèvement, mon IBAN est [[IBAN|DE44 5001 0517 5407 3249 31]]. La copie publique doit le masquer.
+L'exercice de paiement utilise ma carte de simulation [[CARTE_BANCAIRE|4242 4242 4242 4242]], dont le numéro figure dans le reçu privé.
+Les instructions publiques de la banque imaginaire indiquent BIC [[BIC?|DEMOFR2BXXX]] pour ce formulaire fictif.
+Le code SWIFT communiqué publiquement par la caisse est [[BIC?|FICTBE3C]]. C'est une valeur fabriquée pour la notice.
+Référence client : [[IDENTIFIANT|VIR-582937]] ; le bénéficiaire conteste le montant, pas la date de valeur.
+L'opérateur a demandé ma CNI [[NUMERO_CNI|TG-58273916]] pour débloquer le portefeuille familial.
+Le compte no [[NUMERO_COMPTE|KX-3058274]] appartient à mon conjoint ; je n'en suis pas titulaire.
+Le courrier bancaire privé indique numéro de compte\n[[NUMERO_COMPTE|573820491638]]\nMerci de conserver le retour à la ligne dans la copie.
+J'ai reçu une notification pour [[PERSONNE|Irène Bosquet]] sur un transfert de 12 400 FCFA qui ne me concerne pas.
+Le commerçant a conservé mon adresse [[EMAIL|acheteur203@example.org]] avec la référence du paiement.
+Pour retrouver mon retrait, voici identifiant client : [[IDENTIFIANT|RET-739582]] et mon numéro [[TELEPHONE|+228 72 03 58 96]].
+Mon mandat bancaire expire le [[DATE_EXPIRATION|14/09/2032]]. J'envoie le justificatif au service concerné.
+Compte numéro [[NUMERO_COMPTE|AC-5382064]] : merci d'arrêter les prélèvements dès réception de ma lettre.
+Le carnet privé porte le BIC de ma banque en minuscules, [[BIC|fictfr2bxxx]], tel que je l'ai recopié.
+Dans le relevé de démonstration, ma carte [[CARTE_BANCAIRE|4242424242424242]] a servi au paiement de la cantine.
+La lettre de caution mentionne [[PERSONNE|Nassim Laroque]] et son compte bancaire [[NUMERO_COMPTE|682937105284]].
+Mon reçu papier indique le téléphone [[TELEPHONE|+228 93 08 75 26]] sous le montant de 2 600 FCFA.
+Le BIC public affiché sur le formulaire de la caisse fictive est [[BIC?|TESTTG4DXXX]] ; je demande seulement de le vérifier.
+Le message concernant ma pension a été envoyé à [[EMAIL|pension203@example.net]], avec mon relevé complet en pièce jointe.
+# technical
+Extrait privé de configuration\nAPI_KEY="[[CLE_API|LocalTrialKey203_AxByCz7841]]"\nLe reste du fichier ne doit pas être publié.
+Le diagnostic de mon application affiche token='[[TOKEN_SECRET|SessionDemo203_GhJkLm5829]]' après la connexion.
+Dans mon journal local, user=[[IDENTIFIANT_UTILISATEUR|atelier_prive203]] apparaît avant chaque opération.
+Le ticket contient l'adresse de mon poste interne [[ADRESSE_IP|10.53.82.19]] ; je souhaite partager uniquement le message d'erreur.
+Voici la MAC de mon appareil personnel : [[ADRESSE_MAC|02:53:8A:29:4C:70]]. Elle accompagne la demande de garantie.
+L'identifiant technique de ma session est [[UUID|d5382917-6814-4abc-9def-739105284620]], enregistré dans la trace privée.
+Le serveur refuse mon en-tête Authorization: Bearer [[TOKEN_SECRET|PrivateDemo203_MnPqRs5829]]. Que signifie le code de réponse ?
+Fichier privé : api-key = [[CLE_API|TrialAccess203_ZxCvBn7391]] ; l'administrateur demande de le retirer du dépôt.
+Le lien de mon export est [[URL|https://example.org/private/export-203?user=5829]]. Il ouvre mon dossier de démonstration.
+À la fin du log, login: [[IDENTIFIANT_UTILISATEUR|zohra_prive203]] est affiché avec une heure de connexion.
+L'adresse [[EMAIL|admin.prive203@example.net]] apparaît dans mon profil local et dans le rapport de panne.
+Trace privée : secret: [[TOKEN_SECRET|ConfigDemo203_AsDfGh7392]]. Ne conserve que le nom du champ dans la copie.
+La machine de mon bureau utilise [[ADRESSE_IP|172.27.53.82]] pour le réseau interne et ne doit pas être exposée.
+Clé API de mon bac à sable : [[CLE_API|DemoSandbox203_QwErTy5829]]. Le libellé est séparé de la valeur par quelques mots.
+La requête personnelle a pour identifiant [[UUID|e7391052-8462-4def-a123-582937104628]]. Il permet de retrouver ma session.
+Dans ma configuration JSON, "token": "[[TOKEN_SECRET|JsonDemo203_UiOpAs7392]]" est une donnée privée.
+L'archive de mon poste contient identifiant utilisateur = [[IDENTIFIANT_UTILISATEUR|bureau.priv203]] sur la première ligne.
+J'ai recopié ma clé de test [[CLE_API|sk_test_LocalDemo203AbCdEf582937]] dans le message au support.
+La copie privée de l'en-tête contient x-api-key: '[[CLE_API|HeaderDemo203_XyZaBc7392]]'.
+Le rapport de connexion associe mon matériel [[ADRESSE_MAC|02-73-95-28-4A-6C]] au compte de [[PERSONNE|Ruben Dalcourt]].
+Pour récupérer mon document, le support m'a envoyé [[URL|https://example.net/download/prive203.pdf]].
+Ma configuration comporte username=[[IDENTIFIANT_UTILISATEUR|compte.perso203]] ; le mot de passe n'est pas dans cet extrait.
+Je veux publier cette erreur, mais mon jeton apparaît ici : jeton=[[TOKEN_SECRET|JetonDemo203_VbNmAs5829]].
+Le nom du fichier est générique ; seul le chemin distant [[URL|https://example.com/personnel/203/notes]] renvoie à mon espace privé.
+Deux éléments privés dans la trace : [[ADRESSE_IP|192.168.53.82]] et [[UUID|f5829371-0462-4abc-8123-739105284629]]. Le timestamp seul peut rester.
+# ai_prompt
+Peux-tu préparer une synthèse neutre de cette réclamation ? La cliente [[PERSONNE|Clémence Vignal]] souhaite récupérer sa caution sans communiquer ses coordonnées aux autres locataires.
+Je joins un extrait de mon contrat : salarié [[PERSONNE|Komivi Dagnon]], employeur fictif [[ORGANISATION|Mosaïque des Rives]]. Résume uniquement les horaires.
+Aide-moi à écrire au service de livraison. Mon portable est [[TELEPHONE|+228 97 05 38 62]] et je suis absent jusqu'à vendredi.
+Transforme ceci en liste d'actions : envoyer mon justificatif à [[EMAIL|justificatif203@example.org]], attendre l'accusé, puis rappeler demain.
+Explique ce refus de connexion sans reproduire ma clé : API_KEY=[[CLE_API|PromptAccess203_HjKlMn5829]].
+Rédige un mail pour signaler la perte de mon passeport [[NUMERO_PASSEPORT|VT7395821]]. Je ne connais pas la date exacte de la perte.
+Voici mon relevé : mon compte [[NUMERO_COMPTE|739582016428]] est débité deux fois pour la même facture. Prépare une contestation courte.
+Corrige le texte de mon attestation, « née le [[DATE_NAISSANCE|6 décembre 1991]] », sans changer la date.
+Fais un résumé administratif : [[PERSONNE|Ayélé Tchibo]] habite à [[LIEU|Vogan]], travaille tôt le matin et demande un rendez-vous l'après-midi.
+Je veux partager une erreur de mon réseau privé [[ADRESSE_IP|10.73.95.28]]. Supprime les détails qui identifient mon installation.
+Traduis ma demande de duplicata : permis [[NUMERO_PERMIS|PD-739582]], détruit accidentellement lors du déménagement.
+Prépare un message pour ma banque : compte bancaire [[NUMERO_COMPTE|CB-5829374]], titulaire [[PERSONNE|Hanaë Montclar]], demande de changement d'adresse.
+Peux-tu reformuler ma demande de pension ? Le document cite [[PERSONNE|Boni Tchagna]] et son ancien employeur fictif [[ORGANISATION|Rucher des Collines]].
+Réécris sans familiarité : « salut, mon email c [[EMAIL|demandeperso203@example.com]], renvoie moi le papier stp ».
+Extrais les champs de cette note privée : CNI [[NUMERO_CNI|XZ7395821]], expiration [[DATE_EXPIRATION|11/02/2034]], nom [[PERSONNE|Naki Kpobli]].
+Analyse mon log\nuser=[[IDENTIFIANT_UTILISATEUR|prive_prompt203]]\nsecret="[[TOKEN_SECRET|PromptSecret203_ZaXcVb5829]]"\nLe message dit seulement accès refusé.
+Résume ce reçu [[ORGANISATION?|Flooz]] : mon téléphone [[TELEPHONE|+228 96 03 75 28]], versement 9 600 FCFA, opération en attente.
+Je veux améliorer ma lettre de candidature signée [[PERSONNE|Sélom Gakpé]]. Ne rajoute aucune expérience professionnelle.
+Aide-moi à simplifier un courrier privé adressé à [[PERSONNE|Atsouvi Mékou]] au sujet de son logement à [[LIEU|Tabligbo]].
+Convertis cette note en mail : ma référence client est [[IDENTIFIANT|SUP-739582]], on me demande de transmettre le lien privé [[URL|https://example.org/account203/document]].
+# hard_negative
+Le planning 2030-2031 concerne toute la promotion, sans liste nominative.
+Le budget annuel s'élève à 97 000 FCFA et le devis ne contient aucun nom.
+Un serveur renvoie HTTP 429 après un grand nombre de requêtes.
+La présentation comporte 22 diapositives et 73 illustrations libres.
+La maintenance est annoncée de 08:30 à 09:15, heure locale.
+Le binaire écoute sur le port 9092 ; aucun contact téléphonique ne figure ici.
+La version 2031.4 remplace la version 2030.9 dans cet exercice.
+Je compte 58 boîtes dans l'entrepôt et 29 boîtes dans le camion.
+La table de multiplication affiche 95 × 28 = 2660.
+Le formulaire demande une CNI, mais aucune copie ni aucun numéro n'est fourni.
+Le texte d'aide explique ce que signifie BIC sans donner de code bancaire.
+Le champ token est vide et la variable API_KEY n'a pas encore été définie.
+Le mot user est présent dans le manuel ; il ne s'agit pas d'une affectation.
+Le serveur publie une statistique de 7 350 requêtes, sans identifiant individuel.
+Rendez-vous collectif le 6 décembre 2030, inscription anonyme.
+La période couverte va de 1988-1989 à 2030-2031 selon le tableau historique.
+Le motif 888.999.555.777 est une chaîne invalide utilisée dans un exercice.
+Le produit mesure 120 × 90 cm et pèse 7,5 kg.
+L'exemple donne 582937 comme résultat d'un calcul, sans contexte de compte.
+Le statut de la tâche passe de 203 à 204 après validation.
+Le cours de géographie relie [[LIEU?|Notsè]] à [[LIEU?|Vogan]] sur une carte du [[LIEU?|Togo]].
+Une brochure décrit les paysages autour de [[LIEU?|Bassar]] sans parler d'un habitant précis.
+Le panneau public indique la direction de [[LIEU?|Tabligbo]].
+L'exercice compare les ports du [[LIEU?|Ghana]] et du [[LIEU?|Togo]].
+Le guide communal situe [[LIEU?|Totsi]] dans l'agglomération de [[LIEU?|Lomé]].
+Une notice pédagogique présente [[ORGANISATION?|Mixx]] et [[ORGANISATION?|Flooz]] comme exemples de services de paiement.
+Le catalogue public de l'entreprise fictive [[ORGANISATION?|Fabrique des Nuages]] ne contient aucune fiche client.
+La façade porte le nom de l'association inventée [[ORGANISATION?|Cercle des Pirogues]], visible par tout le monde.
+Dans cette simulation, l'accueil public du salon répond au [[TELEPHONE?|+228 22 75 38 06]].
+Le standard public inventé est indiqué sous cette forme : [[TELEPHONE?|22 95 38 06]].
+La notice propose [[EMAIL?|documentation203@example.org]] comme adresse publique fictive d'assistance.
+Pour consulter la page d'aide publique, ouvrez [[URL?|https://example.net/public/help203]].
+L'exemple de réseau emploie [[ADRESSE_IP?|203.0.113.73]], sans désigner une machine personnelle.
+La valeur de MAC [[ADRESSE_MAC?|02:00:00:00:02:03]] illustre un format dans le manuel.
+Le code BIC de démonstration publié dans l'annuaire imaginaire est [[BIC?|DEMOFR5EXXX]].
+Le tutoriel affiche l'UUID [[UUID?|00000203-0000-4000-8000-000000000203]] comme valeur pédagogique.
+Le service fictif publie [[EMAIL?|inscription.publique203@example.com]] sur son affiche accessible à tous.
+L'adresse [[URL?|https://example.org/open/catalog203]] est un exemple de catalogue public sans authentification.
+Le dépliant public situe [[LIEU?|Agbodrafo]] entre la mer et le lac, sans identifier de domicile.
+L'entreprise fictive [[ORGANISATION?|Tissage des Brumes]] présente son catalogue et le téléphone public [[TELEPHONE?|+228 22 53 80 76]].

@@ -21,3 +21,15 @@ le mode regex seul ; `/health` et les réponses d'analyse le signalent.
 
 Les requêtes restent en mémoire pendant leur traitement, sans persistance.
 Le verrou NER sérialise l'inférence CPU. Lancer un seul processus Uvicorn pour le MVP.
+
+## Expérience REGEX v2
+
+Seul `app/detectors/regex_detector.py` change côté moteur : séparateurs de téléphone
+Unicode/points et notation internationale `(0)` bornée, contextes de compte et
+de CNI, BIC à distance limitée, secrets entre guillemets, mois français pour les
+naissances et alias `user=`. Les offsets restent ceux du texte original ; NER,
+fusion et pseudonymisation sont inchangés.
+
+`tests/test_regex_v2.py` ajoute 142 cas de développement indépendants des phrases
+du benchmark. Les limites et pertes de couverture connues sont détaillées dans
+le [rapport avant/après](../docs/experiments/REGEX_V2_EXPERIMENT.md).

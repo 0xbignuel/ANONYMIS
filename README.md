@@ -11,6 +11,7 @@ backend/app/         API FastAPI, regex, NER, fusion et remplacement
 backend/tests/       tests indépendants du téléchargement du modèle
 extension/           extension Manifest V3 sans framework
 samples/             phrases fictives et page de démonstration
+benchmark/           test set synthétique figé et évaluation REGEX / NER / hybride
 ```
 
 ## Installation — Windows PowerShell
@@ -22,7 +23,7 @@ Node.js est facultatif, utilisé uniquement pour vérifier le JavaScript.
 
 ### État vérifié dans ce workspace
 
-- Python 3.14.6 : 75 tests backend réussis, sans télécharger le modèle.
+- Python 3.14.6 : 263 tests Python réussis (217 backend et 46 benchmark), sans télécharger le modèle.
 - Extension : 6 tests Node réussis ; syntaxe des trois scripts et manifest vérifiés.
 - Véritable serveur Uvicorn : `/health` et anonymisation HTTP vérifiés en mode regex.
 - Dépendances principales installées dans `.venv` ; `pip check` réussi.
@@ -230,6 +231,54 @@ scripts, pièces jointes et contenus masqués. Les PDF chiffrés sont refusés. 
 entièrement scanné nécessite un futur module OCR.
 
 ## Tests et vérifications
+
+### Anonymis Benchmark v1
+
+Le [benchmark](benchmark/README.md) mesure la détection exacte des entités sur
+300 scénarios synthétiques (307 annotations), avec résultats globaux, par label
+et par catégorie. Il réutilise les détecteurs et la fusion sans modifier le moteur.
+La décision contextuelle de sensibilité reste explicitement non évaluée.
+
+Fichier : `benchmark/run.py`
+
+```powershell
+.venv\Scripts\python.exe benchmark\run.py --validate-only
+.venv\Scripts\python.exe benchmark\run.py --mode regex
+$env:ANONYMIS_NER_ENABLED = "true"
+.venv\Scripts\python.exe benchmark\run.py --mode ner
+.venv\Scripts\python.exe benchmark\run.py --mode hybrid
+.venv\Scripts\python.exe -m pytest -q
+```
+
+Les rapports sont écrits dans `benchmark/results/<mode>/`, ignoré par Git.
+Le modèle doit déjà être disponible localement : aucun téléchargement automatique.
+Le corpus est réservé aux tests, jamais à l'entraînement ou au réglage des règles.
+Voir la [baseline réellement exécutée](benchmark/BASELINE_V1.md).
+L'[analyse des 22 FP et 26 FN](benchmark/ERROR_ANALYSIS_V1.md) détaille les erreurs
+par label, catégorie et origine, avec vérification des candidats avant fusion.
+
+L'[expérience REGEX v2](docs/experiments/REGEX_V2_EXPERIMENT.md) étend les formats
+de téléphone, comptes, BIC, secrets, dates de naissance, CNI et identifiants.
+Sur le même corpus gelé, elle corrige les 13 FN structurés et le FP REGEX :
+F1 REGEX **69,08 %**, F1 hybride **94,99 %**, sans nouveau FP/FN sur ce corpus.
+Les erreurs v1 ont guidé les modifications : ces résultats ne constituent pas
+une validation indépendante. Le rapport documente aussi les restrictions hors
+benchmark (BIC en minuscules et numéros ambigus au format de plage d'années).
+Les résultats v1 restent conservés ; les nouvelles mesures sont dans
+`benchmark/results/regex_v2/` et leur archive figure dans le rapport.
+
+### Anonymis Holdout v1
+
+Le [holdout prospectif](benchmark/holdout/README.md) contient 200 nouveaux
+scénarios et 217 annotations, gelés avant inférence par un manifeste SHA-256.
+Il évalue REGEX v2 en modes REGEX et hybride, sans modification du moteur.
+Le protocole, les contrôles de séparation et la chronologie du gel sont conservés.
+Voir le [rapport d'évaluation](docs/experiments/HOLDOUT_V1_EVALUATION.md).
+Ce corpus est synthétique et son rédacteur connaissait les erreurs v1 : il ne
+remplace pas une validation indépendante en aveugle. Après lecture des résultats,
+il ne peut plus être présenté comme inédit pour une future expérience NER.
+
+### Vérifications du backend et de l'extension
 
 ```powershell
 python -m pytest backend\tests -v

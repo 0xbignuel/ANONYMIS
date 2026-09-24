@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "samples": 300,
+  "sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+  "role": "test_only",
+  "source": "synthetic",
+  "annotation": "Editorial annotations created before inference; no detector-generated gold",
+  "entities": 307,
+  "annotation_audit": "ANNOTATION_AUDIT.md"
+}

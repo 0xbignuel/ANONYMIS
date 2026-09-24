@@ -1,0 +1,4163 @@
+{
+  "dataset_sha256_before": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+  "dataset_sha256_after": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+  "modes": {
+    "regex": {
+      "before": {
+        "samples": 300,
+        "expected_entities": 307,
+        "task_a": {
+          "matching": "exact_label_and_span",
+          "global": {
+            "tp": 149,
+            "fp": 1,
+            "fn": 158,
+            "support": 307,
+            "precision": 0.9933333333333333,
+            "recall": 0.48534201954397393,
+            "f1": 0.6520787746170678
+          },
+          "by_label": {
+            "ADRESSE_IP": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ADRESSE_MAC": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "BIC": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 2,
+              "support": 3,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5
+            },
+            "CARTE_BANCAIRE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CLE_API": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 1,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            },
+            "CODE_POSTAL": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_EXPIRATION": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_NAISSANCE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 1,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.888888888888889
+            },
+            "EMAIL": {
+              "tp": 31,
+              "fp": 0,
+              "fn": 0,
+              "support": 31,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IBAN": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT_UTILISATEUR": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 1,
+              "support": 8,
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333333333333333
+            },
+            "LIEU": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 34,
+              "support": 34,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "NUMERO_CNI": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 1,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571428571428571
+            },
+            "NUMERO_COMPTE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 3,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714285714285715
+            },
+            "NUMERO_PASSEPORT": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PERMIS": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_SECURITE_SOCIALE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ORGANISATION": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 14,
+              "support": 14,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "PERSONNE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 97,
+              "support": 97,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "PLAQUE_IMMATRICULATION": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TELEPHONE": {
+              "tp": 36,
+              "fp": 1,
+              "fn": 3,
+              "support": 39,
+              "precision": 0.972972972972973,
+              "recall": 0.9230769230769231,
+              "f1": 0.9473684210526315
+            },
+            "TOKEN_SECRET": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 1,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            },
+            "URL": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "UUID": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "by_category": {
+            "african_context": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 56,
+              "support": 58,
+              "precision": 1.0,
+              "recall": 0.034482758620689655,
+              "f1": 0.06666666666666667,
+              "samples": 50
+            },
+            "ai_prompt": {
+              "tp": 18,
+              "fp": 0,
+              "fn": 19,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.4864864864864865,
+              "f1": 0.6545454545454547,
+              "samples": 30
+            },
+            "contact": {
+              "tp": 40,
+              "fp": 0,
+              "fn": 4,
+              "support": 44,
+              "precision": 1.0,
+              "recall": 0.9090909090909091,
+              "f1": 0.9523809523809523,
+              "samples": 40
+            },
+            "hard_negative": {
+              "tp": 14,
+              "fp": 1,
+              "fn": 21,
+              "support": 35,
+              "precision": 0.9333333333333333,
+              "recall": 0.4,
+              "f1": 0.5599999999999999,
+              "samples": 60
+            },
+            "identity": {
+              "tp": 17,
+              "fp": 0,
+              "fn": 38,
+              "support": 55,
+              "precision": 1.0,
+              "recall": 0.3090909090909091,
+              "f1": 0.4722222222222222,
+              "samples": 50
+            },
+            "mobile_money": {
+              "tp": 25,
+              "fp": 0,
+              "fn": 16,
+              "support": 41,
+              "precision": 1.0,
+              "recall": 0.6097560975609756,
+              "f1": 0.7575757575757575,
+              "samples": 35
+            },
+            "technical": {
+              "tp": 33,
+              "fp": 0,
+              "fn": 4,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.8918918918918919,
+              "f1": 0.9428571428571428,
+              "samples": 35
+            }
+          },
+          "by_source": {
+            "REGEX": {
+              "tp": 149,
+              "fp": 1,
+              "precision": 0.9933333333333333
+            }
+          }
+        },
+        "task_b": {
+          "status": "not_evaluated",
+          "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+        },
+        "benchmark": "Anonymis Benchmark v1",
+        "mode": "regex",
+        "metadata": {
+          "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+          "python": "3.14.6",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "pydantic": "2.13.5",
+            "transformers": "4.57.6",
+            "torch": "2.14.0",
+            "tokenizers": "0.22.2",
+            "sentencepiece": "0.2.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          },
+          "offline": true,
+          "device": "cpu",
+          "seed": 0,
+          "torch_threads": null,
+          "model_name": "cmarkea/distilcamembert-base-ner",
+          "min_score": 0.7,
+          "ner_used": false,
+          "source_sha256": {
+            "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+            "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+            "backend/app/detectors/regex_detector.py": "b9d301eaf98345de11f53b54d414d1e9ec78c3293b43b38cf5947cd2c6b390d8",
+            "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+            "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+            "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+            "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+            "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+            "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+            "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+            "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+            "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+            "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+            "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+            "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+            "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+          },
+          "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+          "git_dirty": true
+        },
+        "error_patterns": {
+          "false_positives": [
+            {
+              "label": "TELEPHONE",
+              "text": "2026-2027",
+              "count": 1
+            }
+          ],
+          "false_negatives": [
+            {
+              "label": "LIEU",
+              "text": "Lomé",
+              "count": 4
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Mixx",
+              "count": 4
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Élodie Marceau",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Noé Pelcourt",
+              "count": 3
+            },
+            {
+              "label": "LIEU",
+              "text": "Adidogomé",
+              "count": 3
+            },
+            {
+              "label": "LIEU",
+              "text": "Kpalimé",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Yawa Agbénou",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawuli Kégnon",
+              "count": 3
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Flooz",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Abel Montreux",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Anaïs Pelcourt",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Éva Charnel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mina Fresnel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Oscar Danvel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawena Dossouvi",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Afi Kpélavi",
+              "count": 2
+            },
+            {
+              "label": "LIEU",
+              "text": "Agoè",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Kokou Nambé",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Abla Kouvon",
+              "count": 2
+            },
+            {
+              "label": "LIEU",
+              "text": "Sokodé",
+              "count": 2
+            }
+          ],
+          "overlap_confusions": []
+        }
+      },
+      "after": {
+        "samples": 300,
+        "expected_entities": 307,
+        "task_a": {
+          "matching": "exact_label_and_span",
+          "global": {
+            "tp": 162,
+            "fp": 0,
+            "fn": 145,
+            "support": 307,
+            "precision": 1.0,
+            "recall": 0.5276872964169381,
+            "f1": 0.6908315565031983
+          },
+          "by_label": {
+            "ADRESSE_IP": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ADRESSE_MAC": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "BIC": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "support": 3,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CARTE_BANCAIRE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CLE_API": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 0,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CODE_POSTAL": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_EXPIRATION": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_NAISSANCE": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "EMAIL": {
+              "tp": 31,
+              "fp": 0,
+              "fn": 0,
+              "support": 31,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IBAN": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT_UTILISATEUR": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 0,
+              "support": 8,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "LIEU": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 34,
+              "support": 34,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "NUMERO_CNI": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_COMPTE": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PASSEPORT": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PERMIS": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_SECURITE_SOCIALE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ORGANISATION": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 14,
+              "support": 14,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "PERSONNE": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 97,
+              "support": 97,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "PLAQUE_IMMATRICULATION": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TELEPHONE": {
+              "tp": 39,
+              "fp": 0,
+              "fn": 0,
+              "support": 39,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TOKEN_SECRET": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 0,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "URL": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "UUID": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "by_category": {
+            "african_context": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 56,
+              "support": 58,
+              "precision": 1.0,
+              "recall": 0.034482758620689655,
+              "f1": 0.06666666666666667,
+              "samples": 50
+            },
+            "ai_prompt": {
+              "tp": 19,
+              "fp": 0,
+              "fn": 18,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.5135135135135135,
+              "f1": 0.6785714285714285,
+              "samples": 30
+            },
+            "contact": {
+              "tp": 43,
+              "fp": 0,
+              "fn": 1,
+              "support": 44,
+              "precision": 1.0,
+              "recall": 0.9772727272727273,
+              "f1": 0.9885057471264368,
+              "samples": 40
+            },
+            "hard_negative": {
+              "tp": 15,
+              "fp": 0,
+              "fn": 20,
+              "support": 35,
+              "precision": 1.0,
+              "recall": 0.42857142857142855,
+              "f1": 0.6,
+              "samples": 60
+            },
+            "identity": {
+              "tp": 19,
+              "fp": 0,
+              "fn": 36,
+              "support": 55,
+              "precision": 1.0,
+              "recall": 0.34545454545454546,
+              "f1": 0.5135135135135135,
+              "samples": 50
+            },
+            "mobile_money": {
+              "tp": 28,
+              "fp": 0,
+              "fn": 13,
+              "support": 41,
+              "precision": 1.0,
+              "recall": 0.6829268292682927,
+              "f1": 0.8115942028985507,
+              "samples": 35
+            },
+            "technical": {
+              "tp": 36,
+              "fp": 0,
+              "fn": 1,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.972972972972973,
+              "f1": 0.9863013698630138,
+              "samples": 35
+            }
+          },
+          "by_source": {
+            "REGEX": {
+              "tp": 162,
+              "fp": 0,
+              "precision": 1.0
+            }
+          }
+        },
+        "task_b": {
+          "status": "not_evaluated",
+          "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+        },
+        "benchmark": "Anonymis Benchmark v1",
+        "mode": "regex",
+        "metadata": {
+          "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+          "python": "3.14.6",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "pydantic": "2.13.5",
+            "transformers": "4.57.6",
+            "torch": "2.14.0",
+            "tokenizers": "0.22.2",
+            "sentencepiece": "0.2.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          },
+          "offline": true,
+          "device": "cpu",
+          "seed": 0,
+          "torch_threads": null,
+          "model_name": "cmarkea/distilcamembert-base-ner",
+          "min_score": 0.7,
+          "ner_used": false,
+          "source_sha256": {
+            "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+            "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+            "backend/app/detectors/regex_detector.py": "5d0667133c1c8e942250393c1e9b147e57d98d2276333799bae4ee1f38ec1438",
+            "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+            "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+            "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+            "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+            "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+            "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+            "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+            "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+            "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+            "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+            "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+            "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+            "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+          },
+          "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+          "git_dirty": true
+        },
+        "error_patterns": {
+          "false_positives": [],
+          "false_negatives": [
+            {
+              "label": "LIEU",
+              "text": "Lomé",
+              "count": 4
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Mixx",
+              "count": 4
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Élodie Marceau",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Noé Pelcourt",
+              "count": 3
+            },
+            {
+              "label": "LIEU",
+              "text": "Adidogomé",
+              "count": 3
+            },
+            {
+              "label": "LIEU",
+              "text": "Kpalimé",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Yawa Agbénou",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawuli Kégnon",
+              "count": 3
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Flooz",
+              "count": 3
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Abel Montreux",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Anaïs Pelcourt",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Éva Charnel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mina Fresnel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Oscar Danvel",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawena Dossouvi",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Afi Kpélavi",
+              "count": 2
+            },
+            {
+              "label": "LIEU",
+              "text": "Agoè",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Kokou Nambé",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Abla Kouvon",
+              "count": 2
+            },
+            {
+              "label": "LIEU",
+              "text": "Sokodé",
+              "count": 2
+            }
+          ],
+          "overlap_confusions": []
+        }
+      },
+      "corrected_fn": [
+        {
+          "id": "ai_prompt_009",
+          "category": "ai_prompt",
+          "text": "84620197530",
+          "label": "NUMERO_COMPTE",
+          "start": 42,
+          "end": 53,
+          "sensitive": true
+        },
+        {
+          "id": "contact_035",
+          "category": "contact",
+          "text": "+33 (0)6 84 20 17 93",
+          "label": "TELEPHONE",
+          "start": 37,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "contact_036",
+          "category": "contact",
+          "text": "91.64.08.27",
+          "label": "TELEPHONE",
+          "start": 38,
+          "end": 49,
+          "sensitive": true
+        },
+        {
+          "id": "contact_038",
+          "category": "contact",
+          "text": "+228 97 40 62 18",
+          "label": "TELEPHONE",
+          "start": 16,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "hard_negative_052",
+          "category": "hard_negative",
+          "text": "FICTTGLOXXX",
+          "label": "BIC",
+          "start": 42,
+          "end": 53,
+          "sensitive": false
+        },
+        {
+          "id": "identity_034",
+          "category": "identity",
+          "text": "18 août 1990",
+          "label": "DATE_NAISSANCE",
+          "start": 42,
+          "end": 54,
+          "sensitive": true
+        },
+        {
+          "id": "identity_038",
+          "category": "identity",
+          "text": "CI8842071",
+          "label": "NUMERO_CNI",
+          "start": 41,
+          "end": 50,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_009",
+          "category": "mobile_money",
+          "text": "DEMOFRPPXXX",
+          "label": "BIC",
+          "start": 44,
+          "end": 55,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_022",
+          "category": "mobile_money",
+          "text": "ACC-5702846",
+          "label": "NUMERO_COMPTE",
+          "start": 19,
+          "end": 30,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_035",
+          "category": "mobile_money",
+          "text": "019746820531",
+          "label": "NUMERO_COMPTE",
+          "start": 43,
+          "end": 55,
+          "sensitive": true
+        },
+        {
+          "id": "technical_026",
+          "category": "technical",
+          "text": "QuotedFakeKey_684201abc",
+          "label": "CLE_API",
+          "start": 34,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "technical_027",
+          "category": "technical",
+          "text": "QuotedFakeToken_684201abc",
+          "label": "TOKEN_SECRET",
+          "start": 30,
+          "end": 55,
+          "sensitive": true
+        },
+        {
+          "id": "technical_035",
+          "category": "technical",
+          "text": "compte_prive_6842",
+          "label": "IDENTIFIANT_UTILISATEUR",
+          "start": 11,
+          "end": 28,
+          "sensitive": true
+        }
+      ],
+      "remaining_fn": [
+        {
+          "id": "african_context_001",
+          "category": "african_context",
+          "text": "Mawena Dossouvi",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 29,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_002",
+          "category": "african_context",
+          "text": "Kodjovi Améwou",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 14,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_003",
+          "category": "african_context",
+          "text": "Agoè",
+          "label": "LIEU",
+          "start": 27,
+          "end": 31,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_003",
+          "category": "african_context",
+          "text": "Afi Kpélavi",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 24,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_004",
+          "category": "african_context",
+          "text": "Adidogomé",
+          "label": "LIEU",
+          "start": 17,
+          "end": 26,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_005",
+          "category": "african_context",
+          "text": "Lomé",
+          "label": "LIEU",
+          "start": 27,
+          "end": 31,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_006",
+          "category": "african_context",
+          "text": "Sika Adomé",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 10,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_007",
+          "category": "african_context",
+          "text": "Kokou Nambé",
+          "label": "PERSONNE",
+          "start": 12,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_008",
+          "category": "african_context",
+          "text": "Komlan Sédjro",
+          "label": "PERSONNE",
+          "start": 27,
+          "end": 40,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_009",
+          "category": "african_context",
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 33,
+          "end": 40,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_009",
+          "category": "african_context",
+          "text": "Abla Kouvon",
+          "label": "PERSONNE",
+          "start": 12,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_010",
+          "category": "african_context",
+          "text": "Yawa Agbénou",
+          "label": "PERSONNE",
+          "start": 16,
+          "end": 28,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_011",
+          "category": "african_context",
+          "text": "Sokodé",
+          "label": "LIEU",
+          "start": 38,
+          "end": 44,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_012",
+          "category": "african_context",
+          "text": "Essozimna Tchalim",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 17,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_013",
+          "category": "african_context",
+          "text": "Dédé Aglamé",
+          "label": "PERSONNE",
+          "start": 10,
+          "end": 21,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_014",
+          "category": "african_context",
+          "text": "Bè",
+          "label": "LIEU",
+          "start": 11,
+          "end": 13,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_015",
+          "category": "african_context",
+          "text": "Sena Atikpo",
+          "label": "PERSONNE",
+          "start": 28,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_016",
+          "category": "african_context",
+          "text": "Koffi Dégbo",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 24,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_017",
+          "category": "african_context",
+          "text": "Aného",
+          "label": "LIEU",
+          "start": 33,
+          "end": 38,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_017",
+          "category": "african_context",
+          "text": "Akouvi Sossavi",
+          "label": "PERSONNE",
+          "start": 9,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_018",
+          "category": "african_context",
+          "text": "Fousséni Kpaté",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 14,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_019",
+          "category": "african_context",
+          "text": "Adjo Bémé",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 22,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_020",
+          "category": "african_context",
+          "text": "Tsévié",
+          "label": "LIEU",
+          "start": 14,
+          "end": 20,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_021",
+          "category": "african_context",
+          "text": "Komi Adjovi",
+          "label": "PERSONNE",
+          "start": 20,
+          "end": 31,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_022",
+          "category": "african_context",
+          "text": "Mawuli Kégnon",
+          "label": "PERSONNE",
+          "start": 8,
+          "end": 21,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_023",
+          "category": "african_context",
+          "text": "Kara",
+          "label": "LIEU",
+          "start": 19,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_024",
+          "category": "african_context",
+          "text": "Aïssata Koumbé",
+          "label": "PERSONNE",
+          "start": 33,
+          "end": 47,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_025",
+          "category": "african_context",
+          "text": "Binta Sogbé",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 11,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_026",
+          "category": "african_context",
+          "text": "Atelier Baobab Bleu",
+          "label": "ORGANISATION",
+          "start": 26,
+          "end": 45,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_027",
+          "category": "african_context",
+          "text": "Savane Pixel Atelier",
+          "label": "ORGANISATION",
+          "start": 19,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_028",
+          "category": "african_context",
+          "text": "Cotonou",
+          "label": "LIEU",
+          "start": 41,
+          "end": 48,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_028",
+          "category": "african_context",
+          "text": "Mariam Diassé",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 13,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_029",
+          "category": "african_context",
+          "text": "Dakar",
+          "label": "LIEU",
+          "start": 30,
+          "end": 35,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_029",
+          "category": "african_context",
+          "text": "Saliou Ndaré",
+          "label": "PERSONNE",
+          "start": 11,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_030",
+          "category": "african_context",
+          "text": "Aminata Kéramé",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 46,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_031",
+          "category": "african_context",
+          "text": "Adama Sékouvi",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 26,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_032",
+          "category": "african_context",
+          "text": "Fatou Nambala",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 13,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_033",
+          "category": "african_context",
+          "text": "Yao Akpémé",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 29,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_034",
+          "category": "african_context",
+          "text": "Hédzranawoé",
+          "label": "LIEU",
+          "start": 15,
+          "end": 26,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_035",
+          "category": "african_context",
+          "text": "Essi Koudan",
+          "label": "PERSONNE",
+          "start": 4,
+          "end": 15,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_036",
+          "category": "african_context",
+          "text": "Kossi Amegavi",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 13,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_037",
+          "category": "african_context",
+          "text": "Koku Sélomé",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 25,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_038",
+          "category": "african_context",
+          "text": "Nana Gbédou",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_039",
+          "category": "african_context",
+          "text": "Atakpamé",
+          "label": "LIEU",
+          "start": 12,
+          "end": 20,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_040",
+          "category": "african_context",
+          "text": "Kader Bissavi",
+          "label": "PERSONNE",
+          "start": 22,
+          "end": 35,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_041",
+          "category": "african_context",
+          "text": "Akossiwa Lamé",
+          "label": "PERSONNE",
+          "start": 15,
+          "end": 28,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_042",
+          "category": "african_context",
+          "text": "Coopérative Étoile des Plateaux",
+          "label": "ORGANISATION",
+          "start": 25,
+          "end": 56,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_043",
+          "category": "african_context",
+          "text": "Dodzi Ananou",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 12,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_044",
+          "category": "african_context",
+          "text": "Afi Kpélavi",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 30,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_045",
+          "category": "african_context",
+          "text": "Bawè Tchassou",
+          "label": "PERSONNE",
+          "start": 9,
+          "end": 22,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_046",
+          "category": "african_context",
+          "text": "Eyram Folivi",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 36,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_047",
+          "category": "african_context",
+          "text": "Kokou Nambé",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 24,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_048",
+          "category": "african_context",
+          "text": "Mawéna",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 19,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_049",
+          "category": "african_context",
+          "text": "Ouagadougou",
+          "label": "LIEU",
+          "start": 32,
+          "end": 43,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_050",
+          "category": "african_context",
+          "text": "Abidjan",
+          "label": "LIEU",
+          "start": 25,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_050",
+          "category": "african_context",
+          "text": "Awa Niénou",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 10,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_001",
+          "category": "ai_prompt",
+          "text": "Éva Charnel",
+          "label": "PERSONNE",
+          "start": 49,
+          "end": 60,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_002",
+          "category": "ai_prompt",
+          "text": "Aminata Kéramé",
+          "label": "PERSONNE",
+          "start": 36,
+          "end": 50,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_007",
+          "category": "ai_prompt",
+          "text": "Lomé",
+          "label": "LIEU",
+          "start": 66,
+          "end": 70,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_007",
+          "category": "ai_prompt",
+          "text": "Abel Montreux",
+          "label": "PERSONNE",
+          "start": 39,
+          "end": 52,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_008",
+          "category": "ai_prompt",
+          "text": "Akouvi Sossavi",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 51,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_011",
+          "category": "ai_prompt",
+          "text": "Dodzi Ananou",
+          "label": "PERSONNE",
+          "start": 15,
+          "end": 27,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_012",
+          "category": "ai_prompt",
+          "text": "Adidogomé",
+          "label": "LIEU",
+          "start": 50,
+          "end": 59,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_013",
+          "category": "ai_prompt",
+          "text": "Mawuli Kégnon",
+          "label": "PERSONNE",
+          "start": 34,
+          "end": 47,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_013",
+          "category": "ai_prompt",
+          "text": "Mawuli Kégnon",
+          "label": "PERSONNE",
+          "start": 58,
+          "end": 71,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_015",
+          "category": "ai_prompt",
+          "text": "Yawa Agbénou",
+          "label": "PERSONNE",
+          "start": 23,
+          "end": 35,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_016",
+          "category": "ai_prompt",
+          "text": "Saliou Ndaré",
+          "label": "PERSONNE",
+          "start": 27,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_020",
+          "category": "ai_prompt",
+          "text": "Dédé Aglamé",
+          "label": "PERSONNE",
+          "start": 30,
+          "end": 41,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_021",
+          "category": "ai_prompt",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 32,
+          "end": 36,
+          "sensitive": false
+        },
+        {
+          "id": "ai_prompt_022",
+          "category": "ai_prompt",
+          "text": "Atelier Baobab Bleu",
+          "label": "ORGANISATION",
+          "start": 33,
+          "end": 52,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_025",
+          "category": "ai_prompt",
+          "text": "Binta Sogbé",
+          "label": "PERSONNE",
+          "start": 46,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_025",
+          "category": "ai_prompt",
+          "text": "Adama Sékouvi",
+          "label": "PERSONNE",
+          "start": 61,
+          "end": 74,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_027",
+          "category": "ai_prompt",
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 47,
+          "end": 54,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_030",
+          "category": "ai_prompt",
+          "text": "Komi Adjovi",
+          "label": "PERSONNE",
+          "start": 23,
+          "end": 34,
+          "sensitive": true
+        },
+        {
+          "id": "contact_013",
+          "category": "contact",
+          "text": "Sénégal",
+          "label": "LIEU",
+          "start": 29,
+          "end": 36,
+          "sensitive": true
+        },
+        {
+          "id": "hard_negative_031",
+          "category": "hard_negative",
+          "text": "Lomé",
+          "label": "LIEU",
+          "start": 0,
+          "end": 4,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_031",
+          "category": "hard_negative",
+          "text": "Togo",
+          "label": "LIEU",
+          "start": 18,
+          "end": 22,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_032",
+          "category": "hard_negative",
+          "text": "Kara",
+          "label": "LIEU",
+          "start": 27,
+          "end": 31,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_032",
+          "category": "hard_negative",
+          "text": "Sokodé",
+          "label": "LIEU",
+          "start": 35,
+          "end": 41,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_033",
+          "category": "hard_negative",
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 49,
+          "end": 56,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_034",
+          "category": "hard_negative",
+          "text": "Cotonou",
+          "label": "LIEU",
+          "start": 19,
+          "end": 26,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_034",
+          "category": "hard_negative",
+          "text": "Accra",
+          "label": "LIEU",
+          "start": 29,
+          "end": 34,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_035",
+          "category": "hard_negative",
+          "text": "Agoè",
+          "label": "LIEU",
+          "start": 17,
+          "end": 21,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_035",
+          "category": "hard_negative",
+          "text": "Lomé",
+          "label": "LIEU",
+          "start": 33,
+          "end": 37,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_036",
+          "category": "hard_negative",
+          "text": "Adidogomé",
+          "label": "LIEU",
+          "start": 12,
+          "end": 21,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_037",
+          "category": "hard_negative",
+          "text": "Togo",
+          "label": "LIEU",
+          "start": 41,
+          "end": 45,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_037",
+          "category": "hard_negative",
+          "text": "Bénin",
+          "label": "LIEU",
+          "start": 52,
+          "end": 57,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_038",
+          "category": "hard_negative",
+          "text": "Atakpamé",
+          "label": "LIEU",
+          "start": 31,
+          "end": 39,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_039",
+          "category": "hard_negative",
+          "text": "Aného",
+          "label": "LIEU",
+          "start": 18,
+          "end": 23,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_040",
+          "category": "hard_negative",
+          "text": "Ouagadougou",
+          "label": "LIEU",
+          "start": 30,
+          "end": 41,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_041",
+          "category": "hard_negative",
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 0,
+          "end": 5,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_042",
+          "category": "hard_negative",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 38,
+          "end": 42,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_043",
+          "category": "hard_negative",
+          "text": "Atelier Nuage Vert",
+          "label": "ORGANISATION",
+          "start": 19,
+          "end": 37,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_044",
+          "category": "hard_negative",
+          "text": "Collectif Rivage Clair",
+          "label": "ORGANISATION",
+          "start": 33,
+          "end": 55,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_045",
+          "category": "hard_negative",
+          "text": "Union des Jardins Bleus",
+          "label": "ORGANISATION",
+          "start": 54,
+          "end": 77,
+          "sensitive": false
+        },
+        {
+          "id": "identity_001",
+          "category": "identity",
+          "text": "Élodie Marceau",
+          "label": "PERSONNE",
+          "start": 42,
+          "end": 56,
+          "sensitive": true
+        },
+        {
+          "id": "identity_002",
+          "category": "identity",
+          "text": "Nabil Ravel",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 11,
+          "sensitive": true
+        },
+        {
+          "id": "identity_003",
+          "category": "identity",
+          "text": "Solène",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 43,
+          "sensitive": true
+        },
+        {
+          "id": "identity_004",
+          "category": "identity",
+          "text": "Malo Desforges",
+          "label": "PERSONNE",
+          "start": 12,
+          "end": 26,
+          "sensitive": true
+        },
+        {
+          "id": "identity_005",
+          "category": "identity",
+          "text": "Inès Valcour",
+          "label": "PERSONNE",
+          "start": 12,
+          "end": 24,
+          "sensitive": true
+        },
+        {
+          "id": "identity_006",
+          "category": "identity",
+          "text": "Abel Montreux",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "identity_007",
+          "category": "identity",
+          "text": "Maëlle Duroy",
+          "label": "PERSONNE",
+          "start": 11,
+          "end": 23,
+          "sensitive": true
+        },
+        {
+          "id": "identity_008",
+          "category": "identity",
+          "text": "Rachid Belorme",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 27,
+          "sensitive": true
+        },
+        {
+          "id": "identity_009",
+          "category": "identity",
+          "text": "Lina Vernet",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "identity_010",
+          "category": "identity",
+          "text": "Diane Clerbois",
+          "label": "PERSONNE",
+          "start": 35,
+          "end": 49,
+          "sensitive": true
+        },
+        {
+          "id": "identity_011",
+          "category": "identity",
+          "text": "Tariq Norelle",
+          "label": "PERSONNE",
+          "start": 36,
+          "end": 49,
+          "sensitive": true
+        },
+        {
+          "id": "identity_012",
+          "category": "identity",
+          "text": "Anaïs Pelcourt",
+          "label": "PERSONNE",
+          "start": 23,
+          "end": 37,
+          "sensitive": true
+        },
+        {
+          "id": "identity_012",
+          "category": "identity",
+          "text": "Noé Pelcourt",
+          "label": "PERSONNE",
+          "start": 45,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "identity_013",
+          "category": "identity",
+          "text": "Célia Bréant",
+          "label": "PERSONNE",
+          "start": 8,
+          "end": 20,
+          "sensitive": true
+        },
+        {
+          "id": "identity_014",
+          "category": "identity",
+          "text": "Yanis Delorme",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 50,
+          "sensitive": true
+        },
+        {
+          "id": "identity_015",
+          "category": "identity",
+          "text": "Hugo Sernac",
+          "label": "PERSONNE",
+          "start": 40,
+          "end": 51,
+          "sensitive": true
+        },
+        {
+          "id": "identity_016",
+          "category": "identity",
+          "text": "Fatima Lorain",
+          "label": "PERSONNE",
+          "start": 26,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "identity_017",
+          "category": "identity",
+          "text": "Émile Carvaux",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 13,
+          "sensitive": true
+        },
+        {
+          "id": "identity_017",
+          "category": "identity",
+          "text": "Rose Ménardel",
+          "label": "PERSONNE",
+          "start": 26,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "identity_018",
+          "category": "identity",
+          "text": "Samira Vaucel",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 38,
+          "sensitive": true
+        },
+        {
+          "id": "identity_019",
+          "category": "identity",
+          "text": "Louise d'Arven",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "identity_020",
+          "category": "identity",
+          "text": "Anne-Lise Moreno",
+          "label": "PERSONNE",
+          "start": 36,
+          "end": 52,
+          "sensitive": true
+        },
+        {
+          "id": "identity_021",
+          "category": "identity",
+          "text": "Ibrahim Tessier",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 44,
+          "sensitive": true
+        },
+        {
+          "id": "identity_022",
+          "category": "identity",
+          "text": "Nora Belval",
+          "label": "PERSONNE",
+          "start": 17,
+          "end": 28,
+          "sensitive": true
+        },
+        {
+          "id": "identity_023",
+          "category": "identity",
+          "text": "Lucien Féral",
+          "label": "PERSONNE",
+          "start": 30,
+          "end": 42,
+          "sensitive": true
+        },
+        {
+          "id": "identity_024",
+          "category": "identity",
+          "text": "Éva Charnel",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 25,
+          "sensitive": true
+        },
+        {
+          "id": "identity_025",
+          "category": "identity",
+          "text": "Sofiane Mérive",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 43,
+          "sensitive": true
+        },
+        {
+          "id": "identity_026",
+          "category": "identity",
+          "text": "Chloé Vannier",
+          "label": "PERSONNE",
+          "start": 28,
+          "end": 41,
+          "sensitive": true
+        },
+        {
+          "id": "identity_027",
+          "category": "identity",
+          "text": "Bilal Orcey",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 35,
+          "sensitive": true
+        },
+        {
+          "id": "identity_028",
+          "category": "identity",
+          "text": "Mina Fresnel",
+          "label": "PERSONNE",
+          "start": 16,
+          "end": 28,
+          "sensitive": true
+        },
+        {
+          "id": "identity_029",
+          "category": "identity",
+          "text": "Oscar Danvel",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 25,
+          "sensitive": true
+        },
+        {
+          "id": "identity_030",
+          "category": "identity",
+          "text": "Aïcha Morlac",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 33,
+          "sensitive": true
+        },
+        {
+          "id": "identity_031",
+          "category": "identity",
+          "text": "Léon Bressac",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 12,
+          "sensitive": true
+        },
+        {
+          "id": "identity_032",
+          "category": "identity",
+          "text": "Salomé Rivard",
+          "label": "PERSONNE",
+          "start": 38,
+          "end": 51,
+          "sensitive": true
+        },
+        {
+          "id": "identity_050",
+          "category": "identity",
+          "text": "Élodie Marceau",
+          "label": "PERSONNE",
+          "start": 23,
+          "end": 37,
+          "sensitive": true
+        },
+        {
+          "id": "identity_050",
+          "category": "identity",
+          "text": "Élodie Marceau",
+          "label": "PERSONNE",
+          "start": 44,
+          "end": 58,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_001",
+          "category": "mobile_money",
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 11,
+          "end": 16,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_002",
+          "category": "mobile_money",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 39,
+          "end": 43,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_003",
+          "category": "mobile_money",
+          "text": "Sena Atikpo",
+          "label": "PERSONNE",
+          "start": 26,
+          "end": 37,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_011",
+          "category": "mobile_money",
+          "text": "Mina Fresnel",
+          "label": "PERSONNE",
+          "start": 30,
+          "end": 42,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_015",
+          "category": "mobile_money",
+          "text": "Abla Kouvon",
+          "label": "PERSONNE",
+          "start": 23,
+          "end": 34,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_017",
+          "category": "mobile_money",
+          "text": "Kader Bissavi",
+          "label": "PERSONNE",
+          "start": 30,
+          "end": 43,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_022",
+          "category": "mobile_money",
+          "text": "Noé Pelcourt",
+          "label": "PERSONNE",
+          "start": 42,
+          "end": 54,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_024",
+          "category": "mobile_money",
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 15,
+          "end": 20,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_025",
+          "category": "mobile_money",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 8,
+          "end": 12,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_025",
+          "category": "mobile_money",
+          "text": "Yawa Agbénou",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 33,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_031",
+          "category": "mobile_money",
+          "text": "Anaïs Pelcourt",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 33,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_031",
+          "category": "mobile_money",
+          "text": "Noé Pelcourt",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 49,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_034",
+          "category": "mobile_money",
+          "text": "Mawena Dossouvi",
+          "label": "PERSONNE",
+          "start": 17,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "technical_033",
+          "category": "technical",
+          "text": "Oscar Danvel",
+          "label": "PERSONNE",
+          "start": 35,
+          "end": 47,
+          "sensitive": true
+        }
+      ],
+      "new_fn": [],
+      "corrected_fp": [
+        {
+          "id": "hard_negative_007",
+          "category": "hard_negative",
+          "text": "2026-2027",
+          "label": "TELEPHONE",
+          "start": 17,
+          "end": 26,
+          "source": "REGEX",
+          "score": 1.0
+        }
+      ],
+      "remaining_fp": [],
+      "new_fp": []
+    },
+    "hybrid": {
+      "before": {
+        "samples": 300,
+        "expected_entities": 307,
+        "task_a": {
+          "matching": "exact_label_and_span",
+          "global": {
+            "tp": 281,
+            "fp": 22,
+            "fn": 26,
+            "support": 307,
+            "precision": 0.9273927392739274,
+            "recall": 0.9153094462540716,
+            "f1": 0.921311475409836
+          },
+          "by_label": {
+            "ADRESSE_IP": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ADRESSE_MAC": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "AUTRE": {
+              "tp": 0,
+              "fp": 16,
+              "fn": 0,
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "BIC": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 2,
+              "support": 3,
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5
+            },
+            "CARTE_BANCAIRE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CLE_API": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 1,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            },
+            "CODE_POSTAL": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_EXPIRATION": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_NAISSANCE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 1,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.8,
+              "f1": 0.888888888888889
+            },
+            "EMAIL": {
+              "tp": 31,
+              "fp": 0,
+              "fn": 0,
+              "support": 31,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IBAN": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT_UTILISATEUR": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 1,
+              "support": 8,
+              "precision": 1.0,
+              "recall": 0.875,
+              "f1": 0.9333333333333333
+            },
+            "LIEU": {
+              "tp": 34,
+              "fp": 1,
+              "fn": 0,
+              "support": 34,
+              "precision": 0.9714285714285714,
+              "recall": 1.0,
+              "f1": 0.9855072463768115
+            },
+            "NUMERO_CNI": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 1,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1": 0.8571428571428571
+            },
+            "NUMERO_COMPTE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 3,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714285714285715
+            },
+            "NUMERO_PASSEPORT": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PERMIS": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_SECURITE_SOCIALE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ORGANISATION": {
+              "tp": 7,
+              "fp": 2,
+              "fn": 7,
+              "support": 14,
+              "precision": 0.7777777777777778,
+              "recall": 0.5,
+              "f1": 0.6086956521739131
+            },
+            "PERSONNE": {
+              "tp": 91,
+              "fp": 2,
+              "fn": 6,
+              "support": 97,
+              "precision": 0.978494623655914,
+              "recall": 0.9381443298969072,
+              "f1": 0.9578947368421052
+            },
+            "PLAQUE_IMMATRICULATION": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TELEPHONE": {
+              "tp": 36,
+              "fp": 1,
+              "fn": 3,
+              "support": 39,
+              "precision": 0.972972972972973,
+              "recall": 0.9230769230769231,
+              "f1": 0.9473684210526315
+            },
+            "TOKEN_SECRET": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 1,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 0.8888888888888888,
+              "f1": 0.9411764705882353
+            },
+            "URL": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "UUID": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "by_category": {
+            "african_context": {
+              "tp": 53,
+              "fp": 3,
+              "fn": 5,
+              "support": 58,
+              "precision": 0.9464285714285714,
+              "recall": 0.9137931034482759,
+              "f1": 0.9298245614035087,
+              "samples": 50
+            },
+            "ai_prompt": {
+              "tp": 35,
+              "fp": 0,
+              "fn": 2,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.9459459459459459,
+              "f1": 0.9722222222222222,
+              "samples": 30
+            },
+            "contact": {
+              "tp": 41,
+              "fp": 1,
+              "fn": 3,
+              "support": 44,
+              "precision": 0.9761904761904762,
+              "recall": 0.9318181818181818,
+              "f1": 0.9534883720930233,
+              "samples": 40
+            },
+            "hard_negative": {
+              "tp": 30,
+              "fp": 9,
+              "fn": 5,
+              "support": 35,
+              "precision": 0.7692307692307693,
+              "recall": 0.8571428571428571,
+              "f1": 0.8108108108108107,
+              "samples": 60
+            },
+            "identity": {
+              "tp": 52,
+              "fp": 2,
+              "fn": 3,
+              "support": 55,
+              "precision": 0.9629629629629629,
+              "recall": 0.9454545454545454,
+              "f1": 0.9541284403669724,
+              "samples": 50
+            },
+            "mobile_money": {
+              "tp": 36,
+              "fp": 2,
+              "fn": 5,
+              "support": 41,
+              "precision": 0.9473684210526315,
+              "recall": 0.8780487804878049,
+              "f1": 0.9113924050632912,
+              "samples": 35
+            },
+            "technical": {
+              "tp": 34,
+              "fp": 5,
+              "fn": 3,
+              "support": 37,
+              "precision": 0.8717948717948718,
+              "recall": 0.918918918918919,
+              "f1": 0.8947368421052632,
+              "samples": 35
+            }
+          },
+          "by_source": {
+            "NER": {
+              "tp": 132,
+              "fp": 21,
+              "precision": 0.8627450980392157
+            },
+            "REGEX": {
+              "tp": 149,
+              "fp": 1,
+              "precision": 0.9933333333333333
+            }
+          }
+        },
+        "task_b": {
+          "status": "not_evaluated",
+          "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+        },
+        "benchmark": "Anonymis Benchmark v1",
+        "mode": "hybrid",
+        "metadata": {
+          "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+          "python": "3.14.6",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "pydantic": "2.13.5",
+            "transformers": "4.57.6",
+            "torch": "2.14.0",
+            "tokenizers": "0.22.2",
+            "sentencepiece": "0.2.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          },
+          "offline": true,
+          "device": "cpu",
+          "seed": 0,
+          "torch_threads": 1,
+          "model_name": "cmarkea/distilcamembert-base-ner",
+          "min_score": 0.7,
+          "ner_used": true,
+          "source_sha256": {
+            "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+            "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+            "backend/app/detectors/regex_detector.py": "b9d301eaf98345de11f53b54d414d1e9ec78c3293b43b38cf5947cd2c6b390d8",
+            "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+            "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+            "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+            "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+            "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+            "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+            "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+            "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+            "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+            "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+            "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+            "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+            "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+          },
+          "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+          "git_dirty": true,
+          "model_revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+          "model_files_sha256": {
+            "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+            "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+            "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+            "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+          }
+        },
+        "error_patterns": {
+          "false_positives": [
+            {
+              "label": "AUTRE",
+              "text": "Mixx",
+              "count": 2
+            },
+            {
+              "label": "AUTRE",
+              "text": "UUID",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Louise d",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Arven",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "PDF",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Sika Adomé",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Coopérative Étoile des Plateau",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "Kokou Nambé",
+              "count": 1
+            },
+            {
+              "label": "LIEU",
+              "text": "Flooz",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "Bearer",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "VPN",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "KEY",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "QuotedFakeKey_684201abc",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "QuotedFakeToken_684201abc",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "HTTP 403",
+              "count": 1
+            },
+            {
+              "label": "TELEPHONE",
+              "text": "2026-2027",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "IPv4.",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "RFC",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "HTTP",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "FICTTGLOXXX",
+              "count": 1
+            }
+          ],
+          "false_negatives": [
+            {
+              "label": "PERSONNE",
+              "text": "Dodzi Ananou",
+              "count": 2
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Flooz",
+              "count": 2
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Mixx",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Louise d'Arven",
+              "count": 1
+            },
+            {
+              "label": "DATE_NAISSANCE",
+              "text": "18 août 1990",
+              "count": 1
+            },
+            {
+              "label": "NUMERO_CNI",
+              "text": "CI8842071",
+              "count": 1
+            },
+            {
+              "label": "TELEPHONE",
+              "text": "+33 (0)6 84 20 17 93",
+              "count": 1
+            },
+            {
+              "label": "TELEPHONE",
+              "text": "91.64.08.27",
+              "count": 1
+            },
+            {
+              "label": "TELEPHONE",
+              "text": "+228 97 40 62 18",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Sika Adomé",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Coopérative Étoile des Plateaux",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Kokou Nambé",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawéna",
+              "count": 1
+            },
+            {
+              "label": "BIC",
+              "text": "DEMOFRPPXXX",
+              "count": 1
+            },
+            {
+              "label": "NUMERO_COMPTE",
+              "text": "ACC-5702846",
+              "count": 1
+            },
+            {
+              "label": "NUMERO_COMPTE",
+              "text": "019746820531",
+              "count": 1
+            },
+            {
+              "label": "CLE_API",
+              "text": "QuotedFakeKey_684201abc",
+              "count": 1
+            },
+            {
+              "label": "TOKEN_SECRET",
+              "text": "QuotedFakeToken_684201abc",
+              "count": 1
+            },
+            {
+              "label": "IDENTIFIANT_UTILISATEUR",
+              "text": "compte_prive_6842",
+              "count": 1
+            },
+            {
+              "label": "NUMERO_COMPTE",
+              "text": "84620197530",
+              "count": 1
+            }
+          ],
+          "overlap_confusions": [
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "PERSONNE",
+              "reason": "boundary_or_label",
+              "count": 2
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 2
+            },
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "ORGANISATION",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "ORGANISATION",
+              "reason": "boundary_or_label",
+              "count": 1
+            },
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "LIEU",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "CLE_API",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "TOKEN_SECRET",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "BIC",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "after": {
+        "samples": 300,
+        "expected_entities": 307,
+        "task_a": {
+          "matching": "exact_label_and_span",
+          "global": {
+            "tp": 294,
+            "fp": 18,
+            "fn": 13,
+            "support": 307,
+            "precision": 0.9423076923076923,
+            "recall": 0.9576547231270358,
+            "f1": 0.9499192245557351
+          },
+          "by_label": {
+            "ADRESSE_IP": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ADRESSE_MAC": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "AUTRE": {
+              "tp": 0,
+              "fp": 13,
+              "fn": 0,
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "BIC": {
+              "tp": 3,
+              "fp": 0,
+              "fn": 0,
+              "support": 3,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CARTE_BANCAIRE": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CLE_API": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 0,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "CODE_POSTAL": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_EXPIRATION": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "DATE_NAISSANCE": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "EMAIL": {
+              "tp": 31,
+              "fp": 0,
+              "fn": 0,
+              "support": 31,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IBAN": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "IDENTIFIANT_UTILISATEUR": {
+              "tp": 8,
+              "fp": 0,
+              "fn": 0,
+              "support": 8,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "LIEU": {
+              "tp": 34,
+              "fp": 1,
+              "fn": 0,
+              "support": 34,
+              "precision": 0.9714285714285714,
+              "recall": 1.0,
+              "f1": 0.9855072463768115
+            },
+            "NUMERO_CNI": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_COMPTE": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PASSEPORT": {
+              "tp": 4,
+              "fp": 0,
+              "fn": 0,
+              "support": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_PERMIS": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "NUMERO_SECURITE_SOCIALE": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "ORGANISATION": {
+              "tp": 7,
+              "fp": 2,
+              "fn": 7,
+              "support": 14,
+              "precision": 0.7777777777777778,
+              "recall": 0.5,
+              "f1": 0.6086956521739131
+            },
+            "PERSONNE": {
+              "tp": 91,
+              "fp": 2,
+              "fn": 6,
+              "support": 97,
+              "precision": 0.978494623655914,
+              "recall": 0.9381443298969072,
+              "f1": 0.9578947368421052
+            },
+            "PLAQUE_IMMATRICULATION": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TELEPHONE": {
+              "tp": 39,
+              "fp": 0,
+              "fn": 0,
+              "support": 39,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "TOKEN_SECRET": {
+              "tp": 9,
+              "fp": 0,
+              "fn": 0,
+              "support": 9,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "URL": {
+              "tp": 7,
+              "fp": 0,
+              "fn": 0,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "UUID": {
+              "tp": 5,
+              "fp": 0,
+              "fn": 0,
+              "support": 5,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          },
+          "by_category": {
+            "african_context": {
+              "tp": 53,
+              "fp": 3,
+              "fn": 5,
+              "support": 58,
+              "precision": 0.9464285714285714,
+              "recall": 0.9137931034482759,
+              "f1": 0.9298245614035087,
+              "samples": 50
+            },
+            "ai_prompt": {
+              "tp": 36,
+              "fp": 0,
+              "fn": 1,
+              "support": 37,
+              "precision": 1.0,
+              "recall": 0.972972972972973,
+              "f1": 0.9863013698630138,
+              "samples": 30
+            },
+            "contact": {
+              "tp": 44,
+              "fp": 1,
+              "fn": 0,
+              "support": 44,
+              "precision": 0.9777777777777777,
+              "recall": 1.0,
+              "f1": 0.9887640449438202,
+              "samples": 40
+            },
+            "hard_negative": {
+              "tp": 31,
+              "fp": 7,
+              "fn": 4,
+              "support": 35,
+              "precision": 0.8157894736842105,
+              "recall": 0.8857142857142857,
+              "f1": 0.8493150684931505,
+              "samples": 60
+            },
+            "identity": {
+              "tp": 54,
+              "fp": 2,
+              "fn": 1,
+              "support": 55,
+              "precision": 0.9642857142857143,
+              "recall": 0.9818181818181818,
+              "f1": 0.972972972972973,
+              "samples": 50
+            },
+            "mobile_money": {
+              "tp": 39,
+              "fp": 2,
+              "fn": 2,
+              "support": 41,
+              "precision": 0.9512195121951219,
+              "recall": 0.9512195121951219,
+              "f1": 0.9512195121951219,
+              "samples": 35
+            },
+            "technical": {
+              "tp": 37,
+              "fp": 3,
+              "fn": 0,
+              "support": 37,
+              "precision": 0.925,
+              "recall": 1.0,
+              "f1": 0.961038961038961,
+              "samples": 35
+            }
+          },
+          "by_source": {
+            "NER": {
+              "tp": 132,
+              "fp": 18,
+              "precision": 0.88
+            },
+            "REGEX": {
+              "tp": 162,
+              "fp": 0,
+              "precision": 1.0
+            }
+          }
+        },
+        "task_b": {
+          "status": "not_evaluated",
+          "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+        },
+        "benchmark": "Anonymis Benchmark v1",
+        "mode": "hybrid",
+        "metadata": {
+          "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+          "python": "3.14.6",
+          "platform": "Windows-11-10.0.26200-SP0",
+          "packages": {
+            "pydantic": "2.13.5",
+            "transformers": "4.57.6",
+            "torch": "2.14.0",
+            "tokenizers": "0.22.2",
+            "sentencepiece": "0.2.2",
+            "huggingface-hub": "0.36.2",
+            "safetensors": "0.8.0"
+          },
+          "offline": true,
+          "device": "cpu",
+          "seed": 0,
+          "torch_threads": 1,
+          "model_name": "cmarkea/distilcamembert-base-ner",
+          "min_score": 0.7,
+          "ner_used": true,
+          "source_sha256": {
+            "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+            "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+            "backend/app/detectors/regex_detector.py": "5d0667133c1c8e942250393c1e9b147e57d98d2276333799bae4ee1f38ec1438",
+            "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+            "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+            "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+            "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+            "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+            "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+            "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+            "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+            "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+            "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+            "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+            "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+            "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+          },
+          "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+          "git_dirty": true,
+          "model_revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+          "model_files_sha256": {
+            "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+            "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+            "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+            "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+          }
+        },
+        "error_patterns": {
+          "false_positives": [
+            {
+              "label": "AUTRE",
+              "text": "Mixx",
+              "count": 2
+            },
+            {
+              "label": "AUTRE",
+              "text": "UUID",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Louise d",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Arven",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "PDF",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Sika Adomé",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Coopérative Étoile des Plateau",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "Kokou Nambé",
+              "count": 1
+            },
+            {
+              "label": "LIEU",
+              "text": "Flooz",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "Bearer",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "VPN",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "KEY",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "HTTP 403",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "IPv4.",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "RFC",
+              "count": 1
+            },
+            {
+              "label": "AUTRE",
+              "text": "HTTP",
+              "count": 1
+            }
+          ],
+          "false_negatives": [
+            {
+              "label": "PERSONNE",
+              "text": "Dodzi Ananou",
+              "count": 2
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Flooz",
+              "count": 2
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Mixx",
+              "count": 2
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Louise d'Arven",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Sika Adomé",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Coopérative Étoile des Plateaux",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Kokou Nambé",
+              "count": 1
+            },
+            {
+              "label": "PERSONNE",
+              "text": "Mawéna",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Atelier Nuage Vert",
+              "count": 1
+            },
+            {
+              "label": "ORGANISATION",
+              "text": "Collectif Rivage Clair",
+              "count": 1
+            }
+          ],
+          "overlap_confusions": [
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "PERSONNE",
+              "reason": "boundary_or_label",
+              "count": 2
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 2
+            },
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "ORGANISATION",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "ORGANISATION",
+              "reason": "boundary_or_label",
+              "count": 1
+            },
+            {
+              "expected_label": "PERSONNE",
+              "predicted_label": "AUTRE",
+              "reason": "wrong_label",
+              "count": 1
+            },
+            {
+              "expected_label": "ORGANISATION",
+              "predicted_label": "LIEU",
+              "reason": "wrong_label",
+              "count": 1
+            }
+          ]
+        }
+      },
+      "corrected_fn": [
+        {
+          "id": "ai_prompt_009",
+          "category": "ai_prompt",
+          "text": "84620197530",
+          "label": "NUMERO_COMPTE",
+          "start": 42,
+          "end": 53,
+          "sensitive": true
+        },
+        {
+          "id": "contact_035",
+          "category": "contact",
+          "text": "+33 (0)6 84 20 17 93",
+          "label": "TELEPHONE",
+          "start": 37,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "contact_036",
+          "category": "contact",
+          "text": "91.64.08.27",
+          "label": "TELEPHONE",
+          "start": 38,
+          "end": 49,
+          "sensitive": true
+        },
+        {
+          "id": "contact_038",
+          "category": "contact",
+          "text": "+228 97 40 62 18",
+          "label": "TELEPHONE",
+          "start": 16,
+          "end": 32,
+          "sensitive": true
+        },
+        {
+          "id": "hard_negative_052",
+          "category": "hard_negative",
+          "text": "FICTTGLOXXX",
+          "label": "BIC",
+          "start": 42,
+          "end": 53,
+          "sensitive": false
+        },
+        {
+          "id": "identity_034",
+          "category": "identity",
+          "text": "18 août 1990",
+          "label": "DATE_NAISSANCE",
+          "start": 42,
+          "end": 54,
+          "sensitive": true
+        },
+        {
+          "id": "identity_038",
+          "category": "identity",
+          "text": "CI8842071",
+          "label": "NUMERO_CNI",
+          "start": 41,
+          "end": 50,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_009",
+          "category": "mobile_money",
+          "text": "DEMOFRPPXXX",
+          "label": "BIC",
+          "start": 44,
+          "end": 55,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_022",
+          "category": "mobile_money",
+          "text": "ACC-5702846",
+          "label": "NUMERO_COMPTE",
+          "start": 19,
+          "end": 30,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_035",
+          "category": "mobile_money",
+          "text": "019746820531",
+          "label": "NUMERO_COMPTE",
+          "start": 43,
+          "end": 55,
+          "sensitive": true
+        },
+        {
+          "id": "technical_026",
+          "category": "technical",
+          "text": "QuotedFakeKey_684201abc",
+          "label": "CLE_API",
+          "start": 34,
+          "end": 57,
+          "sensitive": true
+        },
+        {
+          "id": "technical_027",
+          "category": "technical",
+          "text": "QuotedFakeToken_684201abc",
+          "label": "TOKEN_SECRET",
+          "start": 30,
+          "end": 55,
+          "sensitive": true
+        },
+        {
+          "id": "technical_035",
+          "category": "technical",
+          "text": "compte_prive_6842",
+          "label": "IDENTIFIANT_UTILISATEUR",
+          "start": 11,
+          "end": 28,
+          "sensitive": true
+        }
+      ],
+      "remaining_fn": [
+        {
+          "id": "african_context_006",
+          "category": "african_context",
+          "text": "Sika Adomé",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 10,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_042",
+          "category": "african_context",
+          "text": "Coopérative Étoile des Plateaux",
+          "label": "ORGANISATION",
+          "start": 25,
+          "end": 56,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_043",
+          "category": "african_context",
+          "text": "Dodzi Ananou",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 12,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_047",
+          "category": "african_context",
+          "text": "Kokou Nambé",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 24,
+          "sensitive": true
+        },
+        {
+          "id": "african_context_048",
+          "category": "african_context",
+          "text": "Mawéna",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 19,
+          "sensitive": true
+        },
+        {
+          "id": "ai_prompt_011",
+          "category": "ai_prompt",
+          "text": "Dodzi Ananou",
+          "label": "PERSONNE",
+          "start": 15,
+          "end": 27,
+          "sensitive": true
+        },
+        {
+          "id": "hard_negative_041",
+          "category": "hard_negative",
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 0,
+          "end": 5,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_042",
+          "category": "hard_negative",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 38,
+          "end": 42,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_043",
+          "category": "hard_negative",
+          "text": "Atelier Nuage Vert",
+          "label": "ORGANISATION",
+          "start": 19,
+          "end": 37,
+          "sensitive": false
+        },
+        {
+          "id": "hard_negative_044",
+          "category": "hard_negative",
+          "text": "Collectif Rivage Clair",
+          "label": "ORGANISATION",
+          "start": 33,
+          "end": 55,
+          "sensitive": false
+        },
+        {
+          "id": "identity_019",
+          "category": "identity",
+          "text": "Louise d'Arven",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 39,
+          "sensitive": true
+        },
+        {
+          "id": "mobile_money_024",
+          "category": "mobile_money",
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 15,
+          "end": 20,
+          "sensitive": false
+        },
+        {
+          "id": "mobile_money_025",
+          "category": "mobile_money",
+          "text": "Mixx",
+          "label": "ORGANISATION",
+          "start": 8,
+          "end": 12,
+          "sensitive": false
+        }
+      ],
+      "new_fn": [],
+      "corrected_fp": [
+        {
+          "id": "hard_negative_007",
+          "category": "hard_negative",
+          "text": "2026-2027",
+          "label": "TELEPHONE",
+          "start": 17,
+          "end": 26,
+          "source": "REGEX",
+          "score": 1.0
+        },
+        {
+          "id": "hard_negative_052",
+          "category": "hard_negative",
+          "text": "FICTTGLOXXX",
+          "label": "AUTRE",
+          "start": 42,
+          "end": 53,
+          "source": "NER",
+          "score": 0.928565263748169
+        },
+        {
+          "id": "technical_026",
+          "category": "technical",
+          "text": "QuotedFakeKey_684201abc",
+          "label": "AUTRE",
+          "start": 34,
+          "end": 57,
+          "source": "NER",
+          "score": 0.9416456818580627
+        },
+        {
+          "id": "technical_027",
+          "category": "technical",
+          "text": "QuotedFakeToken_684201abc",
+          "label": "AUTRE",
+          "start": 30,
+          "end": 55,
+          "source": "NER",
+          "score": 0.9511093497276306
+        }
+      ],
+      "remaining_fp": [
+        {
+          "id": "african_context_006",
+          "category": "african_context",
+          "text": "Sika Adomé",
+          "label": "ORGANISATION",
+          "start": 0,
+          "end": 10,
+          "source": "NER",
+          "score": 0.9635958671569824
+        },
+        {
+          "id": "african_context_042",
+          "category": "african_context",
+          "text": "Coopérative Étoile des Plateau",
+          "label": "ORGANISATION",
+          "start": 25,
+          "end": 55,
+          "source": "NER",
+          "score": 0.7640864253044128
+        },
+        {
+          "id": "african_context_047",
+          "category": "african_context",
+          "text": "Kokou Nambé",
+          "label": "AUTRE",
+          "start": 13,
+          "end": 24,
+          "source": "NER",
+          "score": 0.9566400647163391
+        },
+        {
+          "id": "contact_038",
+          "category": "contact",
+          "text": "PDF",
+          "label": "AUTRE",
+          "start": 41,
+          "end": 44,
+          "source": "NER",
+          "score": 0.9519628286361694
+        },
+        {
+          "id": "hard_negative_002",
+          "category": "hard_negative",
+          "text": "HTTP 403",
+          "label": "AUTRE",
+          "start": 30,
+          "end": 38,
+          "source": "NER",
+          "score": 0.7099266648292542
+        },
+        {
+          "id": "hard_negative_012",
+          "category": "hard_negative",
+          "text": "UUID",
+          "label": "AUTRE",
+          "start": 3,
+          "end": 7,
+          "source": "NER",
+          "score": 0.9072815775871277
+        },
+        {
+          "id": "hard_negative_015",
+          "category": "hard_negative",
+          "text": "IPv4.",
+          "label": "AUTRE",
+          "start": 48,
+          "end": 53,
+          "source": "NER",
+          "score": 0.987443745136261
+        },
+        {
+          "id": "hard_negative_030",
+          "category": "hard_negative",
+          "text": "RFC",
+          "label": "AUTRE",
+          "start": 22,
+          "end": 25,
+          "source": "NER",
+          "score": 0.9797518849372864
+        },
+        {
+          "id": "hard_negative_030",
+          "category": "hard_negative",
+          "text": "HTTP",
+          "label": "AUTRE",
+          "start": 53,
+          "end": 57,
+          "source": "NER",
+          "score": 0.9778807163238525
+        },
+        {
+          "id": "hard_negative_042",
+          "category": "hard_negative",
+          "text": "Mixx",
+          "label": "AUTRE",
+          "start": 38,
+          "end": 42,
+          "source": "NER",
+          "score": 0.9637858867645264
+        },
+        {
+          "id": "hard_negative_056",
+          "category": "hard_negative",
+          "text": "UUID",
+          "label": "AUTRE",
+          "start": 37,
+          "end": 41,
+          "source": "NER",
+          "score": 0.8236019015312195
+        },
+        {
+          "id": "identity_019",
+          "category": "identity",
+          "text": "Louise d",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 33,
+          "source": "NER",
+          "score": 0.9908771514892578
+        },
+        {
+          "id": "identity_019",
+          "category": "identity",
+          "text": "Arven",
+          "label": "PERSONNE",
+          "start": 34,
+          "end": 39,
+          "source": "NER",
+          "score": 0.9951897859573364
+        },
+        {
+          "id": "mobile_money_024",
+          "category": "mobile_money",
+          "text": "Flooz",
+          "label": "LIEU",
+          "start": 15,
+          "end": 20,
+          "source": "NER",
+          "score": 0.8870751857757568
+        },
+        {
+          "id": "mobile_money_025",
+          "category": "mobile_money",
+          "text": "Mixx",
+          "label": "AUTRE",
+          "start": 8,
+          "end": 12,
+          "source": "NER",
+          "score": 0.9427717924118042
+        },
+        {
+          "id": "technical_002",
+          "category": "technical",
+          "text": "Bearer",
+          "label": "AUTRE",
+          "start": 15,
+          "end": 21,
+          "source": "NER",
+          "score": 0.7683864235877991
+        },
+        {
+          "id": "technical_022",
+          "category": "technical",
+          "text": "VPN",
+          "label": "AUTRE",
+          "start": 21,
+          "end": 24,
+          "source": "NER",
+          "score": 0.7112491130828857
+        },
+        {
+          "id": "technical_026",
+          "category": "technical",
+          "text": "KEY",
+          "label": "AUTRE",
+          "start": 29,
+          "end": 32,
+          "source": "NER",
+          "score": 0.8552324175834656
+        }
+      ],
+      "new_fp": []
+    }
+  },
+  "independent_restriction_probes": [
+    {
+      "description": "BIC en minuscules",
+      "text": "BIC : zzzzfr2axxx",
+      "before": [
+        {
+          "label": "BIC",
+          "text": "zzzzfr2axxx"
+        }
+      ],
+      "after": []
+    },
+    {
+      "description": "CNI séparée par un saut de ligne",
+      "text": "CNI\nZX9381704",
+      "before": [
+        {
+          "label": "NUMERO_CNI",
+          "text": "ZX9381704"
+        }
+      ],
+      "after": [
+        {
+          "label": "NUMERO_CNI",
+          "text": "ZX9381704"
+        }
+      ]
+    },
+    {
+      "description": "Compte séparé par un saut de ligne",
+      "text": "compte bancaire\n108573649201",
+      "before": [
+        {
+          "label": "NUMERO_COMPTE",
+          "text": "108573649201"
+        }
+      ],
+      "after": [
+        {
+          "label": "NUMERO_COMPTE",
+          "text": "108573649201"
+        }
+      ]
+    },
+    {
+      "description": "Téléphone ambigu au format de plage d’années",
+      "text": "Téléphone : 2041-2042",
+      "before": [
+        {
+          "label": "TELEPHONE",
+          "text": "2041-2042"
+        }
+      ],
+      "after": []
+    }
+  ]
+}

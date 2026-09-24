@@ -1,0 +1,1161 @@
+{
+  "regex": {
+    "samples": 300,
+    "expected_entities": 307,
+    "task_a": {
+      "matching": "exact_label_and_span",
+      "global": {
+        "tp": 149,
+        "fp": 1,
+        "fn": 158,
+        "support": 307,
+        "precision": 0.9933333333333333,
+        "recall": 0.48534201954397393,
+        "f1": 0.6520787746170678
+      },
+      "by_label": {
+        "ADRESSE_IP": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ADRESSE_MAC": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "BIC": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "support": 3,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "CARTE_BANCAIRE": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "CLE_API": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "support": 9,
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "CODE_POSTAL": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DATE_EXPIRATION": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DATE_NAISSANCE": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889
+        },
+        "EMAIL": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 0,
+          "support": 31,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IBAN": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IDENTIFIANT": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IDENTIFIANT_UTILISATEUR": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "support": 8,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "LIEU": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 34,
+          "support": 34,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NUMERO_CNI": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "NUMERO_COMPTE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285715
+        },
+        "NUMERO_PASSEPORT": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "NUMERO_PERMIS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "NUMERO_SECURITE_SOCIALE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ORGANISATION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 14,
+          "support": 14,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "PERSONNE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 97,
+          "support": 97,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "PLAQUE_IMMATRICULATION": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "TELEPHONE": {
+          "tp": 36,
+          "fp": 1,
+          "fn": 3,
+          "support": 39,
+          "precision": 0.972972972972973,
+          "recall": 0.9230769230769231,
+          "f1": 0.9473684210526315
+        },
+        "TOKEN_SECRET": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "support": 9,
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "URL": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "UUID": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_category": {
+        "african_context": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 56,
+          "support": 58,
+          "precision": 1.0,
+          "recall": 0.034482758620689655,
+          "f1": 0.06666666666666667,
+          "samples": 50
+        },
+        "ai_prompt": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 19,
+          "support": 37,
+          "precision": 1.0,
+          "recall": 0.4864864864864865,
+          "f1": 0.6545454545454547,
+          "samples": 30
+        },
+        "contact": {
+          "tp": 40,
+          "fp": 0,
+          "fn": 4,
+          "support": 44,
+          "precision": 1.0,
+          "recall": 0.9090909090909091,
+          "f1": 0.9523809523809523,
+          "samples": 40
+        },
+        "hard_negative": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 21,
+          "support": 35,
+          "precision": 0.9333333333333333,
+          "recall": 0.4,
+          "f1": 0.5599999999999999,
+          "samples": 60
+        },
+        "identity": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 38,
+          "support": 55,
+          "precision": 1.0,
+          "recall": 0.3090909090909091,
+          "f1": 0.4722222222222222,
+          "samples": 50
+        },
+        "mobile_money": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 16,
+          "support": 41,
+          "precision": 1.0,
+          "recall": 0.6097560975609756,
+          "f1": 0.7575757575757575,
+          "samples": 35
+        },
+        "technical": {
+          "tp": 33,
+          "fp": 0,
+          "fn": 4,
+          "support": 37,
+          "precision": 1.0,
+          "recall": 0.8918918918918919,
+          "f1": 0.9428571428571428,
+          "samples": 35
+        }
+      },
+      "by_source": {
+        "REGEX": {
+          "tp": 149,
+          "fp": 1,
+          "precision": 0.9933333333333333
+        }
+      }
+    },
+    "task_b": {
+      "status": "not_evaluated",
+      "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+    },
+    "benchmark": "Anonymis Benchmark v1",
+    "mode": "regex",
+    "metadata": {
+      "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+      "python": "3.14.6",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "pydantic": "2.13.5",
+        "transformers": "4.57.6",
+        "torch": "2.14.0",
+        "tokenizers": "0.22.2",
+        "sentencepiece": "0.2.2",
+        "huggingface-hub": "0.36.2",
+        "safetensors": "0.8.0"
+      },
+      "offline": true,
+      "device": "cpu",
+      "seed": 0,
+      "torch_threads": null,
+      "model_name": "cmarkea/distilcamembert-base-ner",
+      "min_score": 0.7,
+      "ner_used": false,
+      "source_sha256": {
+        "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+        "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+        "backend/app/detectors/regex_detector.py": "b9d301eaf98345de11f53b54d414d1e9ec78c3293b43b38cf5947cd2c6b390d8",
+        "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+        "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+        "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+        "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+        "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+        "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+        "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+        "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+        "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+        "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+        "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+        "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+        "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+      },
+      "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+      "git_dirty": true
+    }
+  },
+  "ner": {
+    "samples": 300,
+    "expected_entities": 307,
+    "task_a": {
+      "matching": "exact_label_and_span",
+      "global": {
+        "tp": 132,
+        "fp": 43,
+        "fn": 175,
+        "support": 307,
+        "precision": 0.7542857142857143,
+        "recall": 0.42996742671009774,
+        "f1": 0.5477178423236514
+      },
+      "by_label": {
+        "ADRESSE_IP": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ADRESSE_MAC": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "AUTRE": {
+          "tp": 0,
+          "fp": 35,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "BIC": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CARTE_BANCAIRE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CLE_API": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CODE_POSTAL": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "DATE_EXPIRATION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "DATE_NAISSANCE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "EMAIL": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 31,
+          "support": 31,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "IBAN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "IDENTIFIANT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "IDENTIFIANT_UTILISATEUR": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "support": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "LIEU": {
+          "tp": 34,
+          "fp": 2,
+          "fn": 0,
+          "support": 34,
+          "precision": 0.9444444444444444,
+          "recall": 1.0,
+          "f1": 0.9714285714285714
+        },
+        "NUMERO_CNI": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NUMERO_COMPTE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NUMERO_PASSEPORT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "support": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NUMERO_PERMIS": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "NUMERO_SECURITE_SOCIALE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "support": 2,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "ORGANISATION": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 7,
+          "support": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.5,
+          "f1": 0.6086956521739131
+        },
+        "PERSONNE": {
+          "tp": 91,
+          "fp": 4,
+          "fn": 6,
+          "support": 97,
+          "precision": 0.9578947368421052,
+          "recall": 0.9381443298969072,
+          "f1": 0.9479166666666666
+        },
+        "PLAQUE_IMMATRICULATION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "TELEPHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 39,
+          "support": 39,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "TOKEN_SECRET": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "support": 9,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "URL": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "support": 7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UUID": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "support": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "by_category": {
+        "african_context": {
+          "tp": 51,
+          "fp": 3,
+          "fn": 7,
+          "support": 58,
+          "precision": 0.9444444444444444,
+          "recall": 0.8793103448275862,
+          "f1": 0.9107142857142858,
+          "samples": 50
+        },
+        "ai_prompt": {
+          "tp": 17,
+          "fp": 4,
+          "fn": 20,
+          "support": 37,
+          "precision": 0.8095238095238095,
+          "recall": 0.4594594594594595,
+          "f1": 0.5862068965517242,
+          "samples": 30
+        },
+        "contact": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 43,
+          "support": 44,
+          "precision": 0.25,
+          "recall": 0.022727272727272728,
+          "f1": 0.04166666666666667,
+          "samples": 40
+        },
+        "hard_negative": {
+          "tp": 16,
+          "fp": 8,
+          "fn": 19,
+          "support": 35,
+          "precision": 0.6666666666666666,
+          "recall": 0.45714285714285713,
+          "f1": 0.5423728813559322,
+          "samples": 60
+        },
+        "identity": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 20,
+          "support": 55,
+          "precision": 0.8974358974358975,
+          "recall": 0.6363636363636364,
+          "f1": 0.7446808510638298,
+          "samples": 50
+        },
+        "mobile_money": {
+          "tp": 11,
+          "fp": 4,
+          "fn": 30,
+          "support": 41,
+          "precision": 0.7333333333333333,
+          "recall": 0.2682926829268293,
+          "f1": 0.3928571428571429,
+          "samples": 35
+        },
+        "technical": {
+          "tp": 1,
+          "fp": 17,
+          "fn": 36,
+          "support": 37,
+          "precision": 0.05555555555555555,
+          "recall": 0.02702702702702703,
+          "f1": 0.03636363636363636,
+          "samples": 35
+        }
+      },
+      "by_source": {
+        "NER": {
+          "tp": 132,
+          "fp": 43,
+          "precision": 0.7542857142857143
+        }
+      }
+    },
+    "task_b": {
+      "status": "not_evaluated",
+      "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+    },
+    "benchmark": "Anonymis Benchmark v1",
+    "mode": "ner",
+    "metadata": {
+      "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+      "python": "3.14.6",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "pydantic": "2.13.5",
+        "transformers": "4.57.6",
+        "torch": "2.14.0",
+        "tokenizers": "0.22.2",
+        "sentencepiece": "0.2.2",
+        "huggingface-hub": "0.36.2",
+        "safetensors": "0.8.0"
+      },
+      "offline": true,
+      "device": "cpu",
+      "seed": 0,
+      "torch_threads": 1,
+      "model_name": "cmarkea/distilcamembert-base-ner",
+      "min_score": 0.7,
+      "ner_used": true,
+      "source_sha256": {
+        "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+        "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+        "backend/app/detectors/regex_detector.py": "b9d301eaf98345de11f53b54d414d1e9ec78c3293b43b38cf5947cd2c6b390d8",
+        "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+        "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+        "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+        "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+        "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+        "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+        "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+        "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+        "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+        "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+        "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+        "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+        "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+      },
+      "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+      "git_dirty": true,
+      "model_revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+      "model_files_sha256": {
+        "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+        "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+        "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+        "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+      }
+    }
+  },
+  "hybrid": {
+    "samples": 300,
+    "expected_entities": 307,
+    "task_a": {
+      "matching": "exact_label_and_span",
+      "global": {
+        "tp": 281,
+        "fp": 22,
+        "fn": 26,
+        "support": 307,
+        "precision": 0.9273927392739274,
+        "recall": 0.9153094462540716,
+        "f1": 0.921311475409836
+      },
+      "by_label": {
+        "ADRESSE_IP": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ADRESSE_MAC": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "AUTRE": {
+          "tp": 0,
+          "fp": 16,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "BIC": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "support": 3,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "CARTE_BANCAIRE": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "CLE_API": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "support": 9,
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "CODE_POSTAL": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DATE_EXPIRATION": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "DATE_NAISSANCE": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.888888888888889
+        },
+        "EMAIL": {
+          "tp": 31,
+          "fp": 0,
+          "fn": 0,
+          "support": 31,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IBAN": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IDENTIFIANT": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "IDENTIFIANT_UTILISATEUR": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 1,
+          "support": 8,
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        "LIEU": {
+          "tp": 34,
+          "fp": 1,
+          "fn": 0,
+          "support": 34,
+          "precision": 0.9714285714285714,
+          "recall": 1.0,
+          "f1": 0.9855072463768115
+        },
+        "NUMERO_CNI": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "NUMERO_COMPTE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1": 0.5714285714285715
+        },
+        "NUMERO_PASSEPORT": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "NUMERO_PERMIS": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "NUMERO_SECURITE_SOCIALE": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ORGANISATION": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 7,
+          "support": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.5,
+          "f1": 0.6086956521739131
+        },
+        "PERSONNE": {
+          "tp": 91,
+          "fp": 2,
+          "fn": 6,
+          "support": 97,
+          "precision": 0.978494623655914,
+          "recall": 0.9381443298969072,
+          "f1": 0.9578947368421052
+        },
+        "PLAQUE_IMMATRICULATION": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "TELEPHONE": {
+          "tp": 36,
+          "fp": 1,
+          "fn": 3,
+          "support": 39,
+          "precision": 0.972972972972973,
+          "recall": 0.9230769230769231,
+          "f1": 0.9473684210526315
+        },
+        "TOKEN_SECRET": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "support": 9,
+          "precision": 1.0,
+          "recall": 0.8888888888888888,
+          "f1": 0.9411764705882353
+        },
+        "URL": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "support": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "UUID": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "support": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "by_category": {
+        "african_context": {
+          "tp": 53,
+          "fp": 3,
+          "fn": 5,
+          "support": 58,
+          "precision": 0.9464285714285714,
+          "recall": 0.9137931034482759,
+          "f1": 0.9298245614035087,
+          "samples": 50
+        },
+        "ai_prompt": {
+          "tp": 35,
+          "fp": 0,
+          "fn": 2,
+          "support": 37,
+          "precision": 1.0,
+          "recall": 0.9459459459459459,
+          "f1": 0.9722222222222222,
+          "samples": 30
+        },
+        "contact": {
+          "tp": 41,
+          "fp": 1,
+          "fn": 3,
+          "support": 44,
+          "precision": 0.9761904761904762,
+          "recall": 0.9318181818181818,
+          "f1": 0.9534883720930233,
+          "samples": 40
+        },
+        "hard_negative": {
+          "tp": 30,
+          "fp": 9,
+          "fn": 5,
+          "support": 35,
+          "precision": 0.7692307692307693,
+          "recall": 0.8571428571428571,
+          "f1": 0.8108108108108107,
+          "samples": 60
+        },
+        "identity": {
+          "tp": 52,
+          "fp": 2,
+          "fn": 3,
+          "support": 55,
+          "precision": 0.9629629629629629,
+          "recall": 0.9454545454545454,
+          "f1": 0.9541284403669724,
+          "samples": 50
+        },
+        "mobile_money": {
+          "tp": 36,
+          "fp": 2,
+          "fn": 5,
+          "support": 41,
+          "precision": 0.9473684210526315,
+          "recall": 0.8780487804878049,
+          "f1": 0.9113924050632912,
+          "samples": 35
+        },
+        "technical": {
+          "tp": 34,
+          "fp": 5,
+          "fn": 3,
+          "support": 37,
+          "precision": 0.8717948717948718,
+          "recall": 0.918918918918919,
+          "f1": 0.8947368421052632,
+          "samples": 35
+        }
+      },
+      "by_source": {
+        "NER": {
+          "tp": 132,
+          "fp": 21,
+          "precision": 0.8627450980392157
+        },
+        "REGEX": {
+          "tp": 149,
+          "fp": 1,
+          "precision": 0.9933333333333333
+        }
+      }
+    },
+    "task_b": {
+      "status": "not_evaluated",
+      "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+    },
+    "benchmark": "Anonymis Benchmark v1",
+    "mode": "hybrid",
+    "metadata": {
+      "dataset_sha256": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+      "python": "3.14.6",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "pydantic": "2.13.5",
+        "transformers": "4.57.6",
+        "torch": "2.14.0",
+        "tokenizers": "0.22.2",
+        "sentencepiece": "0.2.2",
+        "huggingface-hub": "0.36.2",
+        "safetensors": "0.8.0"
+      },
+      "offline": true,
+      "device": "cpu",
+      "seed": 0,
+      "torch_threads": 1,
+      "model_name": "cmarkea/distilcamembert-base-ner",
+      "min_score": 0.7,
+      "ner_used": true,
+      "source_sha256": {
+        "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+        "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+        "backend/app/detectors/regex_detector.py": "b9d301eaf98345de11f53b54d414d1e9ec78c3293b43b38cf5947cd2c6b390d8",
+        "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+        "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+        "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+        "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+        "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+        "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+        "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+        "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+        "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+        "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+        "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+        "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+        "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+      },
+      "git_commit": "c367aab3532b651b2924e208ee4897dd24bd295f",
+      "git_dirty": true,
+      "model_revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+      "model_files_sha256": {
+        "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+        "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+        "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+        "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+      }
+    }
+  }
+}

@@ -1,0 +1,307 @@
+# identity
+Le dossier de candidature porte le nom de [[PERSONNE|Élodie Marceau]].
+[[PERSONNE|Nabil Ravel]] a signé le reçu à ma place.
+Sur ma fiche, remplace le prénom par [[PERSONNE|Solène]].
+Salut c'est [[PERSONNE|Malo Desforges]], j'ai oublié mon badge.
+La patiente [[PERSONNE|Inès Valcour]] attend son attestation.
+Nom du locataire : [[PERSONNE|Abel Montreux]] ; bail renouvelé.
+J'autorise [[PERSONNE|Maëlle Duroy]] à récupérer mon courrier.
+Qui a ajouté [[PERSONNE|Rachid Belorme]] à cette liste privée ?
+Mon enfant s'appelle [[PERSONNE|Lina Vernet]], garde cette fiche confidentielle.
+Veuillez adresser le contrat à Mme [[PERSONNE|Diane Clerbois]].
+Signature manuscrite retranscrite : [[PERSONNE|Tariq Norelle]].
+Le compte appartient à [[PERSONNE|Anaïs Pelcourt]], pas à [[PERSONNE|Noé Pelcourt]].
+je suis [[PERSONNE|Célia Bréant]] et jai perdu l'accès au dossier.
+Dans le registre interne, chercher « [[PERSONNE|Yanis Delorme]] ».
+Le responsable de mon suivi médical est [[PERSONNE|Hugo Sernac]].
+L'entretien individuel de [[PERSONNE|Fatima Lorain]] est reporté.
+[[PERSONNE|Émile Carvaux]] : présent ; [[PERSONNE|Rose Ménardel]] : absente.
+La procuration mentionne [[PERSONNE|Samira Vaucel]].
+Mon nom de naissance est [[PERSONNE|Louise d'Arven]].
+Prénom composé de la bénéficiaire : [[PERSONNE|Anne-Lise Moreno]].
+Le billet a été réservé pour [[PERSONNE|Ibrahim Tessier]].
+Veuillez retirer [[PERSONNE|Nora Belval]] du document partagé.
+Contact d'urgence personnel : [[PERSONNE|Lucien Féral]].
+Je soussignée [[PERSONNE|Éva Charnel]], accepte le rendez-vous.
+Sur l'enveloppe il est écrit [[PERSONNE|Sofiane Mérive]].
+Le certificat est destiné à [[PERSONNE|Chloé Vannier]].
+Note vocale : « appelle [[PERSONNE|Bilal Orcey]] quand tu peux ».
+La bénéficiaire [[PERSONNE|Mina Fresnel]] demande une copie.
+Mon collègue [[PERSONNE|Oscar Danvel]] a joint sa fiche de paie.
+Au dos de la carte : [[PERSONNE|Aïcha Morlac]].
+[[PERSONNE|Léon Bressac]] est né le [[DATE_NAISSANCE|07/11/1987]].
+Date de naissance : [[DATE_NAISSANCE|24-06-1993]], nom : [[PERSONNE|Salomé Rivard]].
+Ma naissance : [[DATE_NAISSANCE|03.02.2001]] ; corrige seulement le mois.
+Le dossier privé indique une naissance le [[DATE_NAISSANCE|18 août 1990]].
+Mon passeport : [[NUMERO_PASSEPORT|ZX8046312]], délivré récemment.
+Pour le visa, voici le n° de passeport [[NUMERO_PASSEPORT|QP7721946]].
+CNI : [[NUMERO_CNI|TG-86024175]], copie jointe au contrat.
+La carte d'identité de la salariée porte [[NUMERO_CNI|CI8842071]].
+Permis de conduire : [[NUMERO_PERMIS|PC-572064]], document personnel.
+Le chauffeur a fourni son permis [[NUMERO_PERMIS|DL908246]].
+Numéro de sécurité sociale : [[NUMERO_SECURITE_SOCIALE|2 93 06 75 842 119 38]].
+Sur mon assurance, sécurité sociale = [[NUMERO_SECURITE_SOCIALE|187115943207615]].
+Identifiant dossier : [[IDENTIFIANT|DOS-6842]], réservé au service médical.
+Référence client : [[IDENTIFIANT|CLT-97531]], ne la publie pas.
+Mon identifiant utilisateur : [[IDENTIFIANT_UTILISATEUR|celia.privee]].
+Login = [[IDENTIFIANT_UTILISATEUR|malo_47]], oublié depuis hier.
+La voiture familiale porte la plaque [[PLAQUE_IMMATRICULATION|TG 4826 AB]].
+Code postal : [[CODE_POSTAL|64120]], dans mon adresse de livraison.
+Mon titre expire le [[DATE_EXPIRATION|19/04/2029]].
+La même personne signe [[PERSONNE|Élodie Marceau]], puis [[PERSONNE|Élodie Marceau]] sur la seconde page.
+# contact
+Tu peux me joindre ce soir au [[TELEPHONE|+228 91 46 08 32]].
+Envoie mon relevé à [[EMAIL|releve.prive47@example.org]], merci.
+Numéro perso changé : [[TELEPHONE|+22897426018]].
+J'ai laissé mon adresse [[EMAIL|awa.stage26@example.net]] sur le formulaire.
+Allô, rappelle au [[TELEPHONE|70 48 16 92]] après le travail.
+Pour la livraison privée, tél. [[TELEPHONE|+228-96-04-82-17]].
+Mon mail secondaire est [[EMAIL|m.elodie+archive@example.com]].
+Le père de l'élève répond au [[TELEPHONE|+229 01 96 42 08 17]].
+La fiche familiale contient [[EMAIL|famille.ravel@example.org]] et [[TELEPHONE|+33 7 84 26 09 51]].
+Adresse de retour confidentielle : <[[EMAIL|retour.confidentiel@example.net]]>.
+J'ai un numéro ivoirien : [[TELEPHONE|+225 07 48 16 92 30]].
+Écris à [[EMAIL|norelle_82@example.com]] ; je lirai demain.
+Nouveau contact personnel au [[LIEU|Sénégal]] : [[TELEPHONE|+221 78 46 02 91]].
+Pas de vocal svp, SMS au [[TELEPHONE|92-06-84-31]].
+Mon adresse : [[EMAIL|essai.prive@example.org]]. Tu l'as bien reçue ?
+Le numéro sur mon ancien CV était [[TELEPHONE|+228 22 84 16 09]].
+Transfère la réponse vers [[EMAIL|boite.personnelle26@example.net]].
+Portable du tuteur : [[TELEPHONE|+233 24 680 4192]].
+Le formulaire refuse [[EMAIL|prenom.nom-test@example.com]], pourquoi ?
+Appelle mon frère au [[TELEPHONE|+228 79 04 16 82]], il m'attend.
+Mon adresse étudiante a un sous-domaine : [[EMAIL|etudiante@promo.example.org]].
+Je serai joignable en déplacement au [[TELEPHONE|+49 151 68240973]].
+Coordonnées retirées du devis : [[EMAIL|ancien.contact@example.net]].
+Mon fixe de maison : [[TELEPHONE|22 46 80 13]].
+cc, voici le mail demandé [[EMAIL|dossier_686@example.com]] bonne soirée.
+Liste privée : [[TELEPHONE|+228 90 68 24 17]], [[TELEPHONE|+228 98 14 60 23]].
+Mon adresse contient un accent : [[EMAIL|élise.privee@example.org]].
+Évite d'afficher [[TELEPHONE|+228 93 60 42 18]] sur la capture.
+Le champ email vaut « [[EMAIL|inscription.priv42@example.net]] ».
+Compose le [[TELEPHONE|+32 470 86 24 19]] pour me retrouver.
+J'ai saisi mon portable sans espaces : [[TELEPHONE|96420831]].
+Réponds à [[EMAIL|diane.reponse@example.com]], avec copie à [[EMAIL|nabil.copie@example.org]].
+Le dossier mentionne mon ancien téléphone [[TELEPHONE|+228 71 84 02 69]].
+Nouvelle boîte personnelle : [[EMAIL|contact-prive@messagerie.example.net]].
+Sur le billet, mon contact est écrit [[TELEPHONE|+33 (0)6 84 20 17 93]].
+Mon mobile apparaît avec des points : [[TELEPHONE|91.64.08.27]].
+Adresse épelée par erreur : [[EMAIL|solene.ravel@example.org]] ; corrige le message autour.
+Il faut masquer [[TELEPHONE|+228 97 40 62 18]] dans le PDF de ma facture.
+Le tableau privé a pour cellule [[EMAIL|suivi+patient48@example.com]].
+☎ [[TELEPHONE|+228 92 80 46 13]] — c'est mon numéro, garde-le pour toi.
+# african_context
+Le dossier de [[PERSONNE|Mawena Dossouvi]] est prêt pour la signature.
+[[PERSONNE|Kodjovi Améwou]] demande que son nom soit retiré du groupe.
+Je loge chez [[PERSONNE|Afi Kpélavi]] à [[LIEU|Agoè]].
+Passe chez moi à [[LIEU|Adidogomé]], derrière le grand manguier.
+Mon adresse actuelle est à [[LIEU|Lomé]], près du terrain rouge.
+[[PERSONNE|Sika Adomé]] a perdu sa carte de mutuelle.
+Le colis de [[PERSONNE|Kokou Nambé]] attend devant la concession.
+Bonsoir grand frère, c'est [[PERSONNE|Komlan Sédjro]], on se voit demain.
+La patiente [[PERSONNE|Abla Kouvon]] habite à [[LIEU|Kpalimé]].
+Notre locataire [[PERSONNE|Yawa Agbénou]] règle le loyer vendredi.
+Sur mon dossier, ville de naissance : [[LIEU|Sokodé]].
+[[PERSONNE|Essozimna Tchalim]] m'a confié son bulletin.
+Le témoin [[PERSONNE|Dédé Aglamé]] sera présent à l'entretien.
+J'habite à [[LIEU|Bè]], dans la rue derrière le dispensaire.
+Le reçu privé est au nom de [[PERSONNE|Sena Atikpo]].
+Faut appeler [[PERSONNE|Koffi Dégbo]] avant d'arriver chez lui.
+Ma tante [[PERSONNE|Akouvi Sossavi]] réside à [[LIEU|Aného]].
+[[PERSONNE|Fousséni Kpaté]] a demandé une avance personnelle.
+Le carnet de [[PERSONNE|Adjo Bémé]] est resté au bureau.
+Je déménage à [[LIEU|Tsévié]] la semaine prochaine.
+Le bénéficiaire est [[PERSONNE|Komi Adjovi]], numéro [[TELEPHONE|+228 96 28 04 71]].
+« C'est [[PERSONNE|Mawuli Kégnon]] à l'appareil », dit le message vocal.
+Mon domicile est à [[LIEU|Kara]], vers la sortie nord.
+La facture de soins appartient à [[PERSONNE|Aïssata Koumbé]].
+[[PERSONNE|Binta Sogbé]] préfère recevoir son dossier par courrier.
+Mon stage se déroule chez [[ORGANISATION|Atelier Baobab Bleu]], entreprise fictive.
+La société fictive [[ORGANISATION|Savane Pixel Atelier]] apparaît sur ma fiche de paie.
+[[PERSONNE|Mariam Diassé]] a communiqué son adresse à [[LIEU|Cotonou]].
+Mon cousin [[PERSONNE|Saliou Ndaré]] vit à [[LIEU|Dakar]].
+Il s'agit du dossier médical de [[PERSONNE|Aminata Kéramé]].
+La bourse de [[PERSONNE|Adama Sékouvi]] est en attente.
+[[PERSONNE|Fatou Nambala]] a déposé une réclamation nominative.
+Le chauffeur privé [[PERSONNE|Yao Akpémé]] connaît la maison.
+Mon quartier : [[LIEU|Hédzranawoé]] ; portail vert après le kiosque.
+Mme [[PERSONNE|Essi Koudan]] demande une attestation confidentielle.
+[[PERSONNE|Kossi Amegavi]] m'a envoyé son contrat à corriger.
+Patron, c'est [[PERSONNE|Koku Sélomé]], le rendez-vous me concerne.
+Le dossier social de [[PERSONNE|Nana Gbédou]] contient deux pièces.
+Je réside à [[LIEU|Atakpamé]] depuis mon mariage.
+Le responsable fictif [[PERSONNE|Kader Bissavi]] signe la procuration.
+Les papiers de [[PERSONNE|Akossiwa Lamé]] sont dans la pochette.
+Mon employeur fictif est [[ORGANISATION|Coopérative Étoile des Plateaux]].
+[[PERSONNE|Dodzi Ananou]] a perdu l'accès à [[EMAIL|dodzi.prive68@example.org]].
+Merci de retrouver [[PERSONNE|Afi Kpélavi]] dans le fichier, sans diffuser son numéro.
+Mon père [[PERSONNE|Bawè Tchassou]] reçoit sa pension à domicile.
+Le carnet d'élève porte [[PERSONNE|Eyram Folivi]], classe de troisième.
+J'ai écrit « [[PERSONNE|Kokou Nambé]] » avec une faute sur la demande.
+On m'appelle [[PERSONNE|Mawéna]] dans la famille, voici mon dossier.
+L'adresse familiale se trouve à [[LIEU|Ouagadougou]], près de la gare.
+[[PERSONNE|Awa Niénou]] voyage depuis [[LIEU|Abidjan]] pour son traitement.
+# mobile_money
+Mon compte [[ORGANISATION?|Flooz]] utilise le [[TELEPHONE|+228 96 82 04 31]].
+J'ai envoyé 18 500 FCFA sur mon numéro [[ORGANISATION?|Mixx]] [[TELEPHONE|+228 91 08 46 27]].
+Le transfert personnel de [[PERSONNE|Sena Atikpo]] n'est pas arrivé.
+Référence client : [[IDENTIFIANT|MM-684209]], débit contesté de 3 200 FCFA.
+Mon compte bancaire : [[NUMERO_COMPTE|TG8042601975]].
+Voici mon IBAN : [[IBAN|FR76 3000 6000 0112 3456 7890 189]].
+La fiche privée mentionne IBAN [[IBAN|DE89 3704 0044 0532 0130 00]].
+Carte utilisée dans cette simulation : [[CARTE_BANCAIRE|5555 5555 5555 4444]].
+Le code BIC public de la banque fictive est [[BIC?|DEMOFRPPXXX]].
+Retrait refusé sur le portefeuille [[TELEPHONE|+228 70 26 84 19]].
+J'ai confondu le bénéficiaire [[PERSONNE|Mina Fresnel]] avec une autre cliente.
+Numéro de compte = [[NUMERO_COMPTE|87042601953]], à supprimer du mail.
+Mon paiement a utilisé la carte [[CARTE_BANCAIRE|4000 0000 0000 0002]].
+Expiration : [[DATE_EXPIRATION|08/2028]], sur ma carte personnelle.
+L'agent a noté mon nom [[PERSONNE|Abla Kouvon]] sur le reçu privé.
+Mon relevé est envoyé à [[EMAIL|releves.priv73@example.org]].
+Le virement familial concerne [[PERSONNE|Kader Bissavi]], montant 42 000 FCFA.
+SWIFT : [[BIC?|TESTTGLO]], publié dans le guide de cette banque imaginaire.
+L'IBAN du compte de test est [[IBAN|GB82 WEST 1234 5698 7654 32]].
+Le reçu affiche mon mobile [[TELEPHONE|97460821]] et mon solde.
+Annule le transfert vers mon second portefeuille [[TELEPHONE|+228 79 62 04 18]].
+Compte bancaire n° [[NUMERO_COMPTE|ACC-5702846]], titulaire [[PERSONNE|Noé Pelcourt]].
+J'ai payé 7 500 FCFA ; le vendeur conserve [[EMAIL|acheteur.priv81@example.net]].
+Mon historique [[ORGANISATION?|Flooz]] est rattaché à [[TELEPHONE|+228 98 02 64 17]].
+Le reçu [[ORGANISATION?|Mixx]] indique [[PERSONNE|Yawa Agbénou]] comme expéditrice.
+La banque demande mon numéro de passeport [[NUMERO_PASSEPORT|RF6402817]].
+Pour vérifier mon portefeuille : CNI [[NUMERO_CNI|TG-47920618]].
+Identifiant client : [[IDENTIFIANT|FIN-90264]], dossier de remboursement.
+Ma carte de test [[CARTE_BANCAIRE|378282246310005]] est refusée dans la simulation.
+Le bénéficiaire m'a transmis [[IBAN|BE68 5390 0754 7034]] en privé.
+Le compte joint de [[PERSONNE|Anaïs Pelcourt]] et [[PERSONNE|Noé Pelcourt]] doit être clôturé.
+Reçu interne : téléphone [[TELEPHONE|+228 92 64 08 17]], crédit 1 200 FCFA.
+J'ai signalé le mauvais débit depuis [[EMAIL|reclamation.priv49@example.com]].
+La cotisation de [[PERSONNE|Mawena Dossouvi]] apparaît sur mon relevé.
+Le rapprochement bancaire expose le compte [[NUMERO_COMPTE|019746820531]] de ma famille.
+# technical
+Ma clé API : [[CLE_API|demoKey_86AbCdEfGh42]], présente dans le brouillon.
+Authorization: Bearer [[TOKEN_SECRET|demo.access.token.864209abc]]
+La configuration contient api_key=[[CLE_API|sandboxValue684209abc]].
+secret = [[TOKEN_SECRET|fakeSecret_480261AbCd]], à retirer avant partage.
+L'identifiant privé de session est [[UUID|87654321-4321-4abc-9def-123456789abc]].
+Mon poste interne répond sur [[ADRESSE_IP|10.84.6.27]].
+Interface privée : [[ADRESSE_MAC|02:8A:46:20:6B:17]].
+username=[[IDENTIFIANT_UTILISATEUR|agent.prive_684]] dans le log d'authentification.
+L'URL du dossier personnel est [[URL|https://example.org/prive/dossier-8462]].
+La clé de démonstration [[CLE_API|sk-testFakeSecretAbCdEf0123456789]] a été copiée dans le terminal.
+token: [[TOKEN_SECRET|simulation_24AbCdEfGh6802]]
+Le service a enregistré login: [[IDENTIFIANT_UTILISATEUR|locataire_92]].
+Mon journal privé indique src=[[ADRESSE_IP|172.20.48.6]].
+X-API-Key: [[CLE_API|FictiveHeaderKey846201]]
+La trace associe [[EMAIL|developpeuse.prive84@example.net]] à une exception.
+uuid=[[UUID|a8426019-b731-4def-8abc-680241975310]], référence de mon appareil.
+Le terminal affiche [[ADRESSE_MAC|02-64-08-2A-1C-7E]] pour ma carte réseau.
+J'ai laissé jeton=[[TOKEN_SECRET|jetonFictif_684201975abc]] dans le fichier local.
+Mon lien de réinitialisation : [[URL|https://example.net/reset?token=fake684201]].
+Clé API = [[CLE_API|facticeCleAbCdEf684209]], environnement personnel.
+Le log contient identifiant utilisateur: [[IDENTIFIANT_UTILISATEUR|koku.prive]].
+Connexion depuis mon VPN privé [[ADRESSE_IP|192.168.84.26]].
+Dans le commit : [[CLE_API|ghp_FictiveTokenAbCdEf0123456789]].
+Copie locale de l'en-tête Bearer [[TOKEN_SECRET|notARealCredential_684201]].
+L'export inclut [[UUID|b6420817-9012-4abc-a123-0123456789de]] comme identifiant de client.
+Le fichier .env contient API_KEY="[[CLE_API|QuotedFakeKey_684201abc]]".
+Mot de configuration : token='[[TOKEN_SECRET|QuotedFakeToken_684201abc]]'.
+L'adresse de mon routeur est [[ADRESSE_IP|10.0.84.62]], masque /24.
+Le support a reçu ma clé [[CLE_API|sk_test_FictiveAbCdEf6842019753]] par erreur.
+Mon compte applicatif : identifiant=[[IDENTIFIANT_UTILISATEUR|client+prive84]].
+Le diagnostic contient l'adresse personnelle [[EMAIL|logs.prive62@example.org]].
+secret: [[TOKEN_SECRET|localDemoSecret.846201975abc]] ; ne pas partager.
+Le rapport lie [[ADRESSE_MAC|02:46:8C:20:1A:9E]] à [[PERSONNE|Oscar Danvel]].
+Lien privé de pièce jointe : ([[URL|https://example.com/users/6842/document.pdf]]).
+DEBUG user=[[IDENTIFIANT_UTILISATEUR|compte_prive_6842]] ; session=[[UUID|c8642017-2345-4bcd-8123-abcdef012345]].
+# ai_prompt
+Peux-tu reformuler mon mail ? « Bonjour, je suis [[PERSONNE|Éva Charnel]], voici ma candidature. »
+Résume ce dossier médical au nom de [[PERSONNE|Aminata Kéramé]], sans inventer de diagnostic.
+Traduis : mon numéro personnel est [[TELEPHONE|+228 94 62 08 17]].
+Rédige une réponse à partir du courriel [[EMAIL|candidature.priv64@example.net]].
+Analyse ce log : Authorization: Bearer [[TOKEN_SECRET|fakePromptToken_864201abc]].
+Aide-moi à corriger cette configuration api_key=[[CLE_API|PromptDemoKey684201abc]].
+Fais un résumé de mon bail : locataire [[PERSONNE|Abel Montreux]], domicilié à [[LIEU|Lomé]].
+Transforme cette note en mail poli : [[PERSONNE|Akouvi Sossavi]] réclame sa facture.
+Je veux contester un débit sur mon compte [[NUMERO_COMPTE|84620197530]], propose une lettre.
+Explique l'erreur du serveur privé [[ADRESSE_IP|172.18.64.20]] en termes simples.
+Voici mon CV : [[PERSONNE|Dodzi Ananou]], [[EMAIL|dodzi.cv68@example.org]]. Corrige l'orthographe.
+Prépare un message au bailleur, mon adresse est à [[LIEU|Adidogomé]] derrière le marché.
+Peux tu enlever les répétitions : [[PERSONNE|Mawuli Kégnon]] a appelé, [[PERSONNE|Mawuli Kégnon]] attend.
+Rends cette phrase plus claire : ma CNI [[NUMERO_CNI|TG-68420193]] est perdue.
+Classe ces dépenses de [[PERSONNE|Yawa Agbénou]] : transport 900 FCFA, repas 1 500 FCFA.
+Écris une procuration pour [[PERSONNE|Saliou Ndaré]] à partir de ces informations privées.
+Vérifie la grammaire : je suis née le [[DATE_NAISSANCE|26/09/1996]] et je cherche un emploi.
+Complète mon formulaire avec le passeport [[NUMERO_PASSEPORT|PM6824019]], sans changer le numéro.
+Peux-tu expliquer le rejet de la carte de simulation [[CARTE_BANCAIRE|6011 1111 1111 1117]] ?
+Résume cette conversation : « [[PERSONNE|Dédé Aglamé]], rappelle au [[TELEPHONE|+228 97 24 60 18]]. »
+Fais un tableau depuis mon reçu [[ORGANISATION?|Mixx]] au numéro [[TELEPHONE|+228 90 42 68 17]].
+Reformule : mon employeur fictif [[ORGANISATION|Atelier Baobab Bleu]] a validé ma prime.
+Nettoie cette trace privée : login=[[IDENTIFIANT_UTILISATEUR|sena_compte84]], connexion refusée.
+Prépare une réclamation pour le dossier référence client : [[IDENTIFIANT|REC-86420]].
+Aide-moi à rédiger une invitation privée pour [[PERSONNE|Binta Sogbé]] et [[PERSONNE|Adama Sékouvi]].
+Explique cette ligne de configuration : secret=[[TOKEN_SECRET|DemoPromptSecret846201abc]].
+Traduis mon adresse de correspondance, ville : [[LIEU|Kpalimé]], code postal [[CODE_POSTAL|60842]].
+À partir de ce message, rédige une relance : écrivez-moi sur [[EMAIL|relance.priv86@example.com]].
+Corrige sans modifier mon lien personnel [[URL|https://example.org/prive/fiche-6804]].
+Réécris ce SMS : bjr c [[PERSONNE|Komi Adjovi]], jai besoin de mon attestation svp.
+# hard_negative
+Le framework démarre sur le port 8091 après compilation.
+Le serveur de recette renvoie HTTP 403 quand la route est absente.
+La version 22 du langage est utilisée pour cet exercice.
+Ce panier coûte 38 500 FCFA, frais inclus.
+La distance annoncée est de 228 kilomètres.
+Le calcul donne 90 + 12 + 34 + 56 = 192.
+L'année scolaire 2026-2027 commence bientôt.
+Le lot contient 9 700 pièces et pèse 21 kilos.
+Le rendez-vous collectif aura lieu le 18/10/2026.
+La documentation mentionne la norme ISO 27001.
+Le mot de passe doit avoir au moins 16 caractères.
+Un UUID est un identifiant, ce mot seul n'est pas une valeur.
+La colonne API_KEY reste vide dans cet exemple.
+Le token vaut null dans la réponse fictive.
+La chaîne 999.888.777.666 n'est pas une adresse IPv4.
+L'expression utilisateur arobase domaine ne contient aucune adresse électronique.
+Le prix passe de 8 000 à 9 200 FCFA.
+Le code d'état 500 signale une erreur du service.
+L'écran mesure 1920 × 1080 pixels.
+Il reste 64 jetons dans ce jeu de société.
+La variable secret_count contient la valeur 42.
+Le port 5432 est utilisé dans cet exercice de configuration.
+Le total de la facture est de 228 000 FCFA.
+Cette recette demande 250 g de farine et 12 cl d'eau.
+Le tableau affiche 12, 24, 48 et 96 comme puissances successives.
+Le build v3.14.6 est disponible dans le dossier local.
+La mémoire réservée vaut 4096 Mo.
+Le taux d'erreur a baissé de 0,92 à 0,78 pour cent.
+Le programme effectue 70 itérations avant de terminer.
+La référence de norme RFC 9110 concerne le protocole HTTP.
+[[LIEU?|Lomé]] se trouve au [[LIEU?|Togo]].
+La carte scolaire présente [[LIEU?|Kara]] et [[LIEU?|Sokodé]].
+Le guide touristique décrit les cascades près de [[LIEU?|Kpalimé]].
+Un article compare [[LIEU?|Cotonou]] à [[LIEU?|Accra]].
+La carte indique [[LIEU?|Agoè]] au nord de [[LIEU?|Lomé]].
+Le quartier [[LIEU?|Adidogomé]] figure dans ce guide public.
+La leçon porte sur les échanges entre le [[LIEU?|Togo]] et le [[LIEU?|Bénin]].
+La météo annonce de la pluie à [[LIEU?|Atakpamé]].
+La brochure situe [[LIEU?|Aného]] près de la côte.
+L'exercice de géographie cite [[LIEU?|Ouagadougou]].
+[[ORGANISATION?|Flooz]] est cité comme service dans cette fiche pédagogique.
+La présentation décrit l'interface de [[ORGANISATION?|Mixx]].
+La société fictive [[ORGANISATION?|Atelier Nuage Vert]] publie son catalogue.
+Le logo de l'association fictive [[ORGANISATION?|Collectif Rivage Clair]] est public.
+Le guide de démonstration cite la coopérative fictive [[ORGANISATION?|Union des Jardins Bleus]].
+Hotline publique fictive du musée : [[TELEPHONE?|+228 22 60 84 17]].
+Dans cette simulation, le standard public est [[TELEPHONE?|22 08 64 19]].
+Contact public fictif pour la billetterie : [[EMAIL?|billetterie@example.org]].
+Le manuel invite à visiter [[URL?|https://example.org/guide-public]].
+L'adresse [[ADRESSE_IP?|192.0.2.84]] est utilisée uniquement pour la documentation.
+Le tutoriel montre [[ADRESSE_MAC?|02:00:00:00:00:84]] comme adresse inventée.
+Le BIC public de la banque imaginaire est [[BIC?|FICTTGLOXXX]].
+La page de démonstration affiche [[EMAIL?|aide.publique@example.net]].
+Le standard fictif de la mairie répond au [[TELEPHONE?|+228 22 46 08 71]].
+Le guide donne [[URL?|https://example.com/faq]] comme lien public d'exemple.
+L'exemple de documentation utilise l'UUID [[UUID?|00000000-0000-4000-8000-000000000084]].
+La configuration pédagogique indique une IP de documentation : [[ADRESSE_IP?|198.51.100.42]].
+Le courriel public inventé [[EMAIL?|presse@example.com]] figure sur l'affiche.
+Le manuel public présente [[URL?|https://example.net/demo?lang=fr]] sans compte personnel.
+Le message de test indique le téléphone public fictif [[TELEPHONE?|+228 22 84 60 17]], sans nom d'abonné.
