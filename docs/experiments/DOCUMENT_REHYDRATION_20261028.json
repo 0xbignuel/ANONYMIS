@@ -1,0 +1,16 @@
+[
+  {
+    "format": "docx",
+    "masked": true,
+    "restored": true,
+    "text_response_restored": true,
+    "session_closed": true
+  },
+  {
+    "format": "pdf",
+    "masked": true,
+    "restored": true,
+    "text_response_restored": true,
+    "session_closed": true
+  }
+]

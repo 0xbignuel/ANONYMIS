@@ -1,0 +1,74 @@
+{
+  "model": "qwen3.5:4b",
+  "ner_model": "cmarkea/distilcamembert-base-ner",
+  "ner_initial_load_seconds": 8.5611,
+  "results": [
+    {
+      "id": "email_public",
+      "characters": 69,
+      "candidates": 1,
+      "status": "ok",
+      "seconds": {
+        "regex": 0.000125,
+        "ner": 0.786115,
+        "merge": 2.1e-05,
+        "context_wall": 24.643591,
+        "replacement": 1.5e-05
+      },
+      "errors": [],
+      "unannotated_candidates": 0,
+      "repeat": 1
+    },
+    {
+      "id": "repeated",
+      "characters": 79,
+      "candidates": 2,
+      "status": "ok",
+      "seconds": {
+        "regex": 0.000304,
+        "ner": 0.051299,
+        "merge": 3.6e-05,
+        "context_wall": 24.986519,
+        "replacement": 0.000135
+      },
+      "errors": [],
+      "unannotated_candidates": 0,
+      "repeat": 1
+    },
+    {
+      "id": "mixed",
+      "characters": 61,
+      "candidates": 2,
+      "status": "ok",
+      "seconds": {
+        "regex": 0.000135,
+        "ner": 0.04154,
+        "merge": 2.4e-05,
+        "context_wall": 24.864203,
+        "replacement": 0.000104
+      },
+      "errors": [
+        {
+          "start": 17,
+          "end": 33,
+          "type": "EMAIL",
+          "stage": "decision",
+          "expected": "KEEP",
+          "actual": "MASK"
+        }
+      ],
+      "unannotated_candidates": 0,
+      "repeat": 1
+    }
+  ],
+  "policy_sha256": "3cf00a63e4cce35771b95132e6fb2afe2a8dbe9979f024f70a5cf786445a94fd",
+  "corpus_sha256": "5d11dd43f014c4255500d92f8b3d3458214def1a6fc88e470c235ab0f0a1b5c9",
+  "median_seconds": {
+    "regex": 0.000135,
+    "ner": 0.051299,
+    "merge": 2.4e-05,
+    "context_wall": 24.864203,
+    "replacement": 0.000104
+  },
+  "limits": "Sequential synthetic dev cases. Exact spans/types only. Extra candidates unannotated. Context wall includes lock, transport and inference; Qwen initial state unknown."
+}

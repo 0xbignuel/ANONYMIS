@@ -1,0 +1,41 @@
+{
+  "exact": [],
+  "high_similarity_pairs": [],
+  "shared_entity_surfaces": {
+    "PERSONNE": [],
+    "ORGANISATION": [],
+    "LIEU": [
+      "aného",
+      "bamako",
+      "belgique",
+      "belleville",
+      "bobo-dioulasso",
+      "bruxelles",
+      "burkina faso",
+      "bénin",
+      "canada",
+      "cotonou",
+      "côte d'ivoire",
+      "dakar",
+      "dapaong",
+      "france",
+      "kara",
+      "kpalimé",
+      "lomé",
+      "luxembourg",
+      "neuchâtel",
+      "ouagadougou",
+      "parakou",
+      "porto-novo",
+      "québec",
+      "sénégal",
+      "tokoin"
+    ],
+    "AUTRE": [
+      "aube",
+      "json",
+      "v2"
+    ]
+  },
+  "historical_scenarios": 765
+}

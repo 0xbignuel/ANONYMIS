@@ -1,0 +1,4715 @@
+[
+  {
+    "id": "person_african_001",
+    "category": "person_african",
+    "text": "Le dossier de bourse porte la signature de Abla Koudjina.",
+    "expected": [
+      {
+        "text": "Abla Koudjina",
+        "label": "PERSONNE",
+        "start": 43,
+        "end": 56
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Koudjina",
+        "label": "PERSONNE",
+        "start": 48,
+        "end": 56,
+        "source": "NER",
+        "score": 0.9005582928657532
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Koudjina",
+        "label": "PERSONNE",
+        "start": 48,
+        "end": 56,
+        "source": "NER",
+        "score": 0.9005582928657532
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Abla Koudjina",
+        "label": "PERSONNE",
+        "start": 43,
+        "end": 56
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Abla Koudjina",
+          "label": "PERSONNE",
+          "start": 43,
+          "end": 56
+        },
+        "predicted": {
+          "text": "Koudjina",
+          "label": "PERSONNE",
+          "start": 48,
+          "end": 56,
+          "source": "NER",
+          "score": 0.9005582928657532
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_004",
+    "category": "person_african",
+    "text": "Le Dr Yao Adoté coordonne cette permanence.",
+    "expected": [
+      {
+        "text": "Yao Adoté",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 15
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Ya",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 8,
+        "source": "NER",
+        "score": 0.9997358918190002
+      },
+      {
+        "text": "o Adoté",
+        "label": "PERSONNE",
+        "start": 8,
+        "end": 15,
+        "source": "NER",
+        "score": 0.921714186668396
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Ya",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 8,
+        "source": "NER",
+        "score": 0.9997358918190002
+      },
+      {
+        "text": "o Adoté",
+        "label": "PERSONNE",
+        "start": 8,
+        "end": 15,
+        "source": "NER",
+        "score": 0.921714186668396
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Yao Adoté",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 15
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Yao Adoté",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 15
+        },
+        "predicted": {
+          "text": "Ya",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 8,
+          "source": "NER",
+          "score": 0.9997358918190002
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Yao Adoté",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 15
+        },
+        "predicted": {
+          "text": "o Adoté",
+          "label": "PERSONNE",
+          "start": 8,
+          "end": 15,
+          "source": "NER",
+          "score": 0.921714186668396
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_005",
+    "category": "person_african",
+    "text": "Pour la relève, adresse-toi à Essozimna Banlé.",
+    "expected": [
+      {
+        "text": "Essozimna Banlé",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 45
+      }
+    ],
+    "predicted": [
+      {
+        "text": "na Banlé",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 45,
+        "source": "NER",
+        "score": 0.780276358127594
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "na Banlé",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 45,
+        "source": "NER",
+        "score": 0.780276358127594
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Essozimna Banlé",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 45
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Essozimna Banlé",
+          "label": "PERSONNE",
+          "start": 30,
+          "end": 45
+        },
+        "predicted": {
+          "text": "na Banlé",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 45,
+          "source": "NER",
+          "score": 0.780276358127594
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_007",
+    "category": "person_african",
+    "text": "Akouvi Sélom",
+    "expected": [
+      {
+        "text": "Akouvi Sélom",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 12
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Sélom",
+        "label": "PERSONNE",
+        "start": 7,
+        "end": 12,
+        "source": "NER",
+        "score": 0.8365058898925781
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Sélom",
+        "label": "PERSONNE",
+        "start": 7,
+        "end": 12,
+        "source": "NER",
+        "score": 0.8365058898925781
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Akouvi Sélom",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 12
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Akouvi Sélom",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 12
+        },
+        "predicted": {
+          "text": "Sélom",
+          "label": "PERSONNE",
+          "start": 7,
+          "end": 12,
+          "source": "NER",
+          "score": 0.8365058898925781
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_008",
+    "category": "person_african",
+    "text": "Kossi-Ayité Gbényo a préparé le calendrier des ateliers.",
+    "expected": [
+      {
+        "text": "Kossi-Ayité Gbényo",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 18
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Kossi-Ayité",
+        "label": "ORGANISATION",
+        "start": 0,
+        "end": 11,
+        "source": "NER",
+        "score": 0.9516648650169373
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Kossi-Ayité",
+        "label": "ORGANISATION",
+        "start": 0,
+        "end": 11,
+        "source": "NER",
+        "score": 0.9516648650169373
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Kossi-Ayité Gbényo",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 18
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Kossi-Ayité Gbényo",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 18
+        },
+        "predicted": {
+          "text": "Kossi-Ayité",
+          "label": "ORGANISATION",
+          "start": 0,
+          "end": 11,
+          "source": "NER",
+          "score": 0.9516648650169373
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_015",
+    "category": "person_african",
+    "text": "L'accusé de réception est signé Fatoumata Bamba.",
+    "expected": [
+      {
+        "text": "Fatoumata Bamba",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 47
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Fat",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9880697131156921
+      },
+      {
+        "text": "oumata Bamba",
+        "label": "PERSONNE",
+        "start": 35,
+        "end": 47,
+        "source": "NER",
+        "score": 0.8433517813682556
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Fat",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9880697131156921
+      },
+      {
+        "text": "oumata Bamba",
+        "label": "PERSONNE",
+        "start": 35,
+        "end": 47,
+        "source": "NER",
+        "score": 0.8433517813682556
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Fatoumata Bamba",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 47
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Fatoumata Bamba",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 47
+        },
+        "predicted": {
+          "text": "Fat",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 35,
+          "source": "NER",
+          "score": 0.9880697131156921
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Fatoumata Bamba",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 47
+        },
+        "predicted": {
+          "text": "oumata Bamba",
+          "label": "PERSONNE",
+          "start": 35,
+          "end": 47,
+          "source": "NER",
+          "score": 0.8433517813682556
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_016",
+    "category": "person_african",
+    "text": "Le formateur Cheikh Ndiaye a envoyé ses exercices.",
+    "expected": [
+      {
+        "text": "Cheikh Ndiaye",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 26
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Che",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9997226595878601
+      },
+      {
+        "text": "ikh Ndiaye",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 26,
+        "source": "NER",
+        "score": 0.9808058142662048
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Che",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9997226595878601
+      },
+      {
+        "text": "ikh Ndiaye",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 26,
+        "source": "NER",
+        "score": 0.9808058142662048
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Cheikh Ndiaye",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 26
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Cheikh Ndiaye",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 26
+        },
+        "predicted": {
+          "text": "Che",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 16,
+          "source": "NER",
+          "score": 0.9997226595878601
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Cheikh Ndiaye",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 26
+        },
+        "predicted": {
+          "text": "ikh Ndiaye",
+          "label": "PERSONNE",
+          "start": 16,
+          "end": 26,
+          "source": "NER",
+          "score": 0.9808058142662048
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_017",
+    "category": "person_african",
+    "text": "Awa-Marie Konaté remplacera Issa Traoré lundi.",
+    "expected": [
+      {
+        "text": "Awa-Marie Konaté",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 16
+      },
+      {
+        "text": "Issa Traoré",
+        "label": "PERSONNE",
+        "start": 28,
+        "end": 39
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Awa-Marie Konaté",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9984332919120789
+      },
+      {
+        "text": "I",
+        "label": "PERSONNE",
+        "start": 28,
+        "end": 29,
+        "source": "NER",
+        "score": 0.999853253364563
+      },
+      {
+        "text": "ssa Traoré",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 39,
+        "source": "NER",
+        "score": 0.9711814522743225
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "I",
+        "label": "PERSONNE",
+        "start": 28,
+        "end": 29,
+        "source": "NER",
+        "score": 0.999853253364563
+      },
+      {
+        "text": "ssa Traoré",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 39,
+        "source": "NER",
+        "score": 0.9711814522743225
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Issa Traoré",
+        "label": "PERSONNE",
+        "start": 28,
+        "end": 39
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Issa Traoré",
+          "label": "PERSONNE",
+          "start": 28,
+          "end": 39
+        },
+        "predicted": {
+          "text": "I",
+          "label": "PERSONNE",
+          "start": 28,
+          "end": 29,
+          "source": "NER",
+          "score": 0.999853253364563
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Issa Traoré",
+          "label": "PERSONNE",
+          "start": 28,
+          "end": 39
+        },
+        "predicted": {
+          "text": "ssa Traoré",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 39,
+          "source": "NER",
+          "score": 0.9711814522743225
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_023",
+    "category": "person_african",
+    "text": "La fiche de présence indique Kodjo Agbéko.",
+    "expected": [
+      {
+        "text": "Kodjo Agbéko",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 41
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Kod",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9998539686203003
+      },
+      {
+        "text": "jo Agbéko",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9393535852432251
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Kod",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9998539686203003
+      },
+      {
+        "text": "jo Agbéko",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9393535852432251
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Kodjo Agbéko",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 41
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Kodjo Agbéko",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 41
+        },
+        "predicted": {
+          "text": "Kod",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 32,
+          "source": "NER",
+          "score": 0.9998539686203003
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Kodjo Agbéko",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 41
+        },
+        "predicted": {
+          "text": "jo Agbéko",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 41,
+          "source": "NER",
+          "score": 0.9393535852432251
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_027",
+    "category": "person_african",
+    "text": "Atsou Savi a relu la traduction avec Grâce Ahouansou.",
+    "expected": [
+      {
+        "text": "Atsou Savi",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "text": "Grâce Ahouansou",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 52
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Atsou Savi",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 10,
+        "source": "NER",
+        "score": 0.9893341064453125
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Grâce Ahouansou",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 52
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "person_other_001",
+    "category": "person_other",
+    "text": "Le dossier de formation porte la signature de Élodie Vauclerc.",
+    "expected": [
+      {
+        "text": "Élodie Vauclerc",
+        "label": "PERSONNE",
+        "start": 46,
+        "end": 61
+      }
+    ],
+    "predicted": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 46,
+        "end": 47,
+        "source": "NER",
+        "score": 0.9998921155929565
+      },
+      {
+        "text": "lo",
+        "label": "PERSONNE",
+        "start": 47,
+        "end": 49,
+        "source": "NER",
+        "score": 0.9984851479530334
+      },
+      {
+        "text": "die Vauclerc",
+        "label": "PERSONNE",
+        "start": 49,
+        "end": 61,
+        "source": "NER",
+        "score": 0.9482828974723816
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 46,
+        "end": 47,
+        "source": "NER",
+        "score": 0.9998921155929565
+      },
+      {
+        "text": "lo",
+        "label": "PERSONNE",
+        "start": 47,
+        "end": 49,
+        "source": "NER",
+        "score": 0.9984851479530334
+      },
+      {
+        "text": "die Vauclerc",
+        "label": "PERSONNE",
+        "start": 49,
+        "end": 61,
+        "source": "NER",
+        "score": 0.9482828974723816
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Élodie Vauclerc",
+        "label": "PERSONNE",
+        "start": 46,
+        "end": 61
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Élodie Vauclerc",
+          "label": "PERSONNE",
+          "start": 46,
+          "end": 61
+        },
+        "predicted": {
+          "text": "É",
+          "label": "PERSONNE",
+          "start": 46,
+          "end": 47,
+          "source": "NER",
+          "score": 0.9998921155929565
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Élodie Vauclerc",
+          "label": "PERSONNE",
+          "start": 46,
+          "end": 61
+        },
+        "predicted": {
+          "text": "lo",
+          "label": "PERSONNE",
+          "start": 47,
+          "end": 49,
+          "source": "NER",
+          "score": 0.9984851479530334
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Élodie Vauclerc",
+          "label": "PERSONNE",
+          "start": 46,
+          "end": 61
+        },
+        "predicted": {
+          "text": "die Vauclerc",
+          "label": "PERSONNE",
+          "start": 49,
+          "end": 61,
+          "source": "NER",
+          "score": 0.9482828974723816
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_002",
+    "category": "person_other",
+    "text": "Peux-tu prévenir Lucien Berthier du changement de salle ?",
+    "expected": [
+      {
+        "text": "Lucien Berthier",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 32
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Luci",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 21,
+        "source": "NER",
+        "score": 0.9998583793640137
+      },
+      {
+        "text": "en Berthier",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 32,
+        "source": "NER",
+        "score": 0.8526355624198914
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Luci",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 21,
+        "source": "NER",
+        "score": 0.9998583793640137
+      },
+      {
+        "text": "en Berthier",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 32,
+        "source": "NER",
+        "score": 0.8526355624198914
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Lucien Berthier",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 32
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Lucien Berthier",
+          "label": "PERSONNE",
+          "start": 17,
+          "end": 32
+        },
+        "predicted": {
+          "text": "Luci",
+          "label": "PERSONNE",
+          "start": 17,
+          "end": 21,
+          "source": "NER",
+          "score": 0.9998583793640137
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Lucien Berthier",
+          "label": "PERSONNE",
+          "start": 17,
+          "end": 32
+        },
+        "predicted": {
+          "text": "en Berthier",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 32,
+          "source": "NER",
+          "score": 0.8526355624198914
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_003",
+    "category": "person_other",
+    "text": "Mme Maëlle Dargent sollicite une attestation de présence.",
+    "expected": [
+      {
+        "text": "Maëlle Dargent",
+        "label": "PERSONNE",
+        "start": 4,
+        "end": 18
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Ma",
+        "label": "PERSONNE",
+        "start": 4,
+        "end": 6,
+        "source": "NER",
+        "score": 0.9997749924659729
+      },
+      {
+        "text": "ëlle Dargent",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9015071392059326
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Ma",
+        "label": "PERSONNE",
+        "start": 4,
+        "end": 6,
+        "source": "NER",
+        "score": 0.9997749924659729
+      },
+      {
+        "text": "ëlle Dargent",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9015071392059326
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Maëlle Dargent",
+        "label": "PERSONNE",
+        "start": 4,
+        "end": 18
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Maëlle Dargent",
+          "label": "PERSONNE",
+          "start": 4,
+          "end": 18
+        },
+        "predicted": {
+          "text": "Ma",
+          "label": "PERSONNE",
+          "start": 4,
+          "end": 6,
+          "source": "NER",
+          "score": 0.9997749924659729
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Maëlle Dargent",
+          "label": "PERSONNE",
+          "start": 4,
+          "end": 18
+        },
+        "predicted": {
+          "text": "ëlle Dargent",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 18,
+          "source": "NER",
+          "score": 0.9015071392059326
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_004",
+    "category": "person_other",
+    "text": "Le Dr Étienne Rochefort assure la permanence de jeudi.",
+    "expected": [
+      {
+        "text": "Étienne Rochefort",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 23
+      }
+    ],
+    "predicted": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 7,
+        "source": "NER",
+        "score": 0.9985390901565552
+      },
+      {
+        "text": "tienne Rochefort",
+        "label": "PERSONNE",
+        "start": 7,
+        "end": 23,
+        "source": "NER",
+        "score": 0.9304074645042419
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 7,
+        "source": "NER",
+        "score": 0.9985390901565552
+      },
+      {
+        "text": "tienne Rochefort",
+        "label": "PERSONNE",
+        "start": 7,
+        "end": 23,
+        "source": "NER",
+        "score": 0.9304074645042419
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Étienne Rochefort",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 23
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Étienne Rochefort",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 23
+        },
+        "predicted": {
+          "text": "É",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 7,
+          "source": "NER",
+          "score": 0.9985390901565552
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Étienne Rochefort",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 23
+        },
+        "predicted": {
+          "text": "tienne Rochefort",
+          "label": "PERSONNE",
+          "start": 7,
+          "end": 23,
+          "source": "NER",
+          "score": 0.9304074645042419
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_006",
+    "category": "person_other",
+    "text": "L'intervention de Benoît Delorme est disponible en transcription.",
+    "expected": [
+      {
+        "text": "Benoît Delorme",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 32
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Beno",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 22,
+        "source": "NER",
+        "score": 0.8792737722396851
+      },
+      {
+        "text": "ît Delorme",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9701824188232422
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Beno",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 22,
+        "source": "NER",
+        "score": 0.8792737722396851
+      },
+      {
+        "text": "ît Delorme",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9701824188232422
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Benoît Delorme",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 32
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Benoît Delorme",
+          "label": "PERSONNE",
+          "start": 18,
+          "end": 32
+        },
+        "predicted": {
+          "text": "Beno",
+          "label": "PERSONNE",
+          "start": 18,
+          "end": 22,
+          "source": "NER",
+          "score": 0.8792737722396851
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Benoît Delorme",
+          "label": "PERSONNE",
+          "start": 18,
+          "end": 32
+        },
+        "predicted": {
+          "text": "ît Delorme",
+          "label": "PERSONNE",
+          "start": 22,
+          "end": 32,
+          "source": "NER",
+          "score": 0.9701824188232422
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_007",
+    "category": "person_other",
+    "text": "Clémence Aubry",
+    "expected": [
+      {
+        "text": "Clémence Aubry",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 14
+      }
+    ],
+    "predicted": [
+      {
+        "text": "C",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 1,
+        "source": "NER",
+        "score": 0.9997839331626892
+      },
+      {
+        "text": "lémence Aubry",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 14,
+        "source": "NER",
+        "score": 0.995163083076477
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "C",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 1,
+        "source": "NER",
+        "score": 0.9997839331626892
+      },
+      {
+        "text": "lémence Aubry",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 14,
+        "source": "NER",
+        "score": 0.995163083076477
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Clémence Aubry",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 14
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Clémence Aubry",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 14
+        },
+        "predicted": {
+          "text": "C",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 1,
+          "source": "NER",
+          "score": 0.9997839331626892
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Clémence Aubry",
+          "label": "PERSONNE",
+          "start": 0,
+          "end": 14
+        },
+        "predicted": {
+          "text": "lémence Aubry",
+          "label": "PERSONNE",
+          "start": 1,
+          "end": 14,
+          "source": "NER",
+          "score": 0.995163083076477
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_010",
+    "category": "person_other",
+    "text": "La coordinatrice s'appelle Léa O'Connor.",
+    "expected": [
+      {
+        "text": "Léa O'Connor",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 39
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Lé",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 29,
+        "source": "NER",
+        "score": 0.9997884631156921
+      },
+      {
+        "text": "a O'Connor",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 39,
+        "source": "NER",
+        "score": 0.9955563545227051
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Lé",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 29,
+        "source": "NER",
+        "score": 0.9997884631156921
+      },
+      {
+        "text": "a O'Connor",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 39,
+        "source": "NER",
+        "score": 0.9955563545227051
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Léa O'Connor",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 39
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Léa O'Connor",
+          "label": "PERSONNE",
+          "start": 27,
+          "end": 39
+        },
+        "predicted": {
+          "text": "Lé",
+          "label": "PERSONNE",
+          "start": 27,
+          "end": 29,
+          "source": "NER",
+          "score": 0.9997884631156921
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Léa O'Connor",
+          "label": "PERSONNE",
+          "start": 27,
+          "end": 39
+        },
+        "predicted": {
+          "text": "a O'Connor",
+          "label": "PERSONNE",
+          "start": 29,
+          "end": 39,
+          "source": "NER",
+          "score": 0.9955563545227051
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_011",
+    "category": "person_other",
+    "text": "Pauline Vasseur et Rémi Chastel organisent les visites.",
+    "expected": [
+      {
+        "text": "Pauline Vasseur",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "text": "Rémi Chastel",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 31
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Pauline Vasseur",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 15,
+        "source": "NER",
+        "score": 0.9981959462165833
+      },
+      {
+        "text": "Ré",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 21,
+        "source": "NER",
+        "score": 0.999796450138092
+      },
+      {
+        "text": "mi Chastel",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 31,
+        "source": "NER",
+        "score": 0.9907879829406738
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Ré",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 21,
+        "source": "NER",
+        "score": 0.999796450138092
+      },
+      {
+        "text": "mi Chastel",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 31,
+        "source": "NER",
+        "score": 0.9907879829406738
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Rémi Chastel",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 31
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Rémi Chastel",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 31
+        },
+        "predicted": {
+          "text": "Ré",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 21,
+          "source": "NER",
+          "score": 0.999796450138092
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Rémi Chastel",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 31
+        },
+        "predicted": {
+          "text": "mi Chastel",
+          "label": "PERSONNE",
+          "start": 21,
+          "end": 31,
+          "source": "NER",
+          "score": 0.9907879829406738
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_013",
+    "category": "person_other",
+    "text": "M. François Lemaître demande un entretien à distance.",
+    "expected": [
+      {
+        "text": "François Lemaître",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 20
+      }
+    ],
+    "predicted": [
+      {
+        "text": ".",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 2,
+        "source": "NER",
+        "score": 0.8973698616027832
+      },
+      {
+        "text": "François Lemaître",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 20,
+        "source": "NER",
+        "score": 0.9862855076789856
+      }
+    ],
+    "false_positives": [
+      {
+        "text": ".",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 2,
+        "source": "NER",
+        "score": 0.8973698616027832
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "person_other_015",
+    "category": "person_other",
+    "text": "Le formulaire porte le nom de Théo Delmas.",
+    "expected": [
+      {
+        "text": "Théo Delmas",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 41
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Théo Delmas",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 41
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "person_other_016",
+    "category": "person_other",
+    "text": "La formatrice Mélanie Courtois a distribué un exercice.",
+    "expected": [
+      {
+        "text": "Mélanie Courtois",
+        "label": "PERSONNE",
+        "start": 14,
+        "end": 30
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Mé",
+        "label": "PERSONNE",
+        "start": 14,
+        "end": 16,
+        "source": "NER",
+        "score": 0.999835729598999
+      },
+      {
+        "text": "lanie Courtois",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 30,
+        "source": "NER",
+        "score": 0.9532938003540039
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Mé",
+        "label": "PERSONNE",
+        "start": 14,
+        "end": 16,
+        "source": "NER",
+        "score": 0.999835729598999
+      },
+      {
+        "text": "lanie Courtois",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 30,
+        "source": "NER",
+        "score": 0.9532938003540039
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Mélanie Courtois",
+        "label": "PERSONNE",
+        "start": 14,
+        "end": 30
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Mélanie Courtois",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 30
+        },
+        "predicted": {
+          "text": "Mé",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 16,
+          "source": "NER",
+          "score": 0.999835729598999
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Mélanie Courtois",
+          "label": "PERSONNE",
+          "start": 14,
+          "end": 30
+        },
+        "predicted": {
+          "text": "lanie Courtois",
+          "label": "PERSONNE",
+          "start": 16,
+          "end": 30,
+          "source": "NER",
+          "score": 0.9532938003540039
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_018",
+    "category": "person_other",
+    "text": "Une proposition de Noémie D'Avril est jointe au rapport.",
+    "expected": [
+      {
+        "text": "Noémie D'Avril",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 33
+      }
+    ],
+    "predicted": [
+      {
+        "text": "D'Avril",
+        "label": "PERSONNE",
+        "start": 26,
+        "end": 33,
+        "source": "NER",
+        "score": 0.9306496977806091
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "D'Avril",
+        "label": "PERSONNE",
+        "start": 26,
+        "end": 33,
+        "source": "NER",
+        "score": 0.9306496977806091
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Noémie D'Avril",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 33
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Noémie D'Avril",
+          "label": "PERSONNE",
+          "start": 19,
+          "end": 33
+        },
+        "predicted": {
+          "text": "D'Avril",
+          "label": "PERSONNE",
+          "start": 26,
+          "end": 33,
+          "source": "NER",
+          "score": 0.9306496977806091
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_023",
+    "category": "person_other",
+    "text": "Sur la liste des présents figure Cécile Bérard.",
+    "expected": [
+      {
+        "text": "Cécile Bérard",
+        "label": "PERSONNE",
+        "start": 33,
+        "end": 46
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Cé",
+        "label": "PERSONNE",
+        "start": 33,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9997443556785583
+      },
+      {
+        "text": "cile Bérard",
+        "label": "PERSONNE",
+        "start": 35,
+        "end": 46,
+        "source": "NER",
+        "score": 0.9982803463935852
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Cé",
+        "label": "PERSONNE",
+        "start": 33,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9997443556785583
+      },
+      {
+        "text": "cile Bérard",
+        "label": "PERSONNE",
+        "start": 35,
+        "end": 46,
+        "source": "NER",
+        "score": 0.9982803463935852
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Cécile Bérard",
+        "label": "PERSONNE",
+        "start": 33,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Cécile Bérard",
+          "label": "PERSONNE",
+          "start": 33,
+          "end": 46
+        },
+        "predicted": {
+          "text": "Cé",
+          "label": "PERSONNE",
+          "start": 33,
+          "end": 35,
+          "source": "NER",
+          "score": 0.9997443556785583
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Cécile Bérard",
+          "label": "PERSONNE",
+          "start": 33,
+          "end": 46
+        },
+        "predicted": {
+          "text": "cile Bérard",
+          "label": "PERSONNE",
+          "start": 35,
+          "end": 46,
+          "source": "NER",
+          "score": 0.9982803463935852
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_033",
+    "category": "person_other",
+    "text": "Le médiateur Raphaël Besson reçoit demain matin.",
+    "expected": [
+      {
+        "text": "Raphaël Besson",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Rapha",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9172805547714233
+      },
+      {
+        "text": "ël Besson",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 27,
+        "source": "NER",
+        "score": 0.954081118106842
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Rapha",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9172805547714233
+      },
+      {
+        "text": "ël Besson",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 27,
+        "source": "NER",
+        "score": 0.954081118106842
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Raphaël Besson",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Raphaël Besson",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 27
+        },
+        "predicted": {
+          "text": "Rapha",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 18,
+          "source": "NER",
+          "score": 0.9172805547714233
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Raphaël Besson",
+          "label": "PERSONNE",
+          "start": 13,
+          "end": 27
+        },
+        "predicted": {
+          "text": "ël Besson",
+          "label": "PERSONNE",
+          "start": 18,
+          "end": 27,
+          "source": "NER",
+          "score": 0.954081118106842
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_034",
+    "category": "person_other",
+    "text": "Résume les objections de Chloé-Marine Gauthier en trois lignes.",
+    "expected": [
+      {
+        "text": "Chloé-Marine Gauthier",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 46
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Chloé-Marine Gau",
+        "label": "ORGANISATION",
+        "start": 25,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9242733120918274
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Chloé-Marine Gau",
+        "label": "ORGANISATION",
+        "start": 25,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9242733120918274
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Chloé-Marine Gauthier",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Chloé-Marine Gauthier",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 46
+        },
+        "predicted": {
+          "text": "Chloé-Marine Gau",
+          "label": "ORGANISATION",
+          "start": 25,
+          "end": 41,
+          "source": "NER",
+          "score": 0.9242733120918274
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_other_035",
+    "category": "person_other",
+    "text": "La version finale a été approuvée par Adrien Delaunay.",
+    "expected": [
+      {
+        "text": "Adrien Delaunay",
+        "label": "PERSONNE",
+        "start": 38,
+        "end": 53
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Adri",
+        "label": "PERSONNE",
+        "start": 38,
+        "end": 42,
+        "source": "NER",
+        "score": 0.9998928308486938
+      },
+      {
+        "text": "en Delaunay",
+        "label": "PERSONNE",
+        "start": 42,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9309026002883911
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Adri",
+        "label": "PERSONNE",
+        "start": 38,
+        "end": 42,
+        "source": "NER",
+        "score": 0.9998928308486938
+      },
+      {
+        "text": "en Delaunay",
+        "label": "PERSONNE",
+        "start": 42,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9309026002883911
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Adrien Delaunay",
+        "label": "PERSONNE",
+        "start": 38,
+        "end": 53
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Adrien Delaunay",
+          "label": "PERSONNE",
+          "start": 38,
+          "end": 53
+        },
+        "predicted": {
+          "text": "Adri",
+          "label": "PERSONNE",
+          "start": 38,
+          "end": 42,
+          "source": "NER",
+          "score": 0.9998928308486938
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Adrien Delaunay",
+          "label": "PERSONNE",
+          "start": 38,
+          "end": 53
+        },
+        "predicted": {
+          "text": "en Delaunay",
+          "label": "PERSONNE",
+          "start": 42,
+          "end": 53,
+          "source": "NER",
+          "score": 0.9309026002883911
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_003",
+    "category": "org_african",
+    "text": "L'association Passerelles du Zio propose des cours du soir.",
+    "expected": [
+      {
+        "text": "Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "predicted": [
+      {
+        "text": "association Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 2,
+        "end": 32,
+        "source": "NER",
+        "score": 0.960328221321106
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "association Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 2,
+        "end": 32,
+        "source": "NER",
+        "score": 0.960328221321106
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Passerelles du Zio",
+          "label": "ORGANISATION",
+          "start": 14,
+          "end": 32
+        },
+        "predicted": {
+          "text": "association Passerelles du Zio",
+          "label": "ORGANISATION",
+          "start": 2,
+          "end": 32,
+          "source": "NER",
+          "score": 0.960328221321106
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_009",
+    "category": "org_african",
+    "text": "Le service Flooz annonce une interruption de maintenance.",
+    "expected": [
+      {
+        "text": "Flooz",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Flooz",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_014",
+    "category": "org_african",
+    "text": "Adresse la lettre à Centre régional de formation de Sokodé.",
+    "expected": [
+      {
+        "text": "Centre régional de formation de Sokodé",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 58
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Centre régional de formation",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 48,
+        "source": "NER",
+        "score": 0.9987367391586304
+      },
+      {
+        "text": "ko",
+        "label": "ORGANISATION",
+        "start": 54,
+        "end": 56,
+        "source": "NER",
+        "score": 0.8035928606987
+      },
+      {
+        "text": "dé",
+        "label": "LIEU",
+        "start": 56,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9788280129432678
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Centre régional de formation",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 48,
+        "source": "NER",
+        "score": 0.9987367391586304
+      },
+      {
+        "text": "ko",
+        "label": "ORGANISATION",
+        "start": 54,
+        "end": 56,
+        "source": "NER",
+        "score": 0.8035928606987
+      },
+      {
+        "text": "dé",
+        "label": "LIEU",
+        "start": 56,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9788280129432678
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Centre régional de formation de Sokodé",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 58
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Centre régional de formation de Sokodé",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 58
+        },
+        "predicted": {
+          "text": "Centre régional de formation",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 48,
+          "source": "NER",
+          "score": 0.9987367391586304
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Centre régional de formation de Sokodé",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 58
+        },
+        "predicted": {
+          "text": "ko",
+          "label": "ORGANISATION",
+          "start": 54,
+          "end": 56,
+          "source": "NER",
+          "score": 0.8035928606987
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Centre régional de formation de Sokodé",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 58
+        },
+        "predicted": {
+          "text": "dé",
+          "label": "LIEU",
+          "start": 56,
+          "end": 58,
+          "source": "NER",
+          "score": 0.9788280129432678
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_018",
+    "category": "org_african",
+    "text": "La délégation de Union des artisans de Tsévié arrive demain.",
+    "expected": [
+      {
+        "text": "Union des artisans de Tsévié",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 45
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Union des artisans",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9734119176864624
+      },
+      {
+        "text": "T",
+        "label": "LIEU",
+        "start": 39,
+        "end": 40,
+        "source": "NER",
+        "score": 0.8473261594772339
+      },
+      {
+        "text": "sévié",
+        "label": "LIEU",
+        "start": 40,
+        "end": 45,
+        "source": "NER",
+        "score": 0.9671072959899902
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Union des artisans",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9734119176864624
+      },
+      {
+        "text": "T",
+        "label": "LIEU",
+        "start": 39,
+        "end": 40,
+        "source": "NER",
+        "score": 0.8473261594772339
+      },
+      {
+        "text": "sévié",
+        "label": "LIEU",
+        "start": 40,
+        "end": 45,
+        "source": "NER",
+        "score": 0.9671072959899902
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Union des artisans de Tsévié",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 45
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Union des artisans de Tsévié",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 45
+        },
+        "predicted": {
+          "text": "Union des artisans",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 35,
+          "source": "NER",
+          "score": 0.9734119176864624
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Union des artisans de Tsévié",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 45
+        },
+        "predicted": {
+          "text": "T",
+          "label": "LIEU",
+          "start": 39,
+          "end": 40,
+          "source": "NER",
+          "score": 0.8473261594772339
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Union des artisans de Tsévié",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 45
+        },
+        "predicted": {
+          "text": "sévié",
+          "label": "LIEU",
+          "start": 40,
+          "end": 45,
+          "source": "NER",
+          "score": 0.9671072959899902
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_007",
+    "category": "org_other",
+    "text": "La convention engage Institut des métiers du Val de Loire.",
+    "expected": [
+      {
+        "text": "Institut des métiers du Val de Loire",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 57
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Institut des métiers",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9971979856491089
+      },
+      {
+        "text": "Val de Loire",
+        "label": "LIEU",
+        "start": 45,
+        "end": 57,
+        "source": "NER",
+        "score": 0.9501820802688599
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Institut des métiers",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9971979856491089
+      },
+      {
+        "text": "Val de Loire",
+        "label": "LIEU",
+        "start": 45,
+        "end": 57,
+        "source": "NER",
+        "score": 0.9501820802688599
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Institut des métiers du Val de Loire",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 57
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Institut des métiers du Val de Loire",
+          "label": "ORGANISATION",
+          "start": 21,
+          "end": 57
+        },
+        "predicted": {
+          "text": "Institut des métiers",
+          "label": "ORGANISATION",
+          "start": 21,
+          "end": 41,
+          "source": "NER",
+          "score": 0.9971979856491089
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Institut des métiers du Val de Loire",
+          "label": "ORGANISATION",
+          "start": 21,
+          "end": 57
+        },
+        "predicted": {
+          "text": "Val de Loire",
+          "label": "LIEU",
+          "start": 45,
+          "end": 57,
+          "source": "NER",
+          "score": 0.9501820802688599
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_017",
+    "category": "org_other",
+    "text": "Les adhérents de Union des libraires indépendants de Nantes votent demain.",
+    "expected": [
+      {
+        "text": "Union des libraires indépendants de Nantes",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 59
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Union des libraires indépendants",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 49,
+        "source": "NER",
+        "score": 0.8842759132385254
+      },
+      {
+        "text": "Nantes",
+        "label": "LIEU",
+        "start": 53,
+        "end": 59,
+        "source": "NER",
+        "score": 0.8474115133285522
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Union des libraires indépendants",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 49,
+        "source": "NER",
+        "score": 0.8842759132385254
+      },
+      {
+        "text": "Nantes",
+        "label": "LIEU",
+        "start": 53,
+        "end": 59,
+        "source": "NER",
+        "score": 0.8474115133285522
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Union des libraires indépendants de Nantes",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 59
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Union des libraires indépendants de Nantes",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 59
+        },
+        "predicted": {
+          "text": "Union des libraires indépendants",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 49,
+          "source": "NER",
+          "score": 0.8842759132385254
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Union des libraires indépendants de Nantes",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 59
+        },
+        "predicted": {
+          "text": "Nantes",
+          "label": "LIEU",
+          "start": 53,
+          "end": 59,
+          "source": "NER",
+          "score": 0.8474115133285522
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "place_african_003",
+    "category": "place_african",
+    "text": "La permanence se trouve dans le quartier de Bè.",
+    "expected": [
+      {
+        "text": "Bè",
+        "label": "LIEU",
+        "start": 44,
+        "end": 46
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Bè.",
+        "label": "LIEU",
+        "start": 44,
+        "end": 47,
+        "source": "NER",
+        "score": 0.8581666946411133
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Bè.",
+        "label": "LIEU",
+        "start": 44,
+        "end": 47,
+        "source": "NER",
+        "score": 0.8581666946411133
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Bè",
+        "label": "LIEU",
+        "start": 44,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Bè",
+          "label": "LIEU",
+          "start": 44,
+          "end": 46
+        },
+        "predicted": {
+          "text": "Bè.",
+          "label": "LIEU",
+          "start": 44,
+          "end": 47,
+          "source": "NER",
+          "score": 0.8581666946411133
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "place_african_006",
+    "category": "place_african",
+    "text": "La rencontre se tiendra à Kpalimé, puis à Tsévié.",
+    "expected": [
+      {
+        "text": "Kpalimé",
+        "label": "LIEU",
+        "start": 26,
+        "end": 33
+      },
+      {
+        "text": "Tsévié",
+        "label": "LIEU",
+        "start": 42,
+        "end": 48
+      }
+    ],
+    "predicted": [
+      {
+        "text": "K",
+        "label": "LIEU",
+        "start": 26,
+        "end": 27,
+        "source": "NER",
+        "score": 0.998953104019165
+      },
+      {
+        "text": "palimé",
+        "label": "LIEU",
+        "start": 27,
+        "end": 33,
+        "source": "NER",
+        "score": 0.7654276490211487
+      },
+      {
+        "text": "Tsévié",
+        "label": "LIEU",
+        "start": 42,
+        "end": 48,
+        "source": "NER",
+        "score": 0.9176156520843506
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "K",
+        "label": "LIEU",
+        "start": 26,
+        "end": 27,
+        "source": "NER",
+        "score": 0.998953104019165
+      },
+      {
+        "text": "palimé",
+        "label": "LIEU",
+        "start": 27,
+        "end": 33,
+        "source": "NER",
+        "score": 0.7654276490211487
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Kpalimé",
+        "label": "LIEU",
+        "start": 26,
+        "end": 33
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 26,
+          "end": 33
+        },
+        "predicted": {
+          "text": "K",
+          "label": "LIEU",
+          "start": 26,
+          "end": 27,
+          "source": "NER",
+          "score": 0.998953104019165
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 26,
+          "end": 33
+        },
+        "predicted": {
+          "text": "palimé",
+          "label": "LIEU",
+          "start": 27,
+          "end": 33,
+          "source": "NER",
+          "score": 0.7654276490211487
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "place_african_012",
+    "category": "place_african",
+    "text": "Les participants arrivent de Côte d'Ivoire.",
+    "expected": [
+      {
+        "text": "Côte d'Ivoire",
+        "label": "LIEU",
+        "start": 29,
+        "end": 42
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Cô",
+        "label": "LIEU",
+        "start": 29,
+        "end": 31,
+        "source": "NER",
+        "score": 0.9998599290847778
+      },
+      {
+        "text": "te d'Ivoire",
+        "label": "LIEU",
+        "start": 31,
+        "end": 42,
+        "source": "NER",
+        "score": 0.9881289601325989
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Cô",
+        "label": "LIEU",
+        "start": 29,
+        "end": 31,
+        "source": "NER",
+        "score": 0.9998599290847778
+      },
+      {
+        "text": "te d'Ivoire",
+        "label": "LIEU",
+        "start": 31,
+        "end": 42,
+        "source": "NER",
+        "score": 0.9881289601325989
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Côte d'Ivoire",
+        "label": "LIEU",
+        "start": 29,
+        "end": 42
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Côte d'Ivoire",
+          "label": "LIEU",
+          "start": 29,
+          "end": 42
+        },
+        "predicted": {
+          "text": "Cô",
+          "label": "LIEU",
+          "start": 29,
+          "end": 31,
+          "source": "NER",
+          "score": 0.9998599290847778
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Côte d'Ivoire",
+          "label": "LIEU",
+          "start": 29,
+          "end": 42
+        },
+        "predicted": {
+          "text": "te d'Ivoire",
+          "label": "LIEU",
+          "start": 31,
+          "end": 42,
+          "source": "NER",
+          "score": 0.9881289601325989
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "place_other_008",
+    "category": "place_other",
+    "text": "Le train continue vers la Belgique.",
+    "expected": [
+      {
+        "text": "Belgique",
+        "label": "LIEU",
+        "start": 26,
+        "end": 34
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Belgi",
+        "label": "LIEU",
+        "start": 26,
+        "end": 31,
+        "source": "NER",
+        "score": 0.998668909072876
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Belgi",
+        "label": "LIEU",
+        "start": 26,
+        "end": 31,
+        "source": "NER",
+        "score": 0.998668909072876
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Belgique",
+        "label": "LIEU",
+        "start": 26,
+        "end": 34
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Belgique",
+          "label": "LIEU",
+          "start": 26,
+          "end": 34
+        },
+        "predicted": {
+          "text": "Belgi",
+          "label": "LIEU",
+          "start": 26,
+          "end": 31,
+          "source": "NER",
+          "score": 0.998668909072876
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "place_other_011",
+    "category": "place_other",
+    "text": "Compare les trajets entre Lyon et Clermont-Ferrand.",
+    "expected": [
+      {
+        "text": "Lyon",
+        "label": "LIEU",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "text": "Clermont-Ferrand",
+        "label": "LIEU",
+        "start": 34,
+        "end": 50
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Lyon",
+        "label": "LIEU",
+        "start": 26,
+        "end": 30,
+        "source": "NER",
+        "score": 0.9996054768562317
+      },
+      {
+        "text": "C",
+        "label": "LIEU",
+        "start": 34,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9998214840888977
+      },
+      {
+        "text": "lermont-Ferrand",
+        "label": "LIEU",
+        "start": 35,
+        "end": 50,
+        "source": "NER",
+        "score": 0.9994549751281738
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "C",
+        "label": "LIEU",
+        "start": 34,
+        "end": 35,
+        "source": "NER",
+        "score": 0.9998214840888977
+      },
+      {
+        "text": "lermont-Ferrand",
+        "label": "LIEU",
+        "start": 35,
+        "end": 50,
+        "source": "NER",
+        "score": 0.9994549751281738
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Clermont-Ferrand",
+        "label": "LIEU",
+        "start": 34,
+        "end": 50
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Clermont-Ferrand",
+          "label": "LIEU",
+          "start": 34,
+          "end": 50
+        },
+        "predicted": {
+          "text": "C",
+          "label": "LIEU",
+          "start": 34,
+          "end": 35,
+          "source": "NER",
+          "score": 0.9998214840888977
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Clermont-Ferrand",
+          "label": "LIEU",
+          "start": 34,
+          "end": 50
+        },
+        "predicted": {
+          "text": "lermont-Ferrand",
+          "label": "LIEU",
+          "start": 35,
+          "end": 50,
+          "source": "NER",
+          "score": 0.9994549751281738
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "misc_positive_001",
+    "category": "misc_positive",
+    "text": "Le roman Les Jardins de l'aube raconte une amitié inattendue.",
+    "expected": [
+      {
+        "text": "Les Jardins de l'aube",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 30
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Jardins de l'aube",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 30
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_002",
+    "category": "misc_positive",
+    "text": "Le film La Dernière Pirogue sera projeté samedi.",
+    "expected": [
+      {
+        "text": "La Dernière Pirogue",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 27
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "La Dernière Pirogue",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 27
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_003",
+    "category": "misc_positive",
+    "text": "Résume le livre fictif Le Cahier des saisons à partir de ce synopsis.",
+    "expected": [
+      {
+        "text": "Le Cahier des saisons",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 44
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Le Cahier des saisons",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 44
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_004",
+    "category": "misc_positive",
+    "text": "Le titre du documentaire est Au-delà des collines.",
+    "expected": [
+      {
+        "text": "Au-delà des collines",
+        "label": "AUTRE",
+        "start": 29,
+        "end": 49
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Au-delà des collines",
+        "label": "AUTRE",
+        "start": 29,
+        "end": 49
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_005",
+    "category": "misc_positive",
+    "text": "Elle présente son roman L'Ombre du flamboyant aux lecteurs.",
+    "expected": [
+      {
+        "text": "L'Ombre du flamboyant",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 45
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "L'Ombre du flamboyant",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 45
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_006",
+    "category": "misc_positive",
+    "text": "Dans le catalogue, le film s'intitule Trois jours de lumière.",
+    "expected": [
+      {
+        "text": "Trois jours de lumière",
+        "label": "AUTRE",
+        "start": 38,
+        "end": 60
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Trois jours de lumière",
+        "label": "AUTRE",
+        "start": 38,
+        "end": 60
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_007",
+    "category": "misc_positive",
+    "text": "Nous avons discuté du livre Le Silence des quais.",
+    "expected": [
+      {
+        "text": "Le Silence des quais",
+        "label": "AUTRE",
+        "start": 28,
+        "end": 48
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Le Silence des quais",
+        "label": "AUTRE",
+        "start": 28,
+        "end": 48
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_008",
+    "category": "misc_positive",
+    "text": "Une critique du film La Route des lucioles paraît demain.",
+    "expected": [
+      {
+        "text": "La Route des lucioles",
+        "label": "AUTRE",
+        "start": 21,
+        "end": 42
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "La Route des lucioles",
+        "label": "AUTRE",
+        "start": 21,
+        "end": 42
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_009",
+    "category": "misc_positive",
+    "text": "Le roman À contre-marée figure sur la table d'exposition.",
+    "expected": [
+      {
+        "text": "À contre-marée",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 23
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "À contre-marée",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 23
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_010",
+    "category": "misc_positive",
+    "text": "Il écrit une suite au livre Les Voix du grenier.",
+    "expected": [
+      {
+        "text": "Les Voix du grenier",
+        "label": "AUTRE",
+        "start": 28,
+        "end": 47
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Voix du grenier",
+        "label": "AUTRE",
+        "start": 28,
+        "end": 47
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_011",
+    "category": "misc_positive",
+    "text": "Le titre exact du film est Un matin sans horloge.",
+    "expected": [
+      {
+        "text": "Un matin sans horloge",
+        "label": "AUTRE",
+        "start": 27,
+        "end": 48
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Un matin sans horloge",
+        "label": "AUTRE",
+        "start": 27,
+        "end": 48
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_012",
+    "category": "misc_positive",
+    "text": "Le livre L'Étoile et le sentier est présenté comme un conte.",
+    "expected": [
+      {
+        "text": "L'Étoile et le sentier",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 31
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "L'Étoile et le sentier",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 31
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_013",
+    "category": "misc_positive",
+    "text": "L'affiche annonce le film Les Cerfs-volants de décembre.",
+    "expected": [
+      {
+        "text": "Les Cerfs-volants de décembre",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 55
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Cerfs-volants de décembre",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 55
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_014",
+    "category": "misc_positive",
+    "text": "Le roman Derrière la porte bleue vient d'être traduit.",
+    "expected": [
+      {
+        "text": "Derrière la porte bleue",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 32
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Derrière la porte bleue",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 32
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_015",
+    "category": "misc_positive",
+    "text": "Compare les synopsis de Le Pont des brumes et La Maison du large, deux films imaginaires.",
+    "expected": [
+      {
+        "text": "Le Pont des brumes",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 42
+      },
+      {
+        "text": "La Maison du large",
+        "label": "AUTRE",
+        "start": 46,
+        "end": 64
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Le Pont des brumes",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 42
+      },
+      {
+        "text": "La Maison du large",
+        "label": "AUTRE",
+        "start": 46,
+        "end": 64
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_016",
+    "category": "misc_positive",
+    "text": "Le roman `AUBE` a un titre volontairement écrit en capitales.",
+    "expected": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 14
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 14
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_017",
+    "category": "misc_positive",
+    "text": "Le film `JSON` met en scène un programmeur fictif.",
+    "expected": [
+      {
+        "text": "JSON",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "JSON",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_018",
+    "category": "misc_positive",
+    "text": "La couverture du livre `Passerelle` ne comporte aucune illustration.",
+    "expected": [
+      {
+        "text": "Passerelle",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 34
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Passerelle",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 34
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_019",
+    "category": "misc_positive",
+    "text": "Le titre du roman est `Nuit-Étoile`, avec un tiret.",
+    "expected": [
+      {
+        "text": "Nuit-Étoile",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 34
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Nuit-Étoile",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 34
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_020",
+    "category": "misc_positive",
+    "text": "Le film `V2` est une œuvre de science-fiction inventée pour cet exercice.",
+    "expected": [
+      {
+        "text": "V2",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 11
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "V2",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 11
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_021",
+    "category": "misc_positive",
+    "text": "L'essai Les Cartes du souvenir est rangé parmi les livres récents.",
+    "expected": [
+      {
+        "text": "Les Cartes du souvenir",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 30
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Cartes du souvenir",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 30
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_022",
+    "category": "misc_positive",
+    "text": "Le roman Une lettre pour demain ouvre cette bibliographie fictive.",
+    "expected": [
+      {
+        "text": "Une lettre pour demain",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 31
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Une lettre pour demain",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 31
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_023",
+    "category": "misc_positive",
+    "text": "Le documentaire Sous les toits rouges dure une heure.",
+    "expected": [
+      {
+        "text": "Sous les toits rouges",
+        "label": "AUTRE",
+        "start": 16,
+        "end": 37
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Sous les toits rouges",
+        "label": "AUTRE",
+        "start": 16,
+        "end": 37
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_024",
+    "category": "misc_positive",
+    "text": "Le livre L'Archipel des promesses réunit plusieurs récits.",
+    "expected": [
+      {
+        "text": "L'Archipel des promesses",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 33
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "L'Archipel des promesses",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 33
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_025",
+    "category": "misc_positive",
+    "text": "Le court métrage Les Passagers du vent calme clôt la séance.",
+    "expected": [
+      {
+        "text": "Les Passagers du vent calme",
+        "label": "AUTRE",
+        "start": 17,
+        "end": 44
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Passagers du vent calme",
+        "label": "AUTRE",
+        "start": 17,
+        "end": 44
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "ai_prompt_002",
+    "category": "ai_prompt",
+    "text": "Transforme les notes de Émile Cormier en un résumé neutre.",
+    "expected": [
+      {
+        "text": "Émile Cormier",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 37
+      }
+    ],
+    "predicted": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 25,
+        "source": "NER",
+        "score": 0.999843955039978
+      },
+      {
+        "text": "mile Cormier",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 37,
+        "source": "NER",
+        "score": 0.9989235997200012
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 25,
+        "source": "NER",
+        "score": 0.999843955039978
+      },
+      {
+        "text": "mile Cormier",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 37,
+        "source": "NER",
+        "score": 0.9989235997200012
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Émile Cormier",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 37
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Émile Cormier",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 37
+        },
+        "predicted": {
+          "text": "É",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 25,
+          "source": "NER",
+          "score": 0.999843955039978
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Émile Cormier",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 37
+        },
+        "predicted": {
+          "text": "mile Cormier",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 37,
+          "source": "NER",
+          "score": 0.9989235997200012
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_003",
+    "category": "ai_prompt",
+    "text": "Pour une simulation, écris un dialogue entre Mawéna Tossou et Éva Delcourt.",
+    "expected": [
+      {
+        "text": "Mawéna Tossou",
+        "label": "PERSONNE",
+        "start": 45,
+        "end": 58
+      },
+      {
+        "text": "Éva Delcourt",
+        "label": "PERSONNE",
+        "start": 62,
+        "end": 74
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Ma",
+        "label": "PERSONNE",
+        "start": 45,
+        "end": 47,
+        "source": "NER",
+        "score": 0.9998462200164795
+      },
+      {
+        "text": "wéna Tossou",
+        "label": "PERSONNE",
+        "start": 47,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9945718050003052
+      },
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 62,
+        "end": 63,
+        "source": "NER",
+        "score": 0.9997625946998596
+      },
+      {
+        "text": "va Delcourt",
+        "label": "PERSONNE",
+        "start": 63,
+        "end": 74,
+        "source": "NER",
+        "score": 0.9926073551177979
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Ma",
+        "label": "PERSONNE",
+        "start": 45,
+        "end": 47,
+        "source": "NER",
+        "score": 0.9998462200164795
+      },
+      {
+        "text": "wéna Tossou",
+        "label": "PERSONNE",
+        "start": 47,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9945718050003052
+      },
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 62,
+        "end": 63,
+        "source": "NER",
+        "score": 0.9997625946998596
+      },
+      {
+        "text": "va Delcourt",
+        "label": "PERSONNE",
+        "start": 63,
+        "end": 74,
+        "source": "NER",
+        "score": 0.9926073551177979
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Mawéna Tossou",
+        "label": "PERSONNE",
+        "start": 45,
+        "end": 58
+      },
+      {
+        "text": "Éva Delcourt",
+        "label": "PERSONNE",
+        "start": 62,
+        "end": 74
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Mawéna Tossou",
+          "label": "PERSONNE",
+          "start": 45,
+          "end": 58
+        },
+        "predicted": {
+          "text": "Ma",
+          "label": "PERSONNE",
+          "start": 45,
+          "end": 47,
+          "source": "NER",
+          "score": 0.9998462200164795
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Mawéna Tossou",
+          "label": "PERSONNE",
+          "start": 45,
+          "end": 58
+        },
+        "predicted": {
+          "text": "wéna Tossou",
+          "label": "PERSONNE",
+          "start": 47,
+          "end": 58,
+          "source": "NER",
+          "score": 0.9945718050003052
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Éva Delcourt",
+          "label": "PERSONNE",
+          "start": 62,
+          "end": 74
+        },
+        "predicted": {
+          "text": "É",
+          "label": "PERSONNE",
+          "start": 62,
+          "end": 63,
+          "source": "NER",
+          "score": 0.9997625946998596
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Éva Delcourt",
+          "label": "PERSONNE",
+          "start": 62,
+          "end": 74
+        },
+        "predicted": {
+          "text": "va Delcourt",
+          "label": "PERSONNE",
+          "start": 63,
+          "end": 74,
+          "source": "NER",
+          "score": 0.9926073551177979
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_004",
+    "category": "ai_prompt",
+    "text": "Prépare un courrier pour l'association Lire sous les Manguiers.",
+    "expected": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "ORGANISATION",
+        "start": 39,
+        "end": 62
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "ORGANISATION",
+        "start": 39,
+        "end": 62
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "ai_prompt_006",
+    "category": "ai_prompt",
+    "text": "Classe les remarques de Bérénice Dufresne par thème.",
+    "expected": [
+      {
+        "text": "Bérénice Dufresne",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 41
+      }
+    ],
+    "predicted": [
+      {
+        "text": "B",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 25,
+        "source": "NER",
+        "score": 0.999862790107727
+      },
+      {
+        "text": "érénice Dufresne",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 41,
+        "source": "NER",
+        "score": 0.904805064201355
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "B",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 25,
+        "source": "NER",
+        "score": 0.999862790107727
+      },
+      {
+        "text": "érénice Dufresne",
+        "label": "PERSONNE",
+        "start": 25,
+        "end": 41,
+        "source": "NER",
+        "score": 0.904805064201355
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Bérénice Dufresne",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 41
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Bérénice Dufresne",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 41
+        },
+        "predicted": {
+          "text": "B",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 25,
+          "source": "NER",
+          "score": 0.999862790107727
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Bérénice Dufresne",
+          "label": "PERSONNE",
+          "start": 24,
+          "end": 41
+        },
+        "predicted": {
+          "text": "érénice Dufresne",
+          "label": "PERSONNE",
+          "start": 25,
+          "end": 41,
+          "source": "NER",
+          "score": 0.904805064201355
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_008",
+    "category": "ai_prompt",
+    "text": "Crée une fiche du film fictif Le Balcon des pluies à partir des informations fournies.",
+    "expected": [
+      {
+        "text": "Le Balcon des pluies",
+        "label": "AUTRE",
+        "start": 30,
+        "end": 50
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Le Balcon des pluies",
+        "label": "AUTRE",
+        "start": 30,
+        "end": 50
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_002",
+    "category": "technical_positive",
+    "text": "La variable `auteur` contient le nom Atsu N'Kpé.",
+    "expected": [
+      {
+        "text": "Atsu N'Kpé",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 47
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Atsu N'Kpé",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 47
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_003",
+    "category": "technical_positive",
+    "text": "Le protocole a été relu par Laboratoire des systèmes du Mono.",
+    "expected": [
+      {
+        "text": "Laboratoire des systèmes du Mono",
+        "label": "ORGANISATION",
+        "start": 28,
+        "end": 60
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Laboratoire des systèmes",
+        "label": "ORGANISATION",
+        "start": 28,
+        "end": 52,
+        "source": "NER",
+        "score": 0.8775593638420105
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Laboratoire des systèmes",
+        "label": "ORGANISATION",
+        "start": 28,
+        "end": 52,
+        "source": "NER",
+        "score": 0.8775593638420105
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Laboratoire des systèmes du Mono",
+        "label": "ORGANISATION",
+        "start": 28,
+        "end": 60
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Laboratoire des systèmes du Mono",
+          "label": "ORGANISATION",
+          "start": 28,
+          "end": 60
+        },
+        "predicted": {
+          "text": "Laboratoire des systèmes",
+          "label": "ORGANISATION",
+          "start": 28,
+          "end": 52,
+          "source": "NER",
+          "score": 0.8775593638420105
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_004",
+    "category": "technical_positive",
+    "text": "L'API dessert le centre de Kévé.",
+    "expected": [
+      {
+        "text": "Kévé",
+        "label": "LIEU",
+        "start": 27,
+        "end": 31
+      }
+    ],
+    "predicted": [
+      {
+        "text": "'",
+        "label": "ORGANISATION",
+        "start": 1,
+        "end": 2,
+        "source": "NER",
+        "score": 0.8553860187530518
+      },
+      {
+        "text": "API",
+        "label": "ORGANISATION",
+        "start": 2,
+        "end": 5,
+        "source": "NER",
+        "score": 0.9942535758018494
+      },
+      {
+        "text": "Kévé",
+        "label": "LIEU",
+        "start": 27,
+        "end": 31,
+        "source": "NER",
+        "score": 0.7777740955352783
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "'",
+        "label": "ORGANISATION",
+        "start": 1,
+        "end": 2,
+        "source": "NER",
+        "score": 0.8553860187530518
+      },
+      {
+        "text": "API",
+        "label": "ORGANISATION",
+        "start": 2,
+        "end": 5,
+        "source": "NER",
+        "score": 0.9942535758018494
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_005",
+    "category": "technical_positive",
+    "text": "Le champ `responsable` affiche Éric Saint-Pol.",
+    "expected": [
+      {
+        "text": "Éric Saint-Pol",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 45
+      }
+    ],
+    "predicted": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9986899495124817
+      },
+      {
+        "text": "ric Saint-Pol",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 45,
+        "source": "NER",
+        "score": 0.9974948167800903
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "É",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 32,
+        "source": "NER",
+        "score": 0.9986899495124817
+      },
+      {
+        "text": "ric Saint-Pol",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 45,
+        "source": "NER",
+        "score": 0.9974948167800903
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Éric Saint-Pol",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 45
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Éric Saint-Pol",
+          "label": "PERSONNE",
+          "start": 31,
+          "end": 45
+        },
+        "predicted": {
+          "text": "É",
+          "label": "PERSONNE",
+          "start": 31,
+          "end": 32,
+          "source": "NER",
+          "score": 0.9986899495124817
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Éric Saint-Pol",
+          "label": "PERSONNE",
+          "start": 31,
+          "end": 45
+        },
+        "predicted": {
+          "text": "ric Saint-Pol",
+          "label": "PERSONNE",
+          "start": 32,
+          "end": 45,
+          "source": "NER",
+          "score": 0.9974948167800903
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_007",
+    "category": "technical_positive",
+    "text": "Dans le JSON, `societe` vaut Élan Numérique.",
+    "expected": [
+      {
+        "text": "Élan Numérique",
+        "label": "ORGANISATION",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "predicted": [
+      {
+        "text": "JSON",
+        "label": "ORGANISATION",
+        "start": 8,
+        "end": 12,
+        "source": "NER",
+        "score": 0.7007850408554077
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "JSON",
+        "label": "ORGANISATION",
+        "start": 8,
+        "end": 12,
+        "source": "NER",
+        "score": 0.7007850408554077
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Élan Numérique",
+        "label": "ORGANISATION",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_009",
+    "category": "technical_positive",
+    "text": "Le format PDF du roman L'Aube des machines conserve sa mise en page.",
+    "expected": [
+      {
+        "text": "L'Aube des machines",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 42
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "L'Aube des machines",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 42
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_010",
+    "category": "technical_positive",
+    "text": "Le journal technique mentionne une intervention de Loïse D'Arcy.",
+    "expected": [
+      {
+        "text": "Loïse D'Arcy",
+        "label": "PERSONNE",
+        "start": 51,
+        "end": 63
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Lo",
+        "label": "PERSONNE",
+        "start": 51,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9998109936714172
+      },
+      {
+        "text": "ïse D'Arcy",
+        "label": "PERSONNE",
+        "start": 53,
+        "end": 63,
+        "source": "NER",
+        "score": 0.9726150631904602
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Lo",
+        "label": "PERSONNE",
+        "start": 51,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9998109936714172
+      },
+      {
+        "text": "ïse D'Arcy",
+        "label": "PERSONNE",
+        "start": 53,
+        "end": 63,
+        "source": "NER",
+        "score": 0.9726150631904602
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Loïse D'Arcy",
+        "label": "PERSONNE",
+        "start": 51,
+        "end": 63
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Loïse D'Arcy",
+          "label": "PERSONNE",
+          "start": 51,
+          "end": 63
+        },
+        "predicted": {
+          "text": "Lo",
+          "label": "PERSONNE",
+          "start": 51,
+          "end": 53,
+          "source": "NER",
+          "score": 0.9998109936714172
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Loïse D'Arcy",
+          "label": "PERSONNE",
+          "start": 51,
+          "end": 63
+        },
+        "predicted": {
+          "text": "ïse D'Arcy",
+          "label": "PERSONNE",
+          "start": 53,
+          "end": 63,
+          "source": "NER",
+          "score": 0.9726150631904602
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_011",
+    "category": "technical_positive",
+    "text": "Le paramètre `ville` désigne Ouahigouya dans notre simulation.",
+    "expected": [
+      {
+        "text": "Ouahigouya",
+        "label": "LIEU",
+        "start": 29,
+        "end": 39
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Ouahigouya",
+        "label": "LIEU",
+        "start": 29,
+        "end": 39
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_013",
+    "category": "technical_positive",
+    "text": "Le champ `Les Archives du soir` reprend exactement le titre du roman fictif étudié.",
+    "expected": [
+      {
+        "text": "Les Archives du soir",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 30
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Archives du soir",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 30
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_014",
+    "category": "technical_positive",
+    "text": "Le format `AUBE` porte le même nom que le film fictif cité ici ; cette occurrence en est aussi le titre.",
+    "expected": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "category": "hard_negative_technical",
+    "text": "Explique le rôle de SWIFT dans un message bancaire sans citer de banque.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "S",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 21,
+        "source": "NER",
+        "score": 0.9086035490036011
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "S",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 21,
+        "source": "NER",
+        "score": 0.9086035490036011
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_009",
+    "category": "hard_negative_technical",
+    "text": "Le préfixe Bearer précède le jeton fictif dans cet en-tête.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Bear",
+        "label": "PERSONNE",
+        "start": 11,
+        "end": 15,
+        "source": "NER",
+        "score": 0.9450479745864868
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Bear",
+        "label": "PERSONNE",
+        "start": 11,
+        "end": 15,
+        "source": "NER",
+        "score": 0.9450479745864868
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "category": "hard_negative_technical",
+    "text": "Le conteneur Docker redémarre après l'échec du contrôle de santé.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Docker",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9372861385345459
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Docker",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9372861385345459
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_ordinary_002",
+    "category": "hard_negative_ordinary",
+    "text": "Pierre désigne ici le matériau du mur, pas quelqu'un.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Pierre",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 6,
+        "source": "NER",
+        "score": 0.9901500940322876
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Pierre",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 6,
+        "source": "NER",
+        "score": 0.9901500940322876
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "category": "hard_negative_ordinary",
+    "text": "Clément est employé comme adjectif pour décrire le temps.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "C",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 1,
+        "source": "NER",
+        "score": 0.9896396398544312
+      },
+      {
+        "text": "lé",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 3,
+        "source": "NER",
+        "score": 0.9883584380149841
+      },
+      {
+        "text": "ment",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 7,
+        "source": "NER",
+        "score": 0.7005431652069092
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "C",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 1,
+        "source": "NER",
+        "score": 0.9896396398544312
+      },
+      {
+        "text": "lé",
+        "label": "PERSONNE",
+        "start": 1,
+        "end": 3,
+        "source": "NER",
+        "score": 0.9883584380149841
+      },
+      {
+        "text": "ment",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 7,
+        "source": "NER",
+        "score": 0.7005431652069092
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  }
+]

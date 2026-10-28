@@ -1,0 +1,139 @@
+{
+  "model": "qwen3.5:4b",
+  "context_enabled": true,
+  "policy_sha256": "3cf00a63e4cce35771b95132e6fb2afe2a8dbe9979f024f70a5cf786445a94fd",
+  "corpus_sha256": "5d11dd43f014c4255500d92f8b3d3458214def1a6fc88e470c235ab0f0a1b5c9",
+  "results": [
+    {
+      "case": "email_public",
+      "repeat": 1,
+      "status": "ok",
+      "wall_seconds": 33.795799700000316,
+      "ollama": {
+        "total_seconds": 33.7815439,
+        "load_seconds": 15.1283386,
+        "prompt_eval_seconds": 16.755837,
+        "eval_seconds": 1.869782,
+        "prompt_eval_count": 417,
+        "eval_count": 9
+      },
+      "expected": [
+        "KEEP"
+      ],
+      "actual": [
+        "KEEP"
+      ],
+      "passed": true
+    },
+    {
+      "case": "email_patient",
+      "repeat": 1,
+      "status": "ok",
+      "wall_seconds": 20.975188100000196,
+      "ollama": {
+        "total_seconds": 20.9710595,
+        "load_seconds": 0.016314,
+        "prompt_eval_seconds": 20.410602,
+        "eval_seconds": 0.531918,
+        "prompt_eval_count": 417,
+        "eval_count": 4
+      },
+      "expected": [
+        "MASK"
+      ],
+      "actual": [
+        "MASK"
+      ],
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "repeat": 1,
+      "status": "ok",
+      "wall_seconds": 23.69191779999983,
+      "ollama": {
+        "total_seconds": 23.6894136,
+        "load_seconds": 0.0119638,
+        "prompt_eval_seconds": 21.251038,
+        "eval_seconds": 2.416551,
+        "prompt_eval_count": 461,
+        "eval_count": 14
+      },
+      "expected": [
+        "KEEP",
+        "MASK"
+      ],
+      "actual": [
+        "MASK",
+        "MASK"
+      ],
+      "passed": false
+    },
+    {
+      "case": "email_public",
+      "repeat": 2,
+      "status": "ok",
+      "wall_seconds": 21.909038099999634,
+      "ollama": {
+        "total_seconds": 21.9055555,
+        "load_seconds": 0.0127663,
+        "prompt_eval_seconds": 20.195264,
+        "eval_seconds": 1.688052,
+        "prompt_eval_count": 417,
+        "eval_count": 9
+      },
+      "expected": [
+        "KEEP"
+      ],
+      "actual": [
+        "KEEP"
+      ],
+      "passed": true
+    },
+    {
+      "case": "email_patient",
+      "repeat": 2,
+      "status": "ok",
+      "wall_seconds": 19.52964189999966,
+      "ollama": {
+        "total_seconds": 19.5264375,
+        "load_seconds": 0.0131852,
+        "prompt_eval_seconds": 18.959859,
+        "eval_seconds": 0.540001,
+        "prompt_eval_count": 417,
+        "eval_count": 4
+      },
+      "expected": [
+        "MASK"
+      ],
+      "actual": [
+        "MASK"
+      ],
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "repeat": 2,
+      "status": "ok",
+      "wall_seconds": 23.0180519000005,
+      "ollama": {
+        "total_seconds": 23.0145476,
+        "load_seconds": 0.0100561,
+        "prompt_eval_seconds": 20.57207,
+        "eval_seconds": 2.420386,
+        "prompt_eval_count": 461,
+        "eval_count": 14
+      },
+      "expected": [
+        "KEEP",
+        "MASK"
+      ],
+      "actual": [
+        "MASK",
+        "MASK"
+      ],
+      "passed": false
+    }
+  ],
+  "limits": "Supplied merged candidates; sequential; initial Qwen state unknown; desktop load uncontrolled. No app cache. Ollama durations do not isolate local lock waiting."
+}

@@ -1,0 +1,2086 @@
+[
+  {
+    "split": "train",
+    "id": "anv1_administrative_019_00",
+    "text": "Toute observation sur le découpage du quartier Kaloum sera jointe au compte rendu avant son envoi à Direction publique des Piliers Solidaires.",
+    "entities": [
+      {
+        "text": "Kaloum",
+        "label": "LIEU",
+        "start": 47,
+        "end": 53
+      },
+      {
+        "text": "Direction publique des Piliers Solidaires",
+        "label": "ORGANISATION",
+        "start": 100,
+        "end": 141
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_019",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "QUARTER": "Kaloum",
+        "ORG": "Direction publique des Piliers Solidaires"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_administrative_006_03",
+    "text": "Pour éviter une homonymie, inscrire Fadima Camara dans la rubrique mandataire et Farida Gbédjinou dans la rubrique bénéficiaire.",
+    "entities": [
+      {
+        "text": "Fadima Camara",
+        "label": "PERSONNE",
+        "start": 36,
+        "end": 49
+      },
+      {
+        "text": "Farida Gbédjinou",
+        "label": "PERSONNE",
+        "start": 81,
+        "end": 97
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_006",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Fadima Camara",
+        "P2": "Farida Gbédjinou"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_ai_prompt_031_04",
+    "text": "Propose des sous-titres pour une présentation de Banque des Ruisseaux Libres destinée aux habitants de la région Wallonie.",
+    "entities": [
+      {
+        "text": "Banque des Ruisseaux Libres",
+        "label": "ORGANISATION",
+        "start": 49,
+        "end": 76
+      },
+      {
+        "text": "Wallonie",
+        "label": "LIEU",
+        "start": 113,
+        "end": 121
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_031",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Banque des Ruisseaux Libres",
+        "REGION": "Wallonie"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_ai_prompt_007_00",
+    "text": "Réorganise les observations de Ibrahim Camara en faits, incertitudes et demandes adressées à Agence des Liens Partagés ; n'ajoute aucune conclusion.",
+    "entities": [
+      {
+        "text": "Ibrahim Camara",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 45
+      },
+      {
+        "text": "Agence des Liens Partagés",
+        "label": "ORGANISATION",
+        "start": 93,
+        "end": 118
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "P": "Ibrahim Camara",
+        "ORG": "Agence des Liens Partagés"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_conversation_025_02",
+    "text": "Est-ce que Mme Gustave Guédou viendra elle-même, ou faut-il attendre une personne mandatée par Atelier des Partages Communs ?",
+    "entities": [
+      {
+        "text": "Gustave Guédou",
+        "label": "PERSONNE",
+        "start": 15,
+        "end": 29
+      },
+      {
+        "text": "Atelier des Partages Communs",
+        "label": "ORGANISATION",
+        "start": 95,
+        "end": 123
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_025",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "P": "Gustave Guédou",
+        "ORG": "Atelier des Partages Communs"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_conversation_035_00",
+    "text": "Voilà le mot que Akoua Mensah a laissé : « Je reviens après la pause. Prévenir Fondation Alassane Sanogo si le colis arrive. »",
+    "entities": [
+      {
+        "text": "Akoua Mensah",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 29
+      },
+      {
+        "text": "Fondation Alassane Sanogo",
+        "label": "ORGANISATION",
+        "start": 79,
+        "end": 104
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_035",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "P": "Akoua Mensah",
+        "ORG": "Fondation Alassane Sanogo"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_cultural_017_00",
+    "text": "Une conversation entre Alassane Tchibozo et Alban Bâ compare deux interprétations du roman La Lumière des voix basses, sans citer de passage du livre.",
+    "entities": [
+      {
+        "text": "Alassane Tchibozo",
+        "label": "PERSONNE",
+        "start": 23,
+        "end": 40
+      },
+      {
+        "text": "Alban Bâ",
+        "label": "PERSONNE",
+        "start": 44,
+        "end": 52
+      },
+      {
+        "text": "La Lumière des voix basses",
+        "label": "AUTRE",
+        "start": 91,
+        "end": 117
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_017",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Alassane Tchibozo",
+        "P2": "Alban Bâ",
+        "WORK": "La Lumière des voix basses"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_cultural_035_01",
+    "text": "Dans l'exercice de catalogage, Samira Nana relève successivement le titre La Promesse du marché endormi, le lieu Kankan et l'organisme prêteur Institut des Jalons Sereins.",
+    "entities": [
+      {
+        "text": "Samira Nana",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "text": "La Promesse du marché endormi",
+        "label": "AUTRE",
+        "start": 74,
+        "end": 103
+      },
+      {
+        "text": "Kankan",
+        "label": "LIEU",
+        "start": 113,
+        "end": 119
+      },
+      {
+        "text": "Institut des Jalons Sereins",
+        "label": "ORGANISATION",
+        "start": 143,
+        "end": 170
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_035",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "P": "Samira Nana",
+        "WORK": "La Promesse du marché endormi",
+        "LOC": "Kankan",
+        "ORG": "Institut des Jalons Sereins"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_finance_030_04",
+    "text": "Le service achats de Fondation Samira Migan attend une attestation de Centre Québec des Bocages Reliés avant de libérer la retenue de garantie.",
+    "entities": [
+      {
+        "text": "Fondation Samira Migan",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 43
+      },
+      {
+        "text": "Centre Québec des Bocages Reliés",
+        "label": "ORGANISATION",
+        "start": 70,
+        "end": 102
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_030",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Fondation Samira Migan",
+        "ORG2": "Centre Québec des Bocages Reliés"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_finance_026_04",
+    "text": "La convention de prêt signée par Noragm prévoit une période de grâce avant le premier remboursement.",
+    "entities": [
+      {
+        "text": "Noragm",
+        "label": "ORGANISATION",
+        "start": 33,
+        "end": 39
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_026",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Noragm"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_hard_negative_ordinary_008_03",
+    "text": "Le panneau EX2036 indique seulement Accueil et Sortie, deux mots fonctionnels qui ne nomment pas des organisations.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "CODE": "EX2036"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_hard_negative_ordinary_032_00",
+    "text": "La note EX2177 décrit un conseil communal anonyme ; la majuscule initiale de Conseil ne crée pas une dénomination propre.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_032",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "CODE": "EX2177"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_hard_negative_technical_016_01",
+    "text": "Une notification SMS fictive est affichée dans EX1872, mais aucun message n'est transmis à un téléphone.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_016",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "CODE": "EX1872"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_hard_negative_technical_001_02",
+    "text": "Le test EX1783 vérifie qu'une réponse HTTP sans contenu conserve un statut valide même lorsque le client attend un objet JSON.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_001",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "CODE": "EX1783"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_long_documents_011_01",
+    "text": "Le courrier adressé à Association des Parcours Pacifiques a été signé par Kamina Assogba et Khadija Diatta. Les deux signataires défendent la même demande, mais présentent des observations différentes sur les événements précédents. Pour préparer la réponse, le secrétariat établit une chronologie commune puis conserve un encadré pour les points de désaccord. Les noms doivent rester associés à leurs observations respectives, même dans une version fortement abrégée du document.",
+    "entities": [
+      {
+        "text": "Association des Parcours Pacifiques",
+        "label": "ORGANISATION",
+        "start": 22,
+        "end": 57
+      },
+      {
+        "text": "Kamina Assogba",
+        "label": "PERSONNE",
+        "start": 74,
+        "end": 88
+      },
+      {
+        "text": "Khadija Diatta",
+        "label": "PERSONNE",
+        "start": 92,
+        "end": 106
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_011",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "ORG": "Association des Parcours Pacifiques",
+        "P": "Kamina Assogba",
+        "P2": "Khadija Diatta"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_long_documents_001_01",
+    "text": "Le dossier a été ouvert lorsque Lison D'Albray a demandé à Université des Horizons Lumineux une intervention à Sikasso. L'équipe a d'abord proposé une simple visite, puis a constaté que le besoin était plus large. Dans la version révisée de la convention, Université des Horizons Lumineux s'engage à remettre un diagnostic écrit avant toute commande. Lison D'Albray conservera les deux versions afin que les modifications restent compréhensibles lors de la réunion de clôture.",
+    "entities": [
+      {
+        "text": "Lison D'Albray",
+        "label": "PERSONNE",
+        "start": 32,
+        "end": 46
+      },
+      {
+        "text": "Université des Horizons Lumineux",
+        "label": "ORGANISATION",
+        "start": 59,
+        "end": 91
+      },
+      {
+        "text": "Sikasso",
+        "label": "LIEU",
+        "start": 111,
+        "end": 118
+      },
+      {
+        "text": "Université des Horizons Lumineux",
+        "label": "ORGANISATION",
+        "start": 256,
+        "end": 288
+      },
+      {
+        "text": "Lison D'Albray",
+        "label": "PERSONNE",
+        "start": 351,
+        "end": 365
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_001",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "P": "Lison D'Albray",
+        "ORG": "Université des Horizons Lumineux",
+        "LOC": "Sikasso"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_mobile_money_019_03",
+    "text": "La médiation entre Kadiatou Sarr et Centre Esch-sur-Alzette des Bocages Accueillants porte sur le délai annoncé, non sur l'existence du versement.",
+    "entities": [
+      {
+        "text": "Kadiatou Sarr",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 32
+      },
+      {
+        "text": "Centre Esch-sur-Alzette des Bocages Accueillants",
+        "label": "ORGANISATION",
+        "start": 36,
+        "end": 84
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_019",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "P": "Kadiatou Sarr",
+        "ORG": "Centre Esch-sur-Alzette des Bocages Accueillants"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_mobile_money_014_00",
+    "text": "L'atelier animé par Direction publique des Piliers Multiples présente le parcours d'un paiement marchand dans le pays Burkina Faso.",
+    "entities": [
+      {
+        "text": "Direction publique des Piliers Multiples",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 60
+      },
+      {
+        "text": "Burkina Faso",
+        "label": "LIEU",
+        "start": 118,
+        "end": 130
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_014",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "ORG": "Direction publique des Piliers Multiples",
+        "COUNTRY": "Burkina Faso"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_professional_016_03",
+    "text": "La maintenance préventive confiée à Office régional des Relais Fertiles commencera après le départ du public, selon le créneau validé par Kouassi Kondé.",
+    "entities": [
+      {
+        "text": "Office régional des Relais Fertiles",
+        "label": "ORGANISATION",
+        "start": 36,
+        "end": 71
+      },
+      {
+        "text": "Kouassi Kondé",
+        "label": "PERSONNE",
+        "start": 138,
+        "end": 151
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_016",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Office régional des Relais Fertiles",
+        "P": "Kouassi Kondé"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_professional_029_03",
+    "text": "Le message de Services financiers des Cèdres Actifs demande une confirmation de lecture, pas une acceptation du devis joint.",
+    "entities": [
+      {
+        "text": "Services financiers des Cèdres Actifs",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 51
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_029",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG": "Services financiers des Cèdres Actifs"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_short_notes_018_02",
+    "text": "Coproduction fictive avec Union des Réseaux Créatifs.",
+    "entities": [
+      {
+        "text": "Union des Réseaux Créatifs",
+        "label": "ORGANISATION",
+        "start": 26,
+        "end": 52
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_018",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "ORG": "Union des Réseaux Créatifs"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_short_notes_025_00",
+    "text": "Visioconférence animée par Enora Bocoum.",
+    "entities": [
+      {
+        "text": "Enora Bocoum",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 39
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_025",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Enora Bocoum"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_technical_002_01",
+    "text": "Dans le fichier de configuration, la valeur du champ responsable est « Philomène Tandia » ; le nom de variable reste un simple identifiant.",
+    "entities": [
+      {
+        "text": "Philomène Tandia",
+        "label": "PERSONNE",
+        "start": 71,
+        "end": 87
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_002",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Philomène Tandia"
+      }
+    }
+  },
+  {
+    "split": "train",
+    "id": "anv1_technical_010_04",
+    "text": "Le champ `titre` contient Le Cahier des chemins oubliés, titre d'un roman fictif ; son apparence dans un fichier technique ne change pas la nature de la mention.",
+    "entities": [
+      {
+        "text": "Le Cahier des chemins oubliés",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 55
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_010",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "WORK": "Le Cahier des chemins oubliés"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_administrative_033_03",
+    "text": "La demande collective a été déposée au nom de Association des Jardins Durables ; les signatures individuelles sont réunies dans une annexe séparée.",
+    "entities": [
+      {
+        "text": "Association des Jardins Durables",
+        "label": "ORGANISATION",
+        "start": 46,
+        "end": 78
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_033",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Association des Jardins Durables"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_administrative_020_00",
+    "text": "Deux chemises portent le même numéro ; seule celle signée par Thierry Nacro contient le mandat de Urbain Soumah.",
+    "entities": [
+      {
+        "text": "Thierry Nacro",
+        "label": "PERSONNE",
+        "start": 62,
+        "end": 75
+      },
+      {
+        "text": "Urbain Soumah",
+        "label": "PERSONNE",
+        "start": 98,
+        "end": 111
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_020",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "P2": "Thierry Nacro",
+        "P": "Urbain Soumah"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_ai_prompt_028_04",
+    "text": "Compare deux itinéraires aboutissant à Sion, puis laisse à Oumar Kaboré le choix final sans lui prêter de préférence.",
+    "entities": [
+      {
+        "text": "Sion",
+        "label": "LIEU",
+        "start": 39,
+        "end": 43
+      },
+      {
+        "text": "Oumar Kaboré",
+        "label": "PERSONNE",
+        "start": 59,
+        "end": 71
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_028",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "LOC": "Sion",
+        "P": "Oumar Kaboré"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_ai_prompt_021_02",
+    "text": "Le document mentionne Célestin Ouattara Clarisse Tchibozo comme deux signataires adjacents. Conserve leurs deux noms dans la mise en page finale.",
+    "entities": [
+      {
+        "text": "Célestin Ouattara",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 39
+      },
+      {
+        "text": "Clarisse Tchibozo",
+        "label": "PERSONNE",
+        "start": 40,
+        "end": 57
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_021",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "P": "Célestin Ouattara",
+        "P2": "Clarisse Tchibozo"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_conversation_032_00",
+    "text": "J'ai envoyé la photo à Abena Anani pour qu'il reconnaisse l'entrée du bâtiment de Agence des Liens Vigilants.",
+    "entities": [
+      {
+        "text": "Abena Anani",
+        "label": "PERSONNE",
+        "start": 23,
+        "end": 34
+      },
+      {
+        "text": "Agence des Liens Vigilants",
+        "label": "ORGANISATION",
+        "start": 82,
+        "end": 108
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_032",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Abena Anani",
+        "ORG": "Agence des Liens Vigilants"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_conversation_026_00",
+    "text": "J'ai reconnu le nom Ibrahim Bocoum, mais pas la signature ; mieux vaut demander confirmation à Union des Quartiers Communs.",
+    "entities": [
+      {
+        "text": "Ibrahim Bocoum",
+        "label": "PERSONNE",
+        "start": 20,
+        "end": 34
+      },
+      {
+        "text": "Union des Quartiers Communs",
+        "label": "ORGANISATION",
+        "start": 95,
+        "end": 122
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_026",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "P": "Ibrahim Bocoum",
+        "ORG": "Union des Quartiers Communs"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_cultural_019_01",
+    "text": "Le festival fictif soutenu par Institut des Jalons Curieux réserve sa dernière séance au film La Fenêtre de la rive silencieuse, présenté par Binta Hodonou.",
+    "entities": [
+      {
+        "text": "Institut des Jalons Curieux",
+        "label": "ORGANISATION",
+        "start": 31,
+        "end": 58
+      },
+      {
+        "text": "La Fenêtre de la rive silencieuse",
+        "label": "AUTRE",
+        "start": 94,
+        "end": 127
+      },
+      {
+        "text": "Binta Hodonou",
+        "label": "PERSONNE",
+        "start": 142,
+        "end": 155
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_019",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "ORG": "Institut des Jalons Curieux",
+        "WORK": "La Fenêtre de la rive silencieuse",
+        "P": "Binta Hodonou"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_cultural_006_04",
+    "text": "Le titre La Veille des pluies lointaines est cité sur la couverture ; le nom Salif Kondé apparaît uniquement dans les remerciements de cet exemple fictif.",
+    "entities": [
+      {
+        "text": "La Veille des pluies lointaines",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 40
+      },
+      {
+        "text": "Salif Kondé",
+        "label": "PERSONNE",
+        "start": 77,
+        "end": 88
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_006",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "WORK": "La Veille des pluies lointaines",
+        "P": "Salif Kondé"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_finance_010_00",
+    "text": "La trésorerie de Fondation Mariette Diop prévoit une réserve pour les dépenses engagées dans le quartier Yantala.",
+    "entities": [
+      {
+        "text": "Fondation Mariette Diop",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 40
+      },
+      {
+        "text": "Yantala",
+        "label": "LIEU",
+        "start": 105,
+        "end": 112
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_010",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "ORG": "Fondation Mariette Diop",
+        "QUARTER": "Yantala"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_finance_024_05",
+    "text": "Une double saisie apparaît sous les noms Kamina Zongo et Khadija Camara ; le contrôleur doit vérifier qu'il ne s'agit pas de deux bénéficiaires différents.",
+    "entities": [
+      {
+        "text": "Kamina Zongo",
+        "label": "PERSONNE",
+        "start": 41,
+        "end": 53
+      },
+      {
+        "text": "Khadija Camara",
+        "label": "PERSONNE",
+        "start": 57,
+        "end": 71
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_024",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "P": "Kamina Zongo",
+        "P2": "Khadija Camara"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_hard_negative_ordinary_004_01",
+    "text": "L'exercice EX2010 demande d'employer Clément comme adjectif décrivant le temps, et non comme nom d'un personnage.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_004",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "CODE": "EX2010"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_hard_negative_ordinary_033_02",
+    "text": "Le feuillet EX2185 comporte une phrase en majuscules pour attirer l'attention, mais tous ses mots restent des noms communs.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_033",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "CODE": "EX2185"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_hard_negative_technical_019_01",
+    "text": "Le test EX1890 compare deux versions de bibliothèque ; les chiffres après le point indiquent une version, pas une date de naissance.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_019",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "CODE": "EX1890"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_hard_negative_technical_025_04",
+    "text": "Le scénario EX1929 utilise TLS et DNS comme termes de protocole, sans citer d'opérateur ni de fournisseur.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_025",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "CODE": "EX1929"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_long_documents_016_01",
+    "text": "Pour corriger le formulaire de Coopérative des Vergers Clairs, Zélie Mensah compare une saisie manuelle à une importation depuis un fichier. Les deux chemins produisent la même apparence à l'écran, mais l'un ajoute un espace à la fin du nom. Le test doit donc porter sur la valeur conservée, et pas seulement sur une capture. Une seconde vérification contrôlera les noms contenant une apostrophe ou un trait d'union.",
+    "entities": [
+      {
+        "text": "Coopérative des Vergers Clairs",
+        "label": "ORGANISATION",
+        "start": 31,
+        "end": 61
+      },
+      {
+        "text": "Zélie Mensah",
+        "label": "PERSONNE",
+        "start": 63,
+        "end": 75
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_016",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "ORG": "Coopérative des Vergers Clairs",
+        "P": "Zélie Mensah"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_long_documents_016_03",
+    "text": "Pour corriger le formulaire de Centre Rouen des Bocages Clairs, Adélaïde M'Baye compare une saisie manuelle à une importation depuis un fichier. Les deux chemins produisent la même apparence à l'écran, mais l'un ajoute un espace à la fin du nom. Le test doit donc porter sur la valeur conservée, et pas seulement sur une capture. Une seconde vérification contrôlera les noms contenant une apostrophe ou un trait d'union.",
+    "entities": [
+      {
+        "text": "Centre Rouen des Bocages Clairs",
+        "label": "ORGANISATION",
+        "start": 31,
+        "end": 62
+      },
+      {
+        "text": "Adélaïde M'Baye",
+        "label": "PERSONNE",
+        "start": 64,
+        "end": 79
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_016",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Centre Rouen des Bocages Clairs",
+        "P": "Adélaïde M'Baye"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_mobile_money_035_04",
+    "text": "Le scénario se termine lorsque Mady Rivière et Agence des Espaces Convergents constatent le même statut final sur leurs deux supports de suivi.",
+    "entities": [
+      {
+        "text": "Mady Rivière",
+        "label": "PERSONNE",
+        "start": 31,
+        "end": 43
+      },
+      {
+        "text": "Agence des Espaces Convergents",
+        "label": "ORGANISATION",
+        "start": 47,
+        "end": 77
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_035",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "P": "Mady Rivière",
+        "ORG": "Agence des Espaces Convergents"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_mobile_money_031_02",
+    "text": "Le compte rendu de l'atelier cite Bérangère Cissé comme formatrice et Banque des Rivages Convergents comme partenaire chargé de fournir les comptes de démonstration.",
+    "entities": [
+      {
+        "text": "Bérangère Cissé",
+        "label": "PERSONNE",
+        "start": 34,
+        "end": 49
+      },
+      {
+        "text": "Banque des Rivages Convergents",
+        "label": "ORGANISATION",
+        "start": 70,
+        "end": 100
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_031",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "P": "Bérangère Cissé",
+        "ORG": "Banque des Rivages Convergents"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_professional_009_00",
+    "text": "À Parakou, l'équipe de Banque des Cercles Réunis a trouvé un accès condamné et a reporté le déchargement au lendemain.",
+    "entities": [
+      {
+        "text": "Parakou",
+        "label": "LIEU",
+        "start": 2,
+        "end": 9
+      },
+      {
+        "text": "Banque des Cercles Réunis",
+        "label": "ORGANISATION",
+        "start": 23,
+        "end": 48
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_009",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "LOC": "Parakou",
+        "ORG": "Banque des Cercles Réunis"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_professional_009_02",
+    "text": "À Kaolack, l'équipe de Union des Réseaux Réunis a trouvé un accès condamné et a reporté le déchargement au lendemain.",
+    "entities": [
+      {
+        "text": "Kaolack",
+        "label": "LIEU",
+        "start": 2,
+        "end": 9
+      },
+      {
+        "text": "Union des Réseaux Réunis",
+        "label": "ORGANISATION",
+        "start": 23,
+        "end": 47
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_009",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "LOC": "Kaolack",
+        "ORG": "Union des Réseaux Réunis"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_short_notes_030_05",
+    "text": "Co-signature de Direction publique des Tamariniers Créatifs et Office régional des Bambous Créatifs.",
+    "entities": [
+      {
+        "text": "Direction publique des Tamariniers Créatifs",
+        "label": "ORGANISATION",
+        "start": 16,
+        "end": 59
+      },
+      {
+        "text": "Office régional des Bambous Créatifs",
+        "label": "ORGANISATION",
+        "start": 63,
+        "end": 99
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_030",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG": "Direction publique des Tamariniers Créatifs",
+        "ORG2": "Office régional des Bambous Créatifs"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_short_notes_010_02",
+    "text": "Maître d'ouvrage fictif : Fondation Alassane Tounkara.",
+    "entities": [
+      {
+        "text": "Fondation Alassane Tounkara",
+        "label": "ORGANISATION",
+        "start": 26,
+        "end": 53
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_010",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "ORG": "Fondation Alassane Tounkara"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_technical_023_01",
+    "text": "Pour le prototype de Office régional des Carnets Unis, Thierry Savané remplace la ville affichée par Porto-Novo afin d'illustrer une recherche géographique.",
+    "entities": [
+      {
+        "text": "Office régional des Carnets Unis",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 53
+      },
+      {
+        "text": "Thierry Savané",
+        "label": "PERSONNE",
+        "start": 55,
+        "end": 69
+      },
+      {
+        "text": "Porto-Novo",
+        "label": "LIEU",
+        "start": 101,
+        "end": 111
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_023",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "ORG": "Office régional des Carnets Unis",
+        "P": "Thierry Savané",
+        "LOC": "Porto-Novo"
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "id": "anv1_technical_006_03",
+    "text": "Une capture montre le champ organisation rempli avec Association des Jardins Naissants ; Yérim Yattara demande que l'exemple reste entièrement fictif.",
+    "entities": [
+      {
+        "text": "Association des Jardins Naissants",
+        "label": "ORGANISATION",
+        "start": 53,
+        "end": 86
+      },
+      {
+        "text": "Yérim Yattara",
+        "label": "PERSONNE",
+        "start": 89,
+        "end": 102
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_006",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Association des Jardins Naissants",
+        "P": "Yérim Yattara"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_administrative_010_02",
+    "text": "Avis rectificatif : le prestataire mentionné dans l'annexe est Agence des Lacs Clairs ; l'ancien intitulé doit rester visible dans l'historique.",
+    "entities": [
+      {
+        "text": "Agence des Lacs Clairs",
+        "label": "ORGANISATION",
+        "start": 63,
+        "end": 85
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_010",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "ORG": "Agence des Lacs Clairs"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_administrative_007_04",
+    "text": "Une erreur matérielle concerne le cachet de Agence des Espaces Clairs, et non le nom du service ayant reçu le courrier.",
+    "entities": [
+      {
+        "text": "Agence des Espaces Clairs",
+        "label": "ORGANISATION",
+        "start": 44,
+        "end": 69
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "administrative_007",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG": "Agence des Espaces Clairs"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_ai_prompt_019_03",
+    "text": "Dans ce brouillon, repère les passages où Amadou Coulibaly parle en son nom et ceux où il représente ONG AXF.",
+    "entities": [
+      {
+        "text": "Amadou Coulibaly",
+        "label": "PERSONNE",
+        "start": 42,
+        "end": 58
+      },
+      {
+        "text": "ONG AXF",
+        "label": "ORGANISATION",
+        "start": 101,
+        "end": 108
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_019",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "P": "Amadou Coulibaly",
+        "ORG": "ONG AXF"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_ai_prompt_018_05",
+    "text": "Crée un formulaire fictif où l'organisation Coopérative des Grands Champs Fidèles et la localité Québec occupent des champs distincts.",
+    "entities": [
+      {
+        "text": "Coopérative des Grands Champs Fidèles",
+        "label": "ORGANISATION",
+        "start": 44,
+        "end": 81
+      },
+      {
+        "text": "Québec",
+        "label": "LIEU",
+        "start": 97,
+        "end": 103
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "ai_prompt_018",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Coopérative des Grands Champs Fidèles",
+        "LOC": "Québec"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_conversation_027_03",
+    "text": "Pour aller à Saguenay, Lison Bâ a choisi de passer par Gatineau, malgré le détour annoncé.",
+    "entities": [
+      {
+        "text": "Saguenay",
+        "label": "LIEU",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "text": "Lison Bâ",
+        "label": "PERSONNE",
+        "start": 23,
+        "end": 31
+      },
+      {
+        "text": "Gatineau",
+        "label": "LIEU",
+        "start": 55,
+        "end": 63
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_027",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "LOC2": "Saguenay",
+        "P": "Lison Bâ",
+        "LOC": "Gatineau"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_conversation_019_02",
+    "text": "Le livre dont Alban Zongo parlait s'appelle Les Lettres du matin bleu ; ce n'était pas le titre du film que nous avions vu ensemble.",
+    "entities": [
+      {
+        "text": "Alban Zongo",
+        "label": "PERSONNE",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "text": "Les Lettres du matin bleu",
+        "label": "AUTRE",
+        "start": 44,
+        "end": 69
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "conversation_019",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Alban Zongo",
+        "WORK": "Les Lettres du matin bleu"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_cultural_012_01",
+    "text": "Le film fictif La Saison du dernier verger et le livre fictif Les Rumeurs du dernier verger portent des titres différents ; aucune adaptation n'est supposée.",
+    "entities": [
+      {
+        "text": "La Saison du dernier verger",
+        "label": "AUTRE",
+        "start": 15,
+        "end": 42
+      },
+      {
+        "text": "Les Rumeurs du dernier verger",
+        "label": "AUTRE",
+        "start": 62,
+        "end": 91
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_012",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "WORK": "La Saison du dernier verger",
+        "WORK2": "Les Rumeurs du dernier verger"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_cultural_010_05",
+    "text": "Une note de Yérim Adéossi recommande de conserver l'article initial du titre La Clef du dernier verger lorsqu'on classe ce livre.",
+    "entities": [
+      {
+        "text": "Yérim Adéossi",
+        "label": "PERSONNE",
+        "start": 12,
+        "end": 25
+      },
+      {
+        "text": "La Clef du dernier verger",
+        "label": "AUTRE",
+        "start": 77,
+        "end": 102
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "cultural_010",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "P": "Yérim Adéossi",
+        "WORK": "La Clef du dernier verger"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_finance_005_04",
+    "text": "La garantie fournie par Fondation Félicien N'Guessan couvre seulement la phase préparatoire ; Florent Soglo doit obtenir un document pour la phase suivante.",
+    "entities": [
+      {
+        "text": "Fondation Félicien N'Guessan",
+        "label": "ORGANISATION",
+        "start": 24,
+        "end": 52
+      },
+      {
+        "text": "Florent Soglo",
+        "label": "PERSONNE",
+        "start": 94,
+        "end": 107
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_005",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Fondation Félicien N'Guessan",
+        "P": "Florent Soglo"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_finance_032_03",
+    "text": "Pour la clôture, Yawa Ravel doit retrouver la pièce qui relie le versement de Institut des Sommets Reliés à l'action menée à Rimouski.",
+    "entities": [
+      {
+        "text": "Yawa Ravel",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 27
+      },
+      {
+        "text": "Institut des Sommets Reliés",
+        "label": "ORGANISATION",
+        "start": 78,
+        "end": 105
+      },
+      {
+        "text": "Rimouski",
+        "label": "LIEU",
+        "start": 125,
+        "end": 133
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "finance_032",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "P": "Yawa Ravel",
+        "ORG": "Institut des Sommets Reliés",
+        "LOC": "Rimouski"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_hard_negative_ordinary_031_04",
+    "text": "Le mot Mauve a été découpé en syllabes pour un exercice sonore, sans association avec une identité.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_031",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "COMMON": "Mauve"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_hard_negative_ordinary_019_01",
+    "text": "Dans la fiche EX2100, le printemps désigne une saison et le crédit une somme disponible, sans référence à une enseigne.",
+    "entities": [],
+    "category": "hard_negative_ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_ordinary_019",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "CODE": "EX2100"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_hard_negative_technical_026_02",
+    "text": "Les formats YAML et TOML sont comparés dans la fiche EX1933 uniquement sur leur manière de représenter une liste.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_026",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "CODE": "EX1933"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_hard_negative_technical_024_05",
+    "text": "L'en-tête Content-Type est absent dans la fixture EX1924 ; le parseur doit produire une erreur lisible plutôt qu'un nom d'entité.",
+    "entities": [],
+    "category": "hard_negative_technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "hard_negative_technical_024",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "CODE": "EX1924"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_long_documents_009_00",
+    "text": "Au terme de sa mission, Éliette Zongo remet à Agence des Liens Pacifiques un compte rendu contenant les observations faites dans la région Sahel. Certaines remarques portent sur l'organisation matérielle, d'autres sur la circulation de l'information. Le lecteur doit pouvoir distinguer ces deux niveaux sans attribuer toutes les difficultés à une personne. La conclusion réserve explicitement les points qui nécessitent encore une vérification documentaire.",
+    "entities": [
+      {
+        "text": "Éliette Zongo",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 37
+      },
+      {
+        "text": "Agence des Liens Pacifiques",
+        "label": "ORGANISATION",
+        "start": 46,
+        "end": 73
+      },
+      {
+        "text": "Sahel",
+        "label": "LIEU",
+        "start": 139,
+        "end": 144
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_009",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "P": "Éliette Zongo",
+        "ORG": "Agence des Liens Pacifiques",
+        "REGION": "Sahel"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_long_documents_005_05",
+    "text": "Le rapport de Association des Échos Lumineux compare l'accueil organisé à Diekirch et celui organisé à Luxembourg. Les horaires, les contraintes d'accès et le nombre de salles disponibles diffèrent, ce qui empêche une comparaison directe des impressions recueillies. Alassane Touré recommande de décrire ces différences avant d'interpréter les réponses. Le document final devra conserver les réserves exprimées par Alban Bagayoko, sans les réduire à une simple opposition au projet.",
+    "entities": [
+      {
+        "text": "Association des Échos Lumineux",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 44
+      },
+      {
+        "text": "Diekirch",
+        "label": "LIEU",
+        "start": 74,
+        "end": 82
+      },
+      {
+        "text": "Luxembourg",
+        "label": "LIEU",
+        "start": 103,
+        "end": 113
+      },
+      {
+        "text": "Alassane Touré",
+        "label": "PERSONNE",
+        "start": 267,
+        "end": 281
+      },
+      {
+        "text": "Alban Bagayoko",
+        "label": "PERSONNE",
+        "start": 415,
+        "end": 429
+      }
+    ],
+    "category": "long_documents",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "long_documents_005",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG": "Association des Échos Lumineux",
+        "LOC": "Diekirch",
+        "LOC2": "Luxembourg",
+        "P": "Alassane Touré",
+        "P2": "Alban Bagayoko"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_mobile_money_026_04",
+    "text": "Le support de Atelier des Projets Mobiles répond à Ysé Bazié par étapes : vérifier l'historique, relever le statut, puis reprendre contact si nécessaire.",
+    "entities": [
+      {
+        "text": "Atelier des Projets Mobiles",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 41
+      },
+      {
+        "text": "Ysé Bazié",
+        "label": "PERSONNE",
+        "start": 51,
+        "end": 60
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_026",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Atelier des Projets Mobiles",
+        "P": "Ysé Bazié"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_mobile_money_020_03",
+    "text": "L'opérateur Télécom des Relais Accueillants fournit une fiche pédagogique que Lison Bocoum doit lire avant de commencer le parcours de démonstration.",
+    "entities": [
+      {
+        "text": "Télécom des Relais Accueillants",
+        "label": "ORGANISATION",
+        "start": 12,
+        "end": 43
+      },
+      {
+        "text": "Lison Bocoum",
+        "label": "PERSONNE",
+        "start": 78,
+        "end": 90
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "mobile_money_020",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "ORG": "Télécom des Relais Accueillants",
+        "P": "Lison Bocoum"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_professional_032_04",
+    "text": "La mention de Union des Réseaux Tranquilles dans l'offre de Institut des Sommets Tranquilles ne vaut pas accord de partenariat ; une lettre séparée est nécessaire.",
+    "entities": [
+      {
+        "text": "Union des Réseaux Tranquilles",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 43
+      },
+      {
+        "text": "Institut des Sommets Tranquilles",
+        "label": "ORGANISATION",
+        "start": 60,
+        "end": 92
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_032",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG2": "Union des Réseaux Tranquilles",
+        "ORG": "Institut des Sommets Tranquilles"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_professional_001_03",
+    "text": "Nous avions prévu une livraison unique ; ONG AGP propose maintenant deux arrivages et attend l'arbitrage de Mawéna Guérandel.",
+    "entities": [
+      {
+        "text": "ONG AGP",
+        "label": "ORGANISATION",
+        "start": 41,
+        "end": 48
+      },
+      {
+        "text": "Mawéna Guérandel",
+        "label": "PERSONNE",
+        "start": 108,
+        "end": 124
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "professional_001",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "ONG AGP",
+        "P": "Mawéna Guérandel"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_short_notes_001_01",
+    "text": "Voix off prévue : Urbain Akoté.",
+    "entities": [
+      {
+        "text": "Urbain Akoté",
+        "label": "PERSONNE",
+        "start": 18,
+        "end": 30
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_001",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "P": "Urbain Akoté"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_short_notes_017_04",
+    "text": "Régie confiée à Bérangère D'Avignon.",
+    "entities": [
+      {
+        "text": "Bérangère D'Avignon",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 35
+      }
+    ],
+    "category": "short_notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "short_notes_017",
+      "variant": 4,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "P": "Bérangère D'Avignon"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_technical_015_01",
+    "text": "L'environnement de Institut des Jalons Naissants utilise JSON ; Hawa Soumah a documenté la procédure de reprise après une panne.",
+    "entities": [
+      {
+        "text": "Institut des Jalons Naissants",
+        "label": "ORGANISATION",
+        "start": 19,
+        "end": 48
+      },
+      {
+        "text": "Hawa Soumah",
+        "label": "PERSONNE",
+        "start": 64,
+        "end": 75
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_015",
+      "variant": 1,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "ORG": "Institut des Jalons Naissants",
+        "TERM": "JSON",
+        "P": "Hawa Soumah"
+      }
+    }
+  },
+  {
+    "split": "test_internal",
+    "id": "anv1_technical_026_03",
+    "text": "Le contrat entre École Akoua O'Leary et ONG BVV précise qui conserve les sauvegardes et qui valide leur restauration.",
+    "entities": [
+      {
+        "text": "École Akoua O'Leary",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 36
+      },
+      {
+        "text": "ONG BVV",
+        "label": "ORGANISATION",
+        "start": 40,
+        "end": 47
+      }
+    ],
+    "category": "technical",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "technical_026",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "École Akoua O'Leary",
+        "ORG2": "ONG BVV"
+      }
+    }
+  }
+]

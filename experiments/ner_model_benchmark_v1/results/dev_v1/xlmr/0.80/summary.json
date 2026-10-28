@@ -1,0 +1,373 @@
+{
+  "samples": 265,
+  "expected_entities": 221,
+  "task_a": {
+    "matching": "exact_label_and_span",
+    "global": {
+      "tp": 141,
+      "fp": 80,
+      "fn": 80,
+      "support": 221,
+      "precision": 0.6380090497737556,
+      "recall": 0.6380090497737556,
+      "f1": 0.6380090497737556
+    },
+    "by_label": {
+      "AUTRE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "support": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "LIEU": {
+        "tp": 45,
+        "fp": 12,
+        "fn": 7,
+        "support": 52,
+        "precision": 0.7894736842105263,
+        "recall": 0.8653846153846154,
+        "f1": 0.8256880733944955
+      },
+      "ORGANISATION": {
+        "tp": 37,
+        "fp": 12,
+        "fn": 11,
+        "support": 48,
+        "precision": 0.7551020408163265,
+        "recall": 0.7708333333333334,
+        "f1": 0.7628865979381444
+      },
+      "PERSONNE": {
+        "tp": 59,
+        "fp": 56,
+        "fn": 32,
+        "support": 91,
+        "precision": 0.5130434782608696,
+        "recall": 0.6483516483516484,
+        "f1": 0.5728155339805825
+      }
+    },
+    "by_category": {
+      "ai_prompt": {
+        "tp": 11,
+        "fp": 8,
+        "fn": 7,
+        "support": 18,
+        "precision": 0.5789473684210527,
+        "recall": 0.6111111111111112,
+        "f1": 0.5945945945945946,
+        "samples": 15
+      },
+      "hard_negative_ordinary": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "samples": 20
+      },
+      "hard_negative_technical": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "samples": 40
+      },
+      "misc_positive": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 26,
+        "support": 26,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "samples": 25
+      },
+      "org_african": {
+        "tp": 16,
+        "fp": 7,
+        "fn": 4,
+        "support": 20,
+        "precision": 0.6956521739130435,
+        "recall": 0.8,
+        "f1": 0.7441860465116279,
+        "samples": 20
+      },
+      "org_other": {
+        "tp": 17,
+        "fp": 4,
+        "fn": 3,
+        "support": 20,
+        "precision": 0.8095238095238095,
+        "recall": 0.85,
+        "f1": 0.8292682926829269,
+        "samples": 20
+      },
+      "person_african": {
+        "tp": 28,
+        "fp": 13,
+        "fn": 10,
+        "support": 38,
+        "precision": 0.6829268292682927,
+        "recall": 0.7368421052631579,
+        "f1": 0.7088607594936709,
+        "samples": 35
+      },
+      "person_other": {
+        "tp": 23,
+        "fp": 28,
+        "fn": 15,
+        "support": 38,
+        "precision": 0.45098039215686275,
+        "recall": 0.6052631578947368,
+        "f1": 0.5168539325842696,
+        "samples": 35
+      },
+      "place_african": {
+        "tp": 20,
+        "fp": 4,
+        "fn": 3,
+        "support": 23,
+        "precision": 0.8333333333333334,
+        "recall": 0.8695652173913043,
+        "f1": 0.851063829787234,
+        "samples": 20
+      },
+      "place_other": {
+        "tp": 21,
+        "fp": 3,
+        "fn": 2,
+        "support": 23,
+        "precision": 0.875,
+        "recall": 0.9130434782608695,
+        "f1": 0.8936170212765957,
+        "samples": 20
+      },
+      "technical_positive": {
+        "tp": 5,
+        "fp": 7,
+        "fn": 10,
+        "support": 15,
+        "precision": 0.4166666666666667,
+        "recall": 0.3333333333333333,
+        "f1": 0.3703703703703704,
+        "samples": 15
+      }
+    },
+    "by_source": {
+      "NER": {
+        "tp": 141,
+        "fp": 80,
+        "precision": 0.6380090497737556
+      }
+    }
+  },
+  "task_b": {
+    "status": "not_evaluated",
+    "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+  },
+  "diagnostics": {
+    "counts": {
+      "absence": 41,
+      "label": 0,
+      "boundary": 37,
+      "boundary_and_label": 2,
+      "unannotated_prediction": 9
+    },
+    "boundary_errors": 39,
+    "label_errors": 2,
+    "boundary_error_rate": 0.17647058823529413,
+    "label_confusion_rate": 0.00904977375565611,
+    "hard_negatives": {
+      "samples": 60,
+      "samples_with_fp": 5,
+      "fp": 6,
+      "sample_fp_rate": 0.08333333333333333
+    }
+  },
+  "macro_f1": 0.5403475513283056,
+  "threshold": 0.8,
+  "common_three_labels": {
+    "samples": 265,
+    "expected_entities": 191,
+    "task_a": {
+      "matching": "exact_label_and_span",
+      "global": {
+        "tp": 141,
+        "fp": 80,
+        "fn": 50,
+        "support": 191,
+        "precision": 0.6380090497737556,
+        "recall": 0.7382198952879581,
+        "f1": 0.6844660194174758
+      },
+      "by_label": {
+        "LIEU": {
+          "tp": 45,
+          "fp": 12,
+          "fn": 7,
+          "support": 52,
+          "precision": 0.7894736842105263,
+          "recall": 0.8653846153846154,
+          "f1": 0.8256880733944955
+        },
+        "ORGANISATION": {
+          "tp": 37,
+          "fp": 12,
+          "fn": 11,
+          "support": 48,
+          "precision": 0.7551020408163265,
+          "recall": 0.7708333333333334,
+          "f1": 0.7628865979381444
+        },
+        "PERSONNE": {
+          "tp": 59,
+          "fp": 56,
+          "fn": 32,
+          "support": 91,
+          "precision": 0.5130434782608696,
+          "recall": 0.6483516483516484,
+          "f1": 0.5728155339805825
+        }
+      },
+      "by_category": {
+        "ai_prompt": {
+          "tp": 11,
+          "fp": 8,
+          "fn": 6,
+          "support": 17,
+          "precision": 0.5789473684210527,
+          "recall": 0.6470588235294118,
+          "f1": 0.6111111111111113,
+          "samples": 15
+        },
+        "hard_negative_ordinary": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "samples": 20
+        },
+        "hard_negative_technical": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "samples": 40
+        },
+        "misc_positive": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "samples": 25
+        },
+        "org_african": {
+          "tp": 16,
+          "fp": 7,
+          "fn": 4,
+          "support": 20,
+          "precision": 0.6956521739130435,
+          "recall": 0.8,
+          "f1": 0.7441860465116279,
+          "samples": 20
+        },
+        "org_other": {
+          "tp": 17,
+          "fp": 4,
+          "fn": 3,
+          "support": 20,
+          "precision": 0.8095238095238095,
+          "recall": 0.85,
+          "f1": 0.8292682926829269,
+          "samples": 20
+        },
+        "person_african": {
+          "tp": 28,
+          "fp": 13,
+          "fn": 10,
+          "support": 38,
+          "precision": 0.6829268292682927,
+          "recall": 0.7368421052631579,
+          "f1": 0.7088607594936709,
+          "samples": 35
+        },
+        "person_other": {
+          "tp": 23,
+          "fp": 28,
+          "fn": 15,
+          "support": 38,
+          "precision": 0.45098039215686275,
+          "recall": 0.6052631578947368,
+          "f1": 0.5168539325842696,
+          "samples": 35
+        },
+        "place_african": {
+          "tp": 20,
+          "fp": 4,
+          "fn": 3,
+          "support": 23,
+          "precision": 0.8333333333333334,
+          "recall": 0.8695652173913043,
+          "f1": 0.851063829787234,
+          "samples": 20
+        },
+        "place_other": {
+          "tp": 21,
+          "fp": 3,
+          "fn": 2,
+          "support": 23,
+          "precision": 0.875,
+          "recall": 0.9130434782608695,
+          "f1": 0.8936170212765957,
+          "samples": 20
+        },
+        "technical_positive": {
+          "tp": 5,
+          "fp": 7,
+          "fn": 7,
+          "support": 12,
+          "precision": 0.4166666666666667,
+          "recall": 0.4166666666666667,
+          "f1": 0.4166666666666667,
+          "samples": 15
+        }
+      },
+      "by_source": {
+        "NER": {
+          "tp": 141,
+          "fp": 80,
+          "precision": 0.6380090497737556
+        }
+      }
+    },
+    "task_b": {
+      "status": "not_evaluated",
+      "reason": "Le moteur ne fournit aucune décision contextuelle de sensibilité."
+    },
+    "macro_f1": 0.7204634017710742
+  },
+  "hard_negative_fp_by_label": {
+    "PERSONNE": 5,
+    "ORGANISATION": 1,
+    "LIEU": 0,
+    "AUTRE": 0
+  }
+}

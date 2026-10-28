@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="17" fill="#225e49"/>
-  <path d="M32 12 48 18v13c0 11-8 18-16 22-8-4-16-11-16-22V18l16-6Z" stroke="#b8ddc3" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="24" cy="31" r="2.5" fill="#ffffff"/>
-  <circle cx="32" cy="31" r="2.5" fill="#ffffff"/>
-  <circle cx="40" cy="31" r="2.5" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" width="96" height="96" shape-rendering="crispEdges" role="img" aria-label="Foundry">
+  <title>Foundry</title>
+  <rect width="12" height="12" fill="#16181d"/>
+  <g transform="translate(3 2) scale(2)" fill="#ffffff"><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/></g>
 </svg>

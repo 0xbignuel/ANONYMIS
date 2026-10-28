@@ -1,0 +1,253 @@
+# Bases nouvelles ; chaque ligne est une structure, pas une donnée historique corrigée.
+[conversation]
+Tu as finalement eu {P} au téléphone ? Son message au sujet du colis m'a échappé.
+Pour {ORG:def}, on garde le rendez-vous du ticket RDV-274 ou on attend leur réponse ?
+J'ai retrouvé le parapluie {P:de} derrière la porte ; préviens-moi avant de passer.
+On se rejoint à {LOC}, juste après le déjeuner, avec les dossiers {ORG:de}.
+En relisant « {WORK} », j'ai pensé à notre discussion de la semaine dernière.
+Si {P} rappelle, explique que le fichier JSON arrive dans la soirée.
+À propos {ORG:de}, qui peut confirmer la réception de la pièce jointe ?
+Tu peux demander {P:a} ce que signifie HTTP 409 dans cette capture ?
+Le dernier message {ORG:de} est assez bref : ils proposent de reprendre demain l'export XML.
+Depuis {LOC}, {P} m'a envoyé deux photos de la salle encore vide.
+J'hésite entre lire « {WORK} » et sortir ; tu l'as déjà terminé ?
+Pour joindre {ORG:def}, essaie plutôt en début de matinée, quand le standard ouvre.
+Sur la clé USB {P:de}, le dossier partagé contient encore un ancien export CSV.
+On a parlé {ORG:de} pendant le trajet vers {LOC}, sans parvenir à se décider.
+Tu me rendras « {WORK} » quand tu viendras chercher ton chargeur ?
+Je viens de montrer {P:a} le bouton intitulé VALIDER ; chez moi, il reste grisé.
+Au fait, {ORG:def} demande un accusé de réception pour le ticket SUP-482.
+Ce week-end à {LOC}, on pourrait discuter calmement de la proposition {ORG:de}.
+Je ne retrouve plus la note {P:de} sur les UUID ; elle était dans quel dossier ?
+Dans « {WORK} », le passage que cite {P} se trouve juste avant le dernier chapitre.
+[professional]
+Veuillez renvoyer le devis {ORG:de} avec la nouvelle date de validité.
+La contribution {P:de} figure dans l'annexe JSON ; les autres retours arriveront vendredi.
+Notre atelier à {LOC} accueillera une délégation {ORG:de} en fin de journée.
+Le compte rendu cite « {WORK} » comme ressource de préparation à la prochaine séance.
+Après validation {P:de}, le lot CSV pourra être transmis {ORG:a}.
+Concernant {ORG:def}, il reste à préciser les responsabilités de chaque équipe.
+Merci de réserver une salle à {LOC} pour la présentation {P:de}.
+La relecture de « {WORK} » prend plus de temps que prévu ; décalons le point éditorial.
+Pour le contrat {ORG:de}, la rubrique VERSION conserve provisoirement la valeur v2.4.
+Une réponse {ORG:de} sur l'accès HTTP est attendue avant de verrouiller le calendrier partagé.
+J'ai confié {P:a} la consolidation des remarques reçues pendant la réunion.
+À {LOC}, la fermeture anticipée des bureaux oblige {ORG:def} à déplacer la permanence.
+Le budget d'impression de « {WORK} » sera discuté séparément avec la direction.
+La note {P:de} distingue clairement l'accès à l'API et la consultation des archives.
+Merci {ORG:a} pour l'envoi ; nous reviendrons sur les modalités pratiques après examen.
+Notre suivi porte désormais sur deux interlocuteurs : {P} et {Q}.
+Le document intitulé « {WORK} » accompagne la proposition {ORG:de}.
+Avant le déplacement à {LOC}, vérifiez la disponibilité de l'équipe {ORG:de}.
+La fiche REF-731 reprend les réserves {P:de}, sans modifier le montant négocié.
+La réponse {ORG:de} pourra être déposée en PDF ou en XML, suivant le canal retenu.
+[support]
+Le navigateur {P:de} affiche HTTP 502 dès l'ouverture du tableau de bord.
+Pour le compte {ORG:de}, le filtre SQL par date ne restitue plus les opérations récentes.
+À {LOC}, plusieurs postes {ORG:de} perdent la connexion après la mise en veille.
+Le manuel « {WORK} » décrit une procédure qui ne correspond plus à l'écran actuel.
+Nous avons demandé {P:a} de vider le cache avant de relancer l'export JSON.
+La demande {ORG:de} concerne les permissions du répertoire et non l'espace disque.
+Le ticket INC-218, ouvert par {P}, contient les étapes pour reproduire le gel de l'interface.
+Depuis {LOC}, l'équipe {ORG:de} signale une lenteur sur la page de confirmation.
+Dans « {WORK} », l'illustration du menu AIDE reste illisible sur un petit écran.
+Le paramètre timeout envoyé par {ORG:def} est exprimé en secondes ; le serveur attend des millisecondes.
+Après notre appel, {P} a pu retrouver les brouillons CSV dans le panneau latéral.
+Merci de demander {ORG:a} une capture de l'erreur, en masquant les données affichées.
+Le poste de permanence à {LOC} utilise toujours la version v1.8 du client local.
+La fiche « {WORK} » jointe par {P} présente deux solutions incompatibles entre elles.
+Un retour {ORG:de} est nécessaire pour savoir si le problème survient aussi hors connexion.
+L'UUID indiqué par {P} change à chaque tentative ; cela complique la recherche du journal correspondant.
+Le clavier de la salle à {LOC} ne permet plus {ORG:a} de saisir les accents correctement.
+Pour « {WORK} », la recherche retourne une couverture ancienne malgré le remplacement du fichier.
+L'équipe {ORG:de} a confirmé que le bouton RESTAURER reste désactivé après redémarrage.
+La règle JWT documentée par {P} expire avant la fin de l'opération lancée pour {ORG:def}.
+[documentation]
+Le guide {ORG:de} présente d'abord les prérequis, puis les limites de l'installation locale.
+Cette page reprend les recommandations {P:de} concernant l'encodage UTF-8 des exports.
+L'édition distribuée à {LOC} contient une annexe ajoutée par {ORG:def}.
+Le document « {WORK} » emploie le terme session pour désigner une connexion active.
+Pour reprendre l'exemple {P:de}, un objet JSON vide ne signifie pas que la requête a échoué.
+La documentation HTTP {ORG:de} distingue les droits de consultation des droits de modification.
+Dans la section consacrée à {LOC}, les horaires doivent être lus en heure locale.
+La bibliographie de « {WORK} » figure après les tableaux de correspondance.
+Le schéma YAML proposé par {ORG:def} comporte une clé facultative nommée retry.
+Une note {P:de} précise que la commande doit être exécutée depuis le répertoire du projet.
+L'appendice {ORG:de} explique comment vérifier un accusé de réception sans connexion réseau.
+Le parcours à {LOC} est décrit en trois étapes dans le livret remis par {ORG:def}.
+Sous le titre « {WORK} », le catalogue classe ce texte parmi les ouvrages de référence.
+La table SQL reproduite avec l'accord {P:de} utilise des valeurs purement démonstratives.
+La version papier envoyée {ORG:a} ne contient pas les corrections de la révision DOC-275.
+Pour {P}, le mot archive recouvre ici le fichier compressé, pas le dossier de stockage.
+On trouvera dans « {WORK} » une présentation de la méthode retenue par {ORG:def}.
+Le chapitre sur {LOC} sera complété lorsque {ORG:def} aura fourni le plan des locaux.
+L'exemple CLI commenté par {P} montre comment annuler une opération interrompue.
+La documentation {ORG:de} utilise API comme terme général, sans imposer de protocole particulier.
+[ai_prompt]
+Prépare trois questions ouvertes pour mon entretien avec {P} à propos du travail à distance.
+Réécris la proposition {ORG:de} pour l'API en gardant le ton prudent et les conditions de livraison.
+Organise une journée de visite à {LOC} pour les membres {ORG:de}, avec une pause suffisante.
+Compare les deux paragraphes de « {WORK} » ci-dessous, sans inventer de citation supplémentaire.
+Explique {P:a} pourquoi une réponse HTTP 204 peut être correcte même si son corps est vide.
+Transforme les remarques {ORG:de} en une liste d'actions que je pourrai vérifier moi-même.
+À partir du brouillon {P:de}, propose une introduction courte pour la réunion {LOC:de}.
+Repère les changements de point de vue dans « {WORK} » et justifie chaque observation.
+Rédige un exemple JSON pour {ORG:def} ; les champs optionnels doivent rester clairement identifiés.
+Propose une réponse courtoise {ORG:a} en expliquant le retard de l'export CSV de deux jours.
+Aide-moi à reformuler la question {P:de} sans présumer de la réponse attendue.
+Classe les contraintes du déplacement à {LOC} avant de préparer le message destiné {ORG:a}.
+Résume « {WORK} » en distinguant les affirmations du texte et tes propres déductions.
+Montre {P:a} la différence entre un UUID et un mot de passe, avec un exemple abstrait.
+Prépare un ordre du jour à partir des objectifs {ORG:de}, puis signale les informations manquantes.
+Présente les positions {P:de} et {Q:de} dans deux colonnes de longueur comparable.
+Suggère une quatrième de couverture pour « {WORK} », à soumettre {ORG:a}.
+Écris une invitation à {LOC} au nom {ORG:de}, en laissant la date à compléter.
+Relis la requête SQL {P:de} et indique à quel endroit un résultat vide serait normal.
+Reformule pour {ORG:def} ce message d'erreur JWT ; le lecteur ne connaît pas le vocabulaire technique.
+[finance]
+Le remboursement attendu par {P} apparaît dans le relevé mais pas encore dans le solde disponible.
+La facture JSON {ORG:de} comporte un écart entre la remise annoncée et le total demandé.
+Pour l'atelier {LOC:de}, {ORG:def} souhaite répartir les frais de transport sur deux lignes.
+Les droits liés à « {WORK} » figurent dans une rubrique distincte des frais d'impression.
+Le fichier CSV préparé par {P} sépare les paiements reçus des paiements simplement annoncés.
+Le règlement {ORG:de} sera rapproché du devis dès que le justificatif sera disponible.
+À {LOC}, {P} a demandé un reçu détaillant les frais de service.
+La prévision de recettes pour « {WORK} » repose sur un tirage limité et révisable.
+Le rapprochement demandé par {ORG:def} utilise la référence FAC-613 dans le tableau de suivi.
+Nous attendons {ORG:de} la ventilation CSV des dépenses avant d'approuver le remboursement.
+Merci de confirmer {P:a} si l'acompte couvre aussi la livraison des exemplaires.
+Le dossier {LOC:de} reste ouvert chez {ORG:def} tant que la pièce comptable manque.
+La ligne consacrée à « {WORK} » doit distinguer le prix unitaire et le nombre d'exemplaires.
+Selon la note {P:de}, le code TVA est absent de plusieurs lignes de l'export XML.
+La demande {ORG:de} porte sur un échéancier plus souple, sans modification du total.
+La vérification croisée {P:de} et {Q:de} a permis de repérer le paiement en double.
+Les frais de diffusion de « {WORK} » seront pris en charge par {ORG:def}.
+Le déplacement à {LOC} a été reporté ; préviens {ORG:def} avant de valider les indemnités.
+Dans la requête SQL {P:de}, les montants arrondis sont regroupés avant le calcul de la somme.
+L'API consultée par {ORG:def} renvoie le statut EN_ATTENTE jusqu'à confirmation du règlement.
+[mobile_money]
+Après le retrait, {P} a reçu une notification alors que le terminal affichait encore un délai dépassé.
+Le point de collecte {ORG:de} demande un récapitulatif XML avant la fermeture de la caisse.
+À {LOC}, {ORG:def} teste le paiement mobile pour les petites cotisations hebdomadaires.
+L'achat de « {WORK} » a été confirmé sur le téléphone, mais le reçu doit encore être imprimé.
+La trace JSON envoyée par {P} indique que la confirmation est arrivée après l'expiration de l'écran.
+Le lot de versements {ORG:de} attend la vérification du total annoncé par l'agent.
+En déplacement à {LOC}, {P} cherche à savoir si le remboursement est déjà traité.
+La vente de « {WORK} » apparaît deux fois dans le carnet de caisse ; comparons les reçus.
+Pour {ORG:def}, la référence TX-582 relie la tentative initiale et la reprise du paiement.
+Le service de caisse {ORG:de} préfère suspendre le lot LOT-326 jusqu'au retour du réseau.
+Il faut expliquer {P:a} pourquoi un SMS reçu tardivement ne justifie pas de relancer immédiatement le transfert.
+Le guichet {LOC:de} a demandé {ORG:a} de confirmer la disponibilité des fonds.
+Le reçu correspondant à « {WORK} » manque dans le téléchargement de fin de journée.
+Le menu USSD décrit par {P} affiche le montant avant de demander la confirmation.
+La feuille {ORG:de} sépare désormais les dépôts en espèces et les transferts entrants.
+Pour clôturer la caisse, {P} attend encore le décompte {Q:de}.
+L'équipe {ORG:de} rembourse l'achat de « {WORK} » après annulation de la commande.
+La permanence {LOC:de} transmettra {ORG:a} les opérations restées en attente pendant la coupure.
+Le test {P:de} renvoie HTTP 504 ; il faut vérifier le statut avant une nouvelle tentative.
+Le relevé CSV {ORG:de} inclut une colonne de frais et une colonne de montant net.
+[administrative]
+La demande {P:de} a été enregistrée, mais il manque la pièce attestant la date du dépôt.
+Au nom {ORG:de}, nous sollicitons un report de l'échéance pour compléter le dossier.
+La séance {LOC:de} permettra {ORG:a} de présenter les documents encore manquants.
+Le formulaire mentionne « {WORK} » dans la liste des publications déposées avec la demande.
+Le récépissé ADM-364 remis {P:a} doit être conservé jusqu'à la décision finale.
+Le courrier {ORG:de} demande simplement une copie lisible de la pièce REF-251 déjà fournie.
+L'entretien {P:de} est prévu à {LOC}, sous réserve de confirmation du créneau.
+Une attestation de dépôt accompagne l'exemplaire de « {WORK} » transmis au secrétariat.
+Le dossier {ORG:de} accepte désormais les annexes PDF produites à partir d'un document numérisé.
+Pour {ORG:def}, le modèle XML de procuration doit préciser la durée et l'objet de la représentation.
+Nous avons indiqué {P:a} où retirer le document une fois la vérification terminée.
+Le registre {LOC:de} conserve la date du premier passage {ORG:de}.
+La notice « {WORK} » explique comment demander la correction d'une information inexacte.
+Selon {P}, le champ UUID du formulaire sert uniquement au suivi informatique du dépôt.
+Le secrétariat renverra {ORG:a} les pièces originales après contrôle des copies.
+La convocation demande la présence {P:de} ou, à défaut, celle {Q:de}.
+Le dossier {ORG:de} comprend un exemplaire signé de « {WORK} ».
+La réunion prévue à {LOC} sera organisée avec le concours {ORG:de}.
+Le tableau CSV remis par {P} présente les demandes par ordre de réception.
+L'accusé {ORG:de} cite la référence DOS-742, tandis que l'objet du courrier reprend le sujet complet.
+[notes]
+À rappeler : {P}, après réception du devis corrigé. Ne pas oublier la question du délai.
+Dossier {ORG:de} : documentation HTTP reçue, montant à confirmer, relance prévue demain.
+Déplacement à {LOC} : prévenir {ORG:def} du changement d'horaire et conserver le billet.
+Lecture de « {WORK} » : reprendre la troisième partie, noter les passages difficiles.
+Retour {P:de} : JSON lisible, champ date à harmoniser, test mobile encore incomplet.
+Point {ORG:de} pour lundi : ordre du jour bref, annexes accessibles avant la séance.
+Appel {P:de} depuis {LOC} : arrivée décalée, salle toujours disponible.
+« {WORK} » : vérifier le titre sur la couverture avant de terminer la notice du catalogue.
+Pour {ORG:def} : référence REF-906, échéance déplacée, confirmation écrite attendue.
+À transmettre {ORG:a} : plan final, devis accepté et modalités d'accès au bâtiment.
+Question {P:de} à garder pour la réunion : qui valide la dernière version ?
+Salle {LOC:de} réservée ; liste des besoins {ORG:de} encore provisoire.
+À propos de « {WORK} » : retrouver l'exemplaire annoté et comparer les deux conclusions.
+Test {P:de} : JWT renouvelé, session maintenue, déconnexion manuelle à vérifier.
+Réponse {ORG:de} reçue ce matin : accord sur l'API, calendrier à discuter.
+Passage de relais entre {P} et {Q} : envoyer les notes avant vendredi.
+Pour la diffusion de « {WORK} » : attendre le bon à tirer {ORG:de}.
+Étape {LOC:de} : rencontre {ORG:de}, pause puis visite du local disponible.
+À faire avec {P} : revoir la requête SQL, puis vérifier les lignes ignorées.
+À demander {ORG:a} : le schéma XML complet et un exemple d'accusé de réception.
+[development]
+Le correctif {P:de} corrige le tri des éléments sans changer le format JSON de la réponse.
+Le dépôt {ORG:de} conserve les scripts SQL de migration dans un répertoire séparé des sources.
+Le serveur de démonstration à {LOC} reste accessible {ORG:a} pendant les essais.
+La page consacrée à « {WORK} » utilise une route stable même lorsque le titre affiché change.
+Dans la branche {P:de}, le middleware JWT vérifie l'expiration avant de lire les droits.
+La livraison {ORG:de} inclut une note expliquant le retour arrière en cas de problème.
+Pour la séance {LOC:de}, {P} prépare une démonstration qui fonctionne sans accès extérieur.
+Le catalogue importe « {WORK} » avec son titre complet, puis construit un index de recherche distinct.
+Le contrat API {ORG:de} impose une réponse explicite quand aucune ligne ne correspond au filtre.
+Nous avons proposé {ORG:a} de séparer la validation métier de la lecture CSV.
+Le test {P:de} couvre maintenant le passage d'une liste vide à une liste de plusieurs éléments.
+À {LOC}, l'équipe {ORG:de} reproduit le problème sur une installation propre.
+La fiche de « {WORK} » conserve les guillemets dans le contenu, mais pas dans son identifiant de route.
+La requête SQL {P:de} doit utiliser un paramètre lié pour chaque valeur fournie par le formulaire.
+La revue {ORG:de} recommande une fonction courte pour isoler le calcul du total.
+Le conflit entre les modifications {P:de} et {Q:de} porte uniquement sur les noms des paramètres.
+Le site {ORG:de} affiche « {WORK} » dans la liste des nouvelles publications.
+La page {LOC:de} charge le plan fourni par {ORG:def} après confirmation de l'utilisateur.
+L'option CLI proposée par {P} active le mode détaillé seulement pour l'exécution courante.
+La version v3.2 livrée {ORG:a} retire un appel HTTP inutile lors de l'ouverture du formulaire.
+[ordinary]
+J'ai mis de côté le sac {P:de} pendant que nous rangions les tables.
+Le local {ORG:de} sera fermé ce matin ; j'ai mis à jour le planning CSV.
+À {LOC}, nous avons suivi les indications laissées par {ORG:def} sur la porte.
+J'ai commencé « {WORK} » dans le bus, puis repris ma lecture en rentrant.
+Le tableau CSV {P:de} m'aide à répartir les tâches de la semaine.
+La livraison COL-853 {ORG:de} est arrivée avant que nous ayons fini de préparer les étagères.
+En arrivant à {LOC}, {P} a préféré marcher jusqu'au lieu de rendez-vous.
+Mon exemplaire de « {WORK} » a quelques pages pliées, mais le texte reste parfaitement lisible.
+Le message {ORG:de} donne la référence COL-427 pour retrouver le colis au dépôt.
+Nous avons laissé {ORG:a} un double des clés pour faciliter l'installation.
+Il faudra demander {P:a} quelle table garder près de la fenêtre.
+La visite à {LOC} nous a donné des idées pour aménager la salle {ORG:de}.
+Pendant la pluie, nous avons feuilleté « {WORK} » en attendant que la route se dégage.
+Le document PDF envoyé par {P} contient le plan de rangement et quelques photos.
+La cuisine {ORG:de} pourra servir de point de distribution pendant les travaux.
+Le trajet proposé par {P} est plus long que celui {Q:de}, mais il évite la route dégradée.
+Une caisse de livres destinée {ORG:a} contient plusieurs exemplaires de « {WORK} ».
+Le matériel laissé à {LOC} appartient {ORG:a} ; attendons leur retour avant de le déplacer.
+Sur le téléphone {P:de}, la mention HTTP apparaît uniquement dans les détails de la connexion.
+Pour {ORG:def}, j'ai préparé une liste imprimée et une copie au format CSV.
+[cultural]
+Pendant la rencontre, {P} a raconté comment le premier brouillon avait été perdu.
+Le calendrier CSV {ORG:de} réserve une soirée entière aux lectures à voix haute.
+Le public {LOC:de} pourra échanger avec l'équipe {ORG:de} après la représentation.
+Dans « {WORK} », le dernier dialogue donne un sens nouveau à la scène d'ouverture.
+La notice JSON rédigée par {P} associe chaque enregistrement à sa durée exacte.
+Nous avons proposé {ORG:a} une séance supplémentaire pour les groupes qui n'ont pas pu venir.
+Le carnet {P:de} garde une trace de la rencontre organisée à {LOC}.
+La nouvelle édition de « {WORK} » reprend la couverture originale avec une préface inédite.
+L'archive {ORG:de} utilise la référence ARC-529 pour relier l'affiche et le programme de la soirée.
+La réponse {ORG:de} sur l'API confirme que le programme sera accessible après une courte pause.
+Une question {P:de} a relancé la discussion sur la place du silence dans le récit.
+L'exposition à {LOC} présente des documents prêtés par {ORG:def} pour un mois.
+Je voudrais emprunter « {WORK} » pour préparer la prochaine discussion du club de lecture.
+Le catalogue CSV complété par {P} distingue les œuvres consultables et celles en restauration.
+La salle {ORG:de} permet une disposition en cercle pour les échanges avec le public.
+La rencontre réunira {P} et {Q}, qui commenteront chacun un extrait choisi à l'avance.
+La diffusion de « {WORK} » est coordonnée par {ORG:def} pendant toute la tournée.
+La halte à {LOC} donnera {ORG:a} l'occasion de présenter ses ateliers au public.
+Le fichier XML transmis par {P} conserve les titres et les durées des interventions.
+Le livret {ORG:de} renvoie à « {WORK} » pour prolonger les échanges après la séance.

@@ -1,0 +1,9 @@
+{
+  "verified_at": "2026-09-24T22:53:20.697009+00:00",
+  "dev_sha256": "23d9cfa26433c0c739d3c6dc2296bc177597541c34602ad9d397c857bb15ba13",
+  "protected_corpora": {
+    "benchmark/data/benchmark_v1.jsonl": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+    "benchmark/holdout/holdout_v1.jsonl": "955eb2574ad9ee563019dca65ff845b5a0902b337bb5b17c0c4bc845d54c1086"
+  },
+  "production_and_benchmark_sources_unchanged": true
+}

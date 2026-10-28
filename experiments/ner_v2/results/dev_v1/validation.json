@@ -1,0 +1,8 @@
+{
+  "test_command": ".\\.venv\\Scripts\\python.exe -m pytest -q",
+  "tests_passed": 276,
+  "tests_failed": 0,
+  "duration_seconds": 4.49,
+  "scope": "Suite complète backend et benchmark, incluant 13 nouveaux cas expérimentaux",
+  "git_diff_check": "passed"
+}

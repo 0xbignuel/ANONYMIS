@@ -3,68 +3,105 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anonymis</title>
+  <title>Foundry · Anonymis</title>
   <link rel="stylesheet" href="styles.css">
   <script src="popup.js" defer></script>
 </head>
 <body>
   <main>
     <header class="brand">
-      <img src="icons/logo.svg" width="42" height="42" alt="">
-      <div><h1>Anonymis<span>.</span></h1><p>Le privé reste chez toi.</p></div>
-      <span class="local-badge"><span></span>LOCAL</span>
+      <span class="lockup" aria-label="Foundry, Anonymis">
+        <svg class="lockup__mark" viewBox="0 0 3 4" aria-hidden="true"><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="1" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/></svg>
+        <span class="lockup__text"><span class="lockup__name">Foundry</span><span class="lockup__sub"><span aria-hidden="true">↳</span> Anonymis</span></span>
+      </span>
+      <span class="meta local">Local</span>
     </header>
-    <section class="intro" aria-labelledby="intro-title">
-      <p class="eyebrow">AVANT D’ENVOYER</p>
-      <h2 id="intro-title">Tes idées méritent<br>un peu de <em>discrétion.</em></h2>
-      <p class="description">Masque les données détectées dans ton texte,<br>directement sur ton ordinateur.</p>
+
+    <section class="section intro" style="--i:0" aria-labelledby="intro-title">
+      <p class="meta meta--soft">Avant d’envoyer</p>
+      <h1 id="intro-title">Masquez avant d’envoyer.</h1>
+      <p class="description">Retrouvez les vraies informations après la réponse de l’IA.</p>
     </section>
-    <section class="engine" id="engine" data-state="pending" aria-labelledby="engine-title">
-      <div class="engine-top">
-        <div class="engine-name">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="3"/><path d="M8 21h8M12 17v4M7 9h4m-4 3h7"/></svg>
-          <h3 id="engine-title">Moteur local</h3>
+
+    <section class="section engine" id="engine" data-state="pending" style="--i:1" aria-labelledby="engine-title">
+      <div class="engine__head">
+        <h2 class="meta meta--soft" id="engine-title" style="font-weight:500;letter-spacing:.01em">Moteur local</h2>
+        <p class="state"><i class="state__mark" aria-hidden="true"></i><span id="state-label">Connexion…</span></p>
+      </div>
+      <div class="engine__row">
+        <div class="engine__body" role="status" aria-live="polite" aria-atomic="true">
+          <p id="status">Vérification du moteur</p>
+          <p id="status-detail">Un instant, vérification en cours.</p>
         </div>
-        <span class="state-pill" id="state-label">Connexion…</span>
+        <button id="check" type="button">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-1l2 6M4 12l2 6a7 7 0 0 0 12-1"/></svg>
+          <span id="check-label">Tester la connexion</span>
+        </button>
       </div>
-      <div class="engine-status" role="status" aria-live="polite" aria-atomic="true">
-        <p id="status">Vérification du moteur</p>
-        <p id="status-detail">Un instant, on regarde si tout est prêt.</p>
-      </div>
-      <button id="check" type="button">
-        <svg class="refresh-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 7a7 7 0 0 1 12-1l2 6M4 12l2 6a7 7 0 0 0 12-1"/></svg>
-        <span id="check-label">Tester la connexion</span>
-      </button>
     </section>
-    <section class="file-tool" aria-labelledby="file-title">
-      <div class="section-heading">
+
+    <section class="section response-tool" style="--i:2" aria-labelledby="response-title">
+      <p class="meta meta--soft">Après la réponse de l’IA</p>
+      <h2 id="response-title">Réhydrater la réponse</h2>
+      <p class="description">Sélectionnez la réponse dans la page, puis récupérez-la ici. Vous pouvez aussi la coller.</p>
+      <p class="session-note">Pour une réponse liée à un document, sélectionnez sa session dans la section Word ou PDF ci-dessous.</p>
+      <button id="get-selection" type="button" class="secondary">Récupérer la sélection</button>
+      <label for="ai-response">Réponse avec les marqueurs</label>
+      <textarea id="ai-response" rows="3" placeholder="Bonjour [PERSONNE_…], …" spellcheck="false"></textarea>
+      <button id="rehydrate" type="button">Réhydrater la réponse</button>
+      <div id="restored-block" hidden>
+        <label for="restored-response">Réponse restaurée · visible uniquement ici</label>
+        <textarea id="restored-response" rows="5" readonly spellcheck="false"></textarea>
+        <button id="select-restored" type="button" class="secondary">Sélectionner pour copier</button>
+      </div>
+      <p id="response-status" class="file-status" role="status" aria-live="polite"></p>
+      <button id="close-sessions" type="button" class="secondary">Effacer les sessions de cet onglet</button>
+      <p class="session-note">Sessions temporaires : 30 minutes. Les vraies valeurs restent dans le moteur local.</p>
+    </section>
+
+    <section class="section file-tool" style="--i:3" aria-labelledby="file-title">
+      <div class="section__head">
         <div>
-          <p class="eyebrow">WORD OU PDF</p>
-          <h3 id="file-title">Anonymiser un fichier</h3>
+          <p class="meta meta--soft">Word ou PDF</p>
+          <h2 id="file-title">Anonymiser un fichier</h2>
         </div>
         <span class="file-limit">10 Mo max.</span>
       </div>
-      <input id="file-input" class="visually-hidden" type="file" accept=".docx,.pdf">
+      <input id="file-input" class="visually-hidden" type="file" accept=".docx,.pdf" tabindex="-1">
+      <label for="document-session">Session pour restaurer un document ou sa réponse IA</label>
+      <select id="document-session"><option value="">Conversation de l’onglet · texte uniquement</option></select>
+      <p class="description">Pseudonymisez d’abord l’original. Gardez cette session sélectionnée pour restaurer la réponse texte ou le fichier reçu. PDF : texte reconstruit, mise en page simplifiée.</p>
       <label class="drop-zone" id="drop-zone" for="file-input" tabindex="0">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M9.5 14h5M12 11.5v5"/></svg>
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M9.5 14h5M12 11.5v5"/></svg>
         <span><strong id="file-name">Choisir un fichier</strong><small id="file-detail">DOCX ou PDF avec couche texte</small></span>
       </label>
-      <button id="anonymize-file" class="secondary-button" type="button" disabled>
+      <button id="anonymize-file" type="button" disabled>
         <span id="file-button-label">Anonymiser et télécharger</span>
       </button>
+      <button id="rehydrate-file" type="button" disabled>Réhydrater et télécharger le fichier choisi</button>
+      <button id="close-document-session" type="button" class="secondary">Effacer la session de document sélectionnée</button>
       <p id="file-status" class="file-status" role="status" aria-live="polite"></p>
     </section>
-    <section class="how-to" aria-labelledby="how-title">
-      <h3 id="how-title">Un geste simple.</h3>
-      <ol>
-        <li><span class="step-number">01</span><span>Clique dans ton champ de texte.</span></li>
-        <li><span class="step-number">02</span><span>Appuie sur <strong>Anonymiser</strong>.</span></li>
-        <li><span class="step-number">03</span><span>Relis le résultat, puis envoie.</span></li>
-      </ol>
-    </section>
+
+    <details class="section response-tool">
+      <summary>Comprendre les décisions · analyse locale</summary>
+      <p class="description">Collez le texte original. Cette analyse indépendante ne modifie aucune session. Elle peut prendre une minute.</p>
+      <label for="diagnostic-text">Texte à examiner</label>
+      <textarea id="diagnostic-text" rows="4" spellcheck="false"></textarea>
+      <button id="inspect-context" type="button">Analyser les décisions</button>
+      <p id="diagnostic-status" role="status" aria-live="polite"></p>
+      <ul id="diagnostic-results"></ul>
+    </details>
+
+    <ol class="steps" aria-label="Trois gestes">
+      <li><span class="step-number">01</span><span>Cliquez dans un <strong>champ de texte</strong>.</span></li>
+      <li><span class="step-number">02</span><span>Appuyez sur <strong>Anonymiser</strong>.</span></li>
+      <li><span class="step-number">03</span><span>Relisez, puis <strong>envoyez</strong>.</span></li>
+    </ol>
+
     <footer>
-      <p class="privacy-note"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="9" width="10" height="8" rx="2"/><path d="M7 9V6a3 3 0 0 1 6 0v3m-3 3v2"/></svg>Aucun texte ou fichier stocké.</p>
-      <div class="endpoint"><span>API LOCALE</span><span>http://127.0.0.1:8000</span></div>
+      <p class="privacy-note"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="9" width="10" height="8"/><path d="M7 9V6a3 3 0 0 1 6 0v3m-3 3v2"/></svg>Traitement local.</p>
+      <p class="endpoint"><span class="meta meta--soft">API</span><span>127.0.0.1:8000</span></p>
     </footer>
   </main>
 </body>

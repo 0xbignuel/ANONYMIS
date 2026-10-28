@@ -1,0 +1,263 @@
+{
+  "context_enabled": false,
+  "ner_model": "cmarkea/distilcamembert-base-ner",
+  "ner_initial_load_seconds": 8.129830299999867,
+  "repeats_after_first_pass": 5,
+  "summary": {
+    "short": {
+      "characters": 74,
+      "median_seconds": 0.04021229999943898,
+      "min_seconds": 0.032153699999980745,
+      "max_seconds": 0.0432704000004378
+    },
+    "medium": {
+      "characters": 1036,
+      "median_seconds": 0.25013399999988906,
+      "min_seconds": 0.23797500000000582,
+      "max_seconds": 0.29007050000018353
+    },
+    "long": {
+      "characters": 5180,
+      "median_seconds": 1.73671000000013,
+      "min_seconds": 1.4646607999998196,
+      "max_seconds": 1.8049044999997932
+    }
+  },
+  "results": [
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 0,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.00017329999991488876,
+        "ner": 0.06680370000003677,
+        "merge": 3.349999997226405e-05,
+        "replacement": 0.0034908000002360495,
+        "total": 0.07050130000015997
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 0,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.0014130999998087646,
+        "ner": 0.2451704999998583,
+        "merge": 0.000246400000378344,
+        "replacement": 0.00036030000001119333,
+        "total": 0.2471903000000566
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 0,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.006867999999940366,
+        "ner": 1.498207999999977,
+        "merge": 0.004633600000033766,
+        "replacement": 0.0016925999998420593,
+        "total": 1.511402199999793
+      }
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 1,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.00015309999980672728,
+        "ner": 0.03176249999978609,
+        "merge": 0.0001472000003559515,
+        "replacement": 9.090000003197929e-05,
+        "total": 0.032153699999980745
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 1,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.0019304000002193789,
+        "ner": 0.24760499999956664,
+        "merge": 0.00024560000019846484,
+        "replacement": 0.00035299999990456854,
+        "total": 0.25013399999988906
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 1,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.009441700000024866,
+        "ner": 1.4484176999999363,
+        "merge": 0.004757000000154221,
+        "replacement": 0.002044399999704183,
+        "total": 1.4646607999998196
+      }
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 2,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.00029649999987668707,
+        "ner": 0.040405200000350305,
+        "merge": 0.0001864999999270367,
+        "replacement": 0.0001401999998051906,
+        "total": 0.04102839999995922
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 2,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.0029578999997283972,
+        "ner": 0.23441120000006777,
+        "merge": 0.00024770000027274364,
+        "replacement": 0.00035819999993691454,
+        "total": 0.23797500000000582
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 2,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.012231799999881332,
+        "ner": 1.448022999999921,
+        "merge": 0.004705600000306731,
+        "replacement": 0.0016590000000178406,
+        "total": 1.466619400000127
+      }
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 3,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.0001536999998279498,
+        "ner": 0.03286930000012944,
+        "merge": 8.810000008452334e-05,
+        "replacement": 6.100000018705032e-05,
+        "total": 0.033172100000228966
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 3,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.0010866000002351939,
+        "ner": 0.24373329999980342,
+        "merge": 0.00047850000009930227,
+        "replacement": 0.000658200000088982,
+        "total": 0.2459566000002269
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 3,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.009834999999839056,
+        "ner": 1.708943100000397,
+        "merge": 0.015467699999589968,
+        "replacement": 0.0024642000003041176,
+        "total": 1.73671000000013
+      }
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 4,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.00017970000044442713,
+        "ner": 0.04274959999975181,
+        "merge": 0.00020959999983460875,
+        "replacement": 0.00013150000040695886,
+        "total": 0.0432704000004378
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 4,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.002298700000210374,
+        "ner": 0.28697310000006837,
+        "merge": 0.0003297999996902945,
+        "replacement": 0.0004689000002144894,
+        "total": 0.29007050000018353
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 4,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.007893899999999121,
+        "ner": 1.7577522999999928,
+        "merge": 0.013269899999613699,
+        "replacement": 0.003912600000148814,
+        "total": 1.7828286999997545
+      }
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 5,
+      "entities": 3,
+      "seconds": {
+        "regex": 0.0002454999994370155,
+        "ner": 0.03979170000002341,
+        "merge": 0.00010130000009667128,
+        "replacement": 7.379999988188501e-05,
+        "total": 0.04021229999943898
+      }
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 5,
+      "entities": 42,
+      "seconds": {
+        "regex": 0.0033707999991747783,
+        "ner": 0.2801902000001064,
+        "merge": 0.0003360999999131309,
+        "replacement": 0.0004716000003099907,
+        "total": 0.2843686999995043
+      }
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 5,
+      "entities": 210,
+      "seconds": {
+        "regex": 0.017350699999951757,
+        "ner": 1.7768114999998943,
+        "merge": 0.006022700000357872,
+        "replacement": 0.0047195999995892635,
+        "total": 1.8049044999997932
+      }
+    }
+  ],
+  "limits": "Synthetic repeated text, sequential CPU, active desktop load. Speed only; not detection quality. Initial NER load and first pass reported separately."
+}

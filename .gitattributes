@@ -1,3 +1,9 @@
 # L'empreinte du test set doit rester identique sous Windows et Linux.
 benchmark/data/*.jsonl text eol=lf
 benchmark/holdout/* text eol=lf
+benchmark/ner_dev/* text eol=lf
+experiments/ner_v2/** text eol=lf
+experiments/ner_model_benchmark_v1/** text eol=lf
+datasets/anonymis_ner_v1/** text eol=lf
+datasets/anonymis_ner_v2/** text eol=lf
+scripts/*ner_dataset*.py text eol=lf

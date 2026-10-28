@@ -2,25 +2,29 @@
   "use strict";
 
   // Shadow DOM pour isoler l'interface des styles de la page.
+  // Identité Foundry : encre #16181d, angles droits, aucune ombre, filet gauche de 3 px sur le message.
   const host = document.createElement("div");
   host.style.cssText = "all:initial!important;position:fixed!important;left:0!important;top:0!important;z-index:2147483647!important;";
   const shadow = host.attachShadow({ mode: "closed" });
   const style = document.createElement("style");
   style.textContent = `
-    button { position: fixed; display: flex; align-items: center; gap: 7px;
-      border: 1px solid #ffffff24; border-radius: 100px; padding: 9px 14px;
-      background: #225e49; color: white; font: 550 12px/18px 'Segoe UI', system-ui; cursor: pointer;
-      box-shadow: 0 3px 12px #143e2f26; transition: background .15s, box-shadow .15s; }
-    button::before { content: ''; width: 16px; height: 18px; flex-shrink: 0;
-      background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 26' fill='none'%3E%3Cpath d='m12 2 9 3v7c0 6-5 10-9 12-4-2-9-6-9-12V5l9-3Z' stroke='%23b8ddc3' stroke-width='1.6'/%3E%3Cpath d='M7 12h.1M12 12h.1M17 12h.1' stroke='white' stroke-width='2.7' stroke-linecap='round'/%3E%3C/svg%3E"); }
-    button:hover:not(:disabled) { background: #194b39; box-shadow: 0 4px 16px #143e2f33; }
-    button:focus-visible { outline: 3px solid #80bca1; outline-offset: 3px; }
-    button:disabled { opacity: .7; cursor: wait; }
+    button { position: fixed; display: flex; align-items: center; gap: 8px; height: 36px; box-sizing: border-box;
+      border: 1px solid #16181d; border-radius: 0; padding: 0 14px;
+      background: #16181d; color: #ffffff; font: 500 13px/1 Inter, 'Segoe UI', system-ui, sans-serif;
+      letter-spacing: 0; cursor: pointer; transition: background .15s, border-color .15s; }
+    button::before { content: ''; width: 9px; height: 12px; flex-shrink: 0;
+      background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 4' shape-rendering='crispEdges'%3E%3Cg fill='white'%3E%3Crect x='1' width='1' height='1'/%3E%3Crect x='2' width='1' height='1'/%3E%3Crect y='1' width='1' height='1'/%3E%3Crect x='1' y='2' width='1' height='1'/%3E%3Crect y='3' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E"); }
+    button:hover:not(:disabled) { background: #3a3e48; border-color: #3a3e48; }
+    button:focus-visible { outline: 2px solid #3fbf8a; outline-offset: 2px; }
+    button:disabled { background: #535a6c; border-color: #535a6c; cursor: wait; }
     [hidden] { display: none !important; }
-    p { position: fixed; right: 20px; bottom: 20px; max-width: min(380px, 85vw);
-      margin: 0; background: #fff; color: #264839; border: 1px solid #dce8df;
-      border-left: 3px solid #4c9571; border-radius: 12px; padding: 15px 19px;
-      font: 12px/1.65 'Segoe UI', system-ui; box-shadow: 0 6px 30px #153b251a; }
+    div { position: fixed; right: 20px; bottom: 20px; box-sizing: border-box; display: grid; gap: 4px;
+      max-width: min(380px, 85vw); margin: 0; background: #ffffff; color: #16181d;
+      border: 1px solid #a6a8ad; border-left: 3px solid #1f6b4f; border-radius: 0; padding: 12px 16px 13px;
+      font: 400 13px/1.5 Inter, 'Segoe UI', system-ui, sans-serif; }
+    div[data-tone="warn"] { border-left-color: #9a6700; }
+    div[data-tone="error"] { border-left-color: #b4332e; }
+    div span:first-child { font: 500 11px/1.4 Inter, 'Segoe UI', system-ui, sans-serif; letter-spacing: .01em; text-transform: uppercase; color: #535a6c; }
     @media (prefers-reduced-motion: reduce) { button { transition: none; } }
   `;
   const button = document.createElement("button");
@@ -28,7 +32,7 @@
   button.textContent = "Anonymiser";
   button.hidden = true;
   button.title = "Analyser et remplacer avec le moteur local Anonymis";
-  const notification = document.createElement("p");
+  const notification = document.createElement("div");
   notification.setAttribute("role", "status");
   notification.setAttribute("aria-live", "polite");
   notification.hidden = true;
@@ -38,6 +42,13 @@
   let active = null;
   let busy = false;
   let notificationTimer;
+
+  chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+    if (sender.id !== chrome.runtime.id || sender.url !== chrome.runtime.getURL("popup.html") ||
+        message?.type !== "ANONYMIS_SELECTION") return false;
+    sendResponse({ text: window.getSelection()?.toString() || "", pageUrl: location.href });
+    return false;
+  });
 
   function editable(element) {
     if (!(element instanceof HTMLElement)) return null;
@@ -73,9 +84,15 @@
     button.style.top = `${Math.max(8, Math.min(rect.top - height - 6, innerHeight - height - 8))}px`;
   }
 
-  function notify(message) {
+  // tone : "ok" (filet vert), "warn" (ambre : à vérifier), "error" (rouge : rien n'a été remplacé)
+  function notify(message, tone = "ok") {
     clearTimeout(notificationTimer);
-    notification.textContent = message;
+    const kicker = document.createElement("span");
+    kicker.textContent = "Foundry · Anonymis";
+    const text = document.createElement("span");
+    text.textContent = message;
+    notification.replaceChildren(kicker, text);
+    notification.dataset.tone = tone;
     notification.hidden = false;
     notificationTimer = setTimeout(() => { notification.hidden = true; }, 6500);
   }
@@ -126,28 +143,31 @@
     const original = read(field);
     if (!original.trim()) return;
     if (Array.from(original).length > 20000) {
-      notify("Le texte dépasse la limite de 20 000 caractères.");
+      notify("Le texte dépasse la limite de 20 000 caractères.", "error");
       return;
     }
     busy = true;
     button.disabled = true;
     button.textContent = "Analyse…";
     try {
-      const result = await chrome.runtime.sendMessage({ type: "ANONYMIS_ANONYMIZE", text: original });
-      if (!result?.ok) { notify(result?.error || "Erreur Anonymis."); return; }
+      const result = await chrome.runtime.sendMessage({ type: "ANONYMIS_ANONYMIZE", text: original,
+        pageUrl: location.href });
+      if (!result?.ok) { notify(result?.error || "Erreur Anonymis.", "error"); return; }
       if (!field.isConnected || editable(field) !== field || read(field) !== original) {
-        notify("Le champ a changé pendant l’analyse. Clique à nouveau sur Anonymiser.");
+        notify("Le champ a changé pendant l’analyse. Cliquez à nouveau sur Anonymiser.", "warn");
         return;
       }
       if (result.count > 0) write(field, result.text);
       await new Promise(requestAnimationFrame);
       if (result.count > 0 && read(field) !== result.text) {
-        notify("Cet éditeur n’a pas conservé le remplacement. Vérifie le texte avant envoi.");
+        notify("Cet éditeur n’a pas conservé le remplacement. Vérifiez le texte avant envoi.", "warn");
+      } else if (result.count === 0) {
+        notify(`Aucune donnée détectée.${result.nerEnabled ? "" : " Mode regex seul : noms non analysés."} Relisez avant envoi.`, "warn");
       } else {
-        notify(`${result.count} donnée(s) remplacée(s).${result.nerEnabled ? "" : " Mode regex seul : noms non analysés."} Relis avant envoi.`);
+        notify(`${result.count} donnée(s) remplacée(s).${result.nerEnabled ? "" : " Mode regex seul : noms non analysés."} Après la réponse IA, ouvrez Anonymis pour réhydrater.`, result.nerEnabled ? "ok" : "warn");
       }
     } catch {
-      notify("Connexion à l’extension interrompue. Recharge la page et réessaie.");
+      notify("Connexion à l’extension interrompue. Rechargez la page et réessayez.", "error");
     } finally {
       busy = false;
       button.disabled = false;

@@ -1,0 +1,2885 @@
+{
+  "status": "post_freeze_descriptive_review_extension",
+  "y_consonant_elision_cases": [
+    {
+      "id": "v2_positive_professional_014_01",
+      "excerpt": "La note d'Yaovi N'Kounkou distingue clairemen"
+    },
+    {
+      "id": "v2_positive_professional_014_02",
+      "excerpt": "La note d'Yasmina Sarr distingue clairement l'a"
+    },
+    {
+      "id": "v2_positive_professional_014_03",
+      "excerpt": "La note d'Yawa Yaméogo distingue clairement "
+    },
+    {
+      "id": "v2_positive_professional_014_04",
+      "excerpt": "La note d'Yérim Badiane distingue clairement "
+    },
+    {
+      "id": "v2_positive_documentation_014_03",
+      "excerpt": "reproduite avec l'accord d'Yaovi Gomé utilise des valeurs pure"
+    },
+    {
+      "id": "v2_positive_documentation_014_04",
+      "excerpt": "reproduite avec l'accord d'Yasmina Laforest utilise des valeurs "
+    },
+    {
+      "id": "v2_positive_documentation_014_05",
+      "excerpt": "reproduite avec l'accord d'Yawa Nacro utilise des valeurs pur"
+    },
+    {
+      "id": "v2_positive_finance_014_00",
+      "excerpt": "Selon la note d'Yasmina Dago, le code TVA est absent "
+    },
+    {
+      "id": "v2_positive_finance_014_01",
+      "excerpt": "Selon la note d'Yawa Guédou, le code TVA est absen"
+    },
+    {
+      "id": "v2_positive_finance_014_02",
+      "excerpt": "Selon la note d'Yérim Lansana, le code TVA est abse"
+    },
+    {
+      "id": "v2_positive_administrative_007_01",
+      "excerpt": "L'entretien d'Yaovi Sarr est prévu à Bruxelles, s"
+    },
+    {
+      "id": "v2_positive_administrative_007_02",
+      "excerpt": "L'entretien d'Yasmina Yaméogo est prévu à Dakar, so"
+    },
+    {
+      "id": "v2_positive_administrative_007_03",
+      "excerpt": "L'entretien d'Yawa Badiane est prévu à Genève, s"
+    },
+    {
+      "id": "v2_positive_administrative_007_04",
+      "excerpt": "L'entretien d'Yérim Dembélé est prévu à Koudougou"
+    },
+    {
+      "id": "v2_positive_development_001_03",
+      "excerpt": "Le correctif d'Yaovi Laforest corrige le tri des é"
+    },
+    {
+      "id": "v2_positive_development_001_04",
+      "excerpt": "Le correctif d'Yasmina Nacro corrige le tri des élém"
+    },
+    {
+      "id": "v2_positive_development_001_05",
+      "excerpt": "Le correctif d'Yawa Savané corrige le tri des élé"
+    },
+    {
+      "id": "v2_positive_development_005_00",
+      "excerpt": "Dans la branche d'Yérim Yattara, le middleware JWT vé"
+    },
+    {
+      "id": "v2_positive_ordinary_016_05",
+      "excerpt": " est plus long que celui d'Yaovi Dago, mais il évite la route "
+    },
+    {
+      "id": "v2_positive_ordinary_019_00",
+      "excerpt": "Sur le téléphone d'Yasmina Guédou, la mention HTTP appar"
+    },
+    {
+      "id": "v2_positive_ordinary_019_01",
+      "excerpt": "Sur le téléphone d'Yawa Lansana, la mention HTTP appa"
+    },
+    {
+      "id": "v2_positive_ordinary_019_02",
+      "excerpt": "Sur le téléphone d'Yérim Nana, la mention HTTP apparaî"
+    }
+  ],
+  "quote_stats": {
+    "quoted_segments": 294,
+    "quoted_autre_exact": 294,
+    "all_autre_mentions": 294,
+    "quoted_O_segments": 0,
+    "positive_scenarios_with_quotes": 294,
+    "negative_scenarios_with_quotes": 0
+  },
+  "quoted_segments": [
+    {
+      "id": "v2_positive_conversation_005_00",
+      "text": "Le Banc des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_005_01",
+      "text": "La Porte des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_005_02",
+      "text": "Un Matin des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_005_03",
+      "text": "Une Escale des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_005_04",
+      "text": "Le Cahier rouge des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_005_05",
+      "text": "La Barque des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_00",
+      "text": "Les Voix des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_01",
+      "text": "La Route des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_02",
+      "text": "Le Retour des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_03",
+      "text": "La Maison des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_04",
+      "text": "Un Été des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_011_05",
+      "text": "La Cour des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_00",
+      "text": "Le Chemin des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_01",
+      "text": "Les Pas des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_02",
+      "text": "La Lettre des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_03",
+      "text": "Le Regard des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_04",
+      "text": "La Cloche des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_015_05",
+      "text": "Une Nuit des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_00",
+      "text": "Le Fil des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_01",
+      "text": "Les Mains des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_02",
+      "text": "La Place des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_03",
+      "text": "Le Train des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_04",
+      "text": "La Lampe des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_conversation_020_05",
+      "text": "Les Jours des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_00",
+      "text": "Une Histoire des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_01",
+      "text": "Le Mur des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_02",
+      "text": "La Clairière des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_03",
+      "text": "Les Saisons des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_04",
+      "text": "Le Grenier des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_004_05",
+      "text": "La Table des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_00",
+      "text": "Les Portes des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_01",
+      "text": "Le Puits des rendez-vous manqués",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_02",
+      "text": "Le Banc de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_03",
+      "text": "La Porte de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_04",
+      "text": "Un Matin de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_008_05",
+      "text": "Une Escale de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_00",
+      "text": "Le Cahier rouge de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_01",
+      "text": "La Barque de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_02",
+      "text": "Les Voix de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_03",
+      "text": "La Route de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_04",
+      "text": "Le Retour de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_013_05",
+      "text": "La Maison de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_00",
+      "text": "Un Été de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_01",
+      "text": "La Cour de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_02",
+      "text": "Le Chemin de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_03",
+      "text": "Les Pas de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_04",
+      "text": "La Lettre de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_professional_017_05",
+      "text": "Le Regard de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_00",
+      "text": "La Cloche de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_01",
+      "text": "Une Nuit de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_02",
+      "text": "Le Fil de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_03",
+      "text": "Les Mains de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_04",
+      "text": "La Place de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_004_05",
+      "text": "Le Train de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_00",
+      "text": "La Lampe de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_01",
+      "text": "Les Jours de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_02",
+      "text": "Une Histoire de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_03",
+      "text": "Le Mur de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_04",
+      "text": "La Clairière de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_009_05",
+      "text": "Les Saisons de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_00",
+      "text": "Le Grenier de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_01",
+      "text": "La Table de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_02",
+      "text": "Les Portes de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_03",
+      "text": "Le Puits de la colline blanche",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_04",
+      "text": "Le Banc des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_014_05",
+      "text": "La Porte des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_00",
+      "text": "Un Matin des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_01",
+      "text": "Une Escale des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_02",
+      "text": "Le Cahier rouge des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_03",
+      "text": "La Barque des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_04",
+      "text": "Les Voix des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_support_018_05",
+      "text": "La Route des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_00",
+      "text": "Le Retour des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_01",
+      "text": "La Maison des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_02",
+      "text": "Un Été des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_03",
+      "text": "La Cour des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_04",
+      "text": "Le Chemin des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_004_05",
+      "text": "Les Pas des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_00",
+      "text": "La Lettre des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_01",
+      "text": "Le Regard des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_02",
+      "text": "La Cloche des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_03",
+      "text": "Une Nuit des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_04",
+      "text": "Le Fil des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_008_05",
+      "text": "Les Mains des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_00",
+      "text": "La Place des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_01",
+      "text": "Le Train des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_02",
+      "text": "La Lampe des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_03",
+      "text": "Les Jours des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_04",
+      "text": "Une Histoire des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_013_05",
+      "text": "Le Mur des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_00",
+      "text": "La Clairière des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_01",
+      "text": "Les Saisons des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_02",
+      "text": "Le Grenier des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_03",
+      "text": "La Table des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_04",
+      "text": "Les Portes des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_documentation_017_05",
+      "text": "Le Puits des attentes paisibles",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_00",
+      "text": "Le Banc du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_01",
+      "text": "La Porte du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_02",
+      "text": "Un Matin du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_03",
+      "text": "Une Escale du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_04",
+      "text": "Le Cahier rouge du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_05",
+      "text": "La Barque du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_00",
+      "text": "Les Voix du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_01",
+      "text": "La Route du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_02",
+      "text": "Le Retour du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_03",
+      "text": "La Maison du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_04",
+      "text": "Un Été du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_008_05",
+      "text": "La Cour du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_00",
+      "text": "Le Chemin du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_01",
+      "text": "Les Pas du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_02",
+      "text": "La Lettre du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_03",
+      "text": "Le Regard du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_04",
+      "text": "La Cloche du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_013_05",
+      "text": "Une Nuit du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_00",
+      "text": "Le Fil du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_01",
+      "text": "Les Mains du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_02",
+      "text": "La Place du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_03",
+      "text": "Le Train du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_04",
+      "text": "La Lampe du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ai_prompt_017_05",
+      "text": "Les Jours du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_00",
+      "text": "Une Histoire du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_01",
+      "text": "Le Mur du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_02",
+      "text": "La Clairière du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_03",
+      "text": "Les Saisons du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_04",
+      "text": "Le Grenier du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_004_05",
+      "text": "La Table du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_00",
+      "text": "Les Portes du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_01",
+      "text": "Le Puits du quartier disparu",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_02",
+      "text": "Le Banc des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_03",
+      "text": "La Porte des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_04",
+      "text": "Un Matin des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_008_05",
+      "text": "Une Escale des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_00",
+      "text": "Le Cahier rouge des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_01",
+      "text": "La Barque des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_02",
+      "text": "Les Voix des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_03",
+      "text": "La Route des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_04",
+      "text": "Le Retour des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_013_05",
+      "text": "La Maison des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_00",
+      "text": "Un Été des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_01",
+      "text": "La Cour des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_02",
+      "text": "Le Chemin des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_03",
+      "text": "Les Pas des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_04",
+      "text": "La Lettre des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_finance_017_05",
+      "text": "Le Regard des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_00",
+      "text": "La Cloche des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_01",
+      "text": "Une Nuit des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_02",
+      "text": "Le Fil des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_03",
+      "text": "Les Mains des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_04",
+      "text": "La Place des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_004_05",
+      "text": "Le Train des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_00",
+      "text": "La Lampe des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_01",
+      "text": "Les Jours des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_02",
+      "text": "Une Histoire des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_03",
+      "text": "Le Mur des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_04",
+      "text": "La Clairière des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_008_05",
+      "text": "Les Saisons des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_00",
+      "text": "Le Grenier des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_01",
+      "text": "La Table des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_02",
+      "text": "Les Portes des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_03",
+      "text": "Le Puits des promesses anciennes",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_04",
+      "text": "Le Banc de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_013_05",
+      "text": "La Porte de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_00",
+      "text": "Un Matin de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_01",
+      "text": "Une Escale de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_02",
+      "text": "Le Cahier rouge de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_03",
+      "text": "La Barque de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_04",
+      "text": "Les Voix de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_mobile_money_017_05",
+      "text": "La Route de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_00",
+      "text": "Le Retour de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_01",
+      "text": "La Maison de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_02",
+      "text": "Un Été de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_03",
+      "text": "La Cour de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_04",
+      "text": "Le Chemin de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_004_05",
+      "text": "Les Pas de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_00",
+      "text": "La Lettre de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_01",
+      "text": "Le Regard de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_02",
+      "text": "La Cloche de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_03",
+      "text": "Une Nuit de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_04",
+      "text": "Le Fil de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_008_05",
+      "text": "Les Mains de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_00",
+      "text": "La Place de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_01",
+      "text": "Le Train de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_02",
+      "text": "La Lampe de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_03",
+      "text": "Les Jours de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_04",
+      "text": "Une Histoire de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_013_05",
+      "text": "Le Mur de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_00",
+      "text": "La Clairière de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_01",
+      "text": "Les Saisons de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_02",
+      "text": "Le Grenier de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_03",
+      "text": "La Table de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_04",
+      "text": "Les Portes de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_administrative_017_05",
+      "text": "Le Puits de la mer intérieure",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_00",
+      "text": "Le Banc des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_01",
+      "text": "La Porte des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_02",
+      "text": "Un Matin des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_03",
+      "text": "Une Escale des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_04",
+      "text": "Le Cahier rouge des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_004_05",
+      "text": "La Barque des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_00",
+      "text": "Les Voix des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_01",
+      "text": "La Route des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_02",
+      "text": "Le Retour des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_03",
+      "text": "La Maison des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_04",
+      "text": "Un Été des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_008_05",
+      "text": "La Cour des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_00",
+      "text": "Le Chemin des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_01",
+      "text": "Les Pas des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_02",
+      "text": "La Lettre des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_03",
+      "text": "Le Regard des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_04",
+      "text": "La Cloche des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_013_05",
+      "text": "Une Nuit des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_00",
+      "text": "Le Fil des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_01",
+      "text": "Les Mains des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_02",
+      "text": "La Place des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_03",
+      "text": "Le Train des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_04",
+      "text": "La Lampe des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_notes_017_05",
+      "text": "Les Jours des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_00",
+      "text": "Une Histoire des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_01",
+      "text": "Le Mur des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_02",
+      "text": "La Clairière des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_03",
+      "text": "Les Saisons des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_04",
+      "text": "Le Grenier des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_004_05",
+      "text": "La Table des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_00",
+      "text": "Les Portes des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_01",
+      "text": "Le Puits des départs tardifs",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_02",
+      "text": "Le Banc du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_03",
+      "text": "La Porte du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_04",
+      "text": "Un Matin du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_008_05",
+      "text": "Une Escale du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_00",
+      "text": "Le Cahier rouge du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_01",
+      "text": "La Barque du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_02",
+      "text": "Les Voix du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_03",
+      "text": "La Route du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_04",
+      "text": "Le Retour du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_013_05",
+      "text": "La Maison du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_00",
+      "text": "Un Été du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_01",
+      "text": "La Cour du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_02",
+      "text": "Le Chemin du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_03",
+      "text": "Les Pas du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_04",
+      "text": "La Lettre du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_development_017_05",
+      "text": "Le Regard du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_00",
+      "text": "La Cloche du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_01",
+      "text": "Une Nuit du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_02",
+      "text": "Le Fil du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_03",
+      "text": "Les Mains du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_04",
+      "text": "La Place du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_004_05",
+      "text": "Le Train du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_00",
+      "text": "La Lampe du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_01",
+      "text": "Les Jours du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_02",
+      "text": "Une Histoire du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_03",
+      "text": "Le Mur du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_04",
+      "text": "La Clairière du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_008_05",
+      "text": "Les Saisons du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_00",
+      "text": "Le Grenier du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_01",
+      "text": "La Table du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_02",
+      "text": "Les Portes du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_03",
+      "text": "Le Puits du retour des pluies",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_04",
+      "text": "Le Banc des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_013_05",
+      "text": "La Porte des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_00",
+      "text": "Un Matin des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_01",
+      "text": "Une Escale des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_02",
+      "text": "Le Cahier rouge des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_03",
+      "text": "La Barque des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_04",
+      "text": "Les Voix des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_ordinary_017_05",
+      "text": "La Route des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_00",
+      "text": "Le Retour des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_01",
+      "text": "La Maison des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_02",
+      "text": "Un Été des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_03",
+      "text": "La Cour des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_04",
+      "text": "Le Chemin des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_004_05",
+      "text": "Les Pas des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_00",
+      "text": "La Lettre des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_01",
+      "text": "Le Regard des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_02",
+      "text": "La Cloche des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_03",
+      "text": "Une Nuit des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_04",
+      "text": "Le Fil des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_008_05",
+      "text": "Les Mains des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_00",
+      "text": "La Place des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_01",
+      "text": "Le Train des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_02",
+      "text": "La Lampe des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_03",
+      "text": "Les Jours des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_04",
+      "text": "Une Histoire des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_013_05",
+      "text": "Le Mur des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_00",
+      "text": "La Clairière des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_01",
+      "text": "Les Saisons des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_02",
+      "text": "Le Grenier des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_03",
+      "text": "La Table des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_04",
+      "text": "Les Portes des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_017_05",
+      "text": "Le Puits des fenêtres allumées",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_00",
+      "text": "Le Banc de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_01",
+      "text": "La Porte de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_02",
+      "text": "Un Matin de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_03",
+      "text": "Une Escale de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_04",
+      "text": "Le Cahier rouge de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    },
+    {
+      "id": "v2_positive_cultural_020_05",
+      "text": "La Barque de la rive opposée",
+      "exact_span_labels": [
+        "AUTRE"
+      ]
+    }
+  ],
+  "patterns_by_target": {
+    "guillemets": {
+      "positive": {
+        "count": 294,
+        "denominator": 1440,
+        "conditional_probability": 0.20416666666666666
+      },
+      "negative": {
+        "count": 0,
+        "denominator": 576,
+        "conditional_probability": 0.0
+      },
+      "PERSONNE": {
+        "count": 12,
+        "denominator": 510,
+        "conditional_probability": 0.023529411764705882
+      },
+      "ORGANISATION": {
+        "count": 66,
+        "denominator": 714,
+        "conditional_probability": 0.09243697478991597
+      },
+      "LIEU": {
+        "count": 0,
+        "denominator": 288,
+        "conditional_probability": 0.0
+      },
+      "AUTRE": {
+        "count": 294,
+        "denominator": 294,
+        "conditional_probability": 1.0
+      }
+    },
+    "code_reference": {
+      "positive": {
+        "count": 90,
+        "denominator": 1440,
+        "conditional_probability": 0.0625
+      },
+      "negative": {
+        "count": 48,
+        "denominator": 576,
+        "conditional_probability": 0.08333333333333333
+      },
+      "PERSONNE": {
+        "count": 18,
+        "denominator": 510,
+        "conditional_probability": 0.03529411764705882
+      },
+      "ORGANISATION": {
+        "count": 72,
+        "denominator": 714,
+        "conditional_probability": 0.10084033613445378
+      },
+      "LIEU": {
+        "count": 0,
+        "denominator": 288,
+        "conditional_probability": 0.0
+      },
+      "AUTRE": {
+        "count": 0,
+        "denominator": 294,
+        "conditional_probability": 0.0
+      }
+    },
+    "de_le_elide": {
+      "positive": {
+        "count": 282,
+        "denominator": 1440,
+        "conditional_probability": 0.19583333333333333
+      },
+      "negative": {
+        "count": 31,
+        "denominator": 576,
+        "conditional_probability": 0.05381944444444445
+      },
+      "PERSONNE": {
+        "count": 36,
+        "denominator": 510,
+        "conditional_probability": 0.07058823529411765
+      },
+      "ORGANISATION": {
+        "count": 246,
+        "denominator": 714,
+        "conditional_probability": 0.3445378151260504
+      },
+      "LIEU": {
+        "count": 66,
+        "denominator": 288,
+        "conditional_probability": 0.22916666666666666
+      },
+      "AUTRE": {
+        "count": 27,
+        "denominator": 294,
+        "conditional_probability": 0.09183673469387756
+      }
+    },
+    "au_du": {
+      "positive": {
+        "count": 604,
+        "denominator": 1440,
+        "conditional_probability": 0.41944444444444445
+      },
+      "negative": {
+        "count": 208,
+        "denominator": 576,
+        "conditional_probability": 0.3611111111111111
+      },
+      "PERSONNE": {
+        "count": 150,
+        "denominator": 510,
+        "conditional_probability": 0.29411764705882354
+      },
+      "ORGANISATION": {
+        "count": 344,
+        "denominator": 714,
+        "conditional_probability": 0.48179271708683474
+      },
+      "LIEU": {
+        "count": 117,
+        "denominator": 288,
+        "conditional_probability": 0.40625
+      },
+      "AUTRE": {
+        "count": 133,
+        "denominator": 294,
+        "conditional_probability": 0.4523809523809524
+      }
+    },
+    "je_m_appelle": {
+      "positive": {
+        "count": 0,
+        "denominator": 1440,
+        "conditional_probability": 0.0
+      },
+      "negative": {
+        "count": 0,
+        "denominator": 576,
+        "conditional_probability": 0.0
+      },
+      "PERSONNE": {
+        "count": 0,
+        "denominator": 510,
+        "conditional_probability": 0.0
+      },
+      "ORGANISATION": {
+        "count": 0,
+        "denominator": 714,
+        "conditional_probability": 0.0
+      },
+      "LIEU": {
+        "count": 0,
+        "denominator": 288,
+        "conditional_probability": 0.0
+      },
+      "AUTRE": {
+        "count": 0,
+        "denominator": 294,
+        "conditional_probability": 0.0
+      }
+    },
+    "travaille_chez": {
+      "positive": {
+        "count": 0,
+        "denominator": 1440,
+        "conditional_probability": 0.0
+      },
+      "negative": {
+        "count": 0,
+        "denominator": 576,
+        "conditional_probability": 0.0
+      },
+      "PERSONNE": {
+        "count": 0,
+        "denominator": 510,
+        "conditional_probability": 0.0
+      },
+      "ORGANISATION": {
+        "count": 0,
+        "denominator": 714,
+        "conditional_probability": 0.0
+      },
+      "LIEU": {
+        "count": 0,
+        "denominator": 288,
+        "conditional_probability": 0.0
+      },
+      "AUTRE": {
+        "count": 0,
+        "denominator": 294,
+        "conditional_probability": 0.0
+      }
+    }
+  },
+  "shared_tails": [
+    {
+      "category": "conversation",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "conversation",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "conversation",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "conversation",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "professional",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "professional",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "professional",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "professional",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "support",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "support",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "support",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "support",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "documentation",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "documentation",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "documentation",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "documentation",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "ai_prompt",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "ai_prompt",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "ai_prompt",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "ai_prompt",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "finance",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "finance",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "finance",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "finance",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "mobile_money",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "mobile_money",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "mobile_money",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "mobile_money",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "administrative",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "administrative",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "administrative",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "administrative",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "notes",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "notes",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "notes",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "notes",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "development",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "development",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "development",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "development",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "ordinary",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "ordinary",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "ordinary",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "ordinary",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "cultural",
+      "variant_mod4": 0,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "cultural",
+      "variant_mod4": 1,
+      "counts_by_split": {
+        "train": 36,
+        "validation": 8,
+        "test_internal": 8
+      },
+      "count_positive": 40,
+      "count_negative": 12
+    },
+    {
+      "category": "cultural",
+      "variant_mod4": 2,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    },
+    {
+      "category": "cultural",
+      "variant_mod4": 3,
+      "counts_by_split": {
+        "train": 22,
+        "validation": 5,
+        "test_internal": 5
+      },
+      "count_positive": 20,
+      "count_negative": 12
+    }
+  ]
+}

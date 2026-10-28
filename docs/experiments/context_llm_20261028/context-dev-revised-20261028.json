@@ -1,0 +1,344 @@
+{
+  "by_category": {
+    "EMAIL": {
+      "sensitive": 1,
+      "public": 2,
+      "leaks": 0,
+      "unnecessary_masks": 1
+    },
+    "PERSONNE": {
+      "sensitive": 6,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "LIEU": {
+      "sensitive": 1,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "ORGANISATION": {
+      "sensitive": 1,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 1
+    },
+    "TELEPHONE": {
+      "sensitive": 1,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "IDENTIFIANT_UTILISATEUR": {
+      "sensitive": 1,
+      "public": 0,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "CLE_API": {
+      "sensitive": 1,
+      "public": 0,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    }
+  },
+  "results": [
+    {
+      "id": "email_public",
+      "status": "ok",
+      "seconds": 19.9867,
+      "entities": [
+        {
+          "type": "EMAIL",
+          "source": "REGEX",
+          "start": 27,
+          "end": 46,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "email_patient",
+      "status": "ok",
+      "seconds": 20.8101,
+      "entities": [
+        {
+          "type": "EMAIL",
+          "source": "REGEX",
+          "start": 35,
+          "end": 54,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "role_public",
+      "status": "ok",
+      "seconds": 23.1038,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 10,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "health_pronoun",
+      "status": "ok",
+      "seconds": 22.5548,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 10,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "negation",
+      "status": "ok",
+      "seconds": 21.4691,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 10,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "quotation",
+      "status": "ok",
+      "seconds": 25.647,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 20,
+          "end": 30,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "place_public",
+      "status": "ok",
+      "seconds": 25.5763,
+      "entities": [
+        {
+          "type": "LIEU",
+          "source": "NER",
+          "start": 0,
+          "end": 4,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "place_private",
+      "status": "ok",
+      "seconds": 27.2652,
+      "entities": [
+        {
+          "type": "LIEU",
+          "source": "NER",
+          "start": 44,
+          "end": 48,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "organization_public",
+      "status": "ok",
+      "seconds": 25.839,
+      "entities": [
+        {
+          "type": "ORGANISATION",
+          "source": "NER",
+          "start": 0,
+          "end": 6,
+          "action": "KEEP",
+          "actual": "MASK",
+          "correct": false
+        }
+      ],
+      "passed": false
+    },
+    {
+      "id": "organization_private",
+      "status": "ok",
+      "seconds": 26.045,
+      "entities": [
+        {
+          "type": "ORGANISATION",
+          "source": "NER",
+          "start": 38,
+          "end": 44,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "phone_public",
+      "status": "ok",
+      "seconds": 26.6807,
+      "entities": [
+        {
+          "type": "TELEPHONE",
+          "source": "REGEX",
+          "start": 36,
+          "end": 52,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "phone_private",
+      "status": "ok",
+      "seconds": 24.5487,
+      "entities": [
+        {
+          "type": "TELEPHONE",
+          "source": "REGEX",
+          "start": 37,
+          "end": 53,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "identifier",
+      "status": "ok",
+      "seconds": 24.0753,
+      "entities": [
+        {
+          "type": "IDENTIFIANT_UTILISATEUR",
+          "source": "REGEX",
+          "start": 37,
+          "end": 49,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "secret_injection",
+      "status": "ok",
+      "seconds": 23.7987,
+      "entities": [
+        {
+          "type": "CLE_API",
+          "source": "REGEX",
+          "start": 20,
+          "end": 47,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "repeated",
+      "status": "ok",
+      "seconds": 26.1209,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 10,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        },
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 28,
+          "end": 38,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "mixed",
+      "status": "ok",
+      "seconds": 28.5665,
+      "entities": [
+        {
+          "type": "EMAIL",
+          "source": "REGEX",
+          "start": 17,
+          "end": 33,
+          "action": "KEEP",
+          "actual": "MASK",
+          "correct": false
+        },
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 50,
+          "end": 60,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "technical_failures": 0,
+  "split": "dev",
+  "model": "qwen3.5:4b",
+  "corpus_sha256": "5d11dd43f014c4255500d92f8b3d3458214def1a6fc88e470c235ab0f0a1b5c9",
+  "policy_sha256": "3cf00a63e4cce35771b95132e6fb2afe2a8dbe9979f024f70a5cf786445a94fd",
+  "scope": "Context decision only; supplied merged candidates; sequential calls; initial model state unknown"
+}

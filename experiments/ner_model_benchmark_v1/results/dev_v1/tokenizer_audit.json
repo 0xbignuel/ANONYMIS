@@ -1,0 +1,77 @@
+{
+  "reason": "Avertissement Mistral inattendu observé après les runs Davlan",
+  "transformers_tokenization_utils_base_sha256": "a2d62f7e5d58f908b3a2d0b24ce6329e1e52c815082cedde29a5c007a23e7e83",
+  "audit_script_sha256": "4590ab41777b1a5cbe023c9cafcab3b88ee364cd30dce2209c232b9bdfec0ebc",
+  "models": [
+    {
+      "model": "distilcamembert",
+      "native_model_type": "camembert",
+      "config_transformers_version": "4.14.1",
+      "fast_tokenizer": "CamembertTokenizerFast",
+      "slow_tokenizer": "CamembertTokenizer",
+      "backend_model": "Unigram",
+      "pre_tokenizer": {
+        "type": "Metaspace",
+        "replacement": "▁",
+        "prepend_scheme": "always",
+        "split": true
+      },
+      "fix_mistral_regex": null,
+      "samples_compared": 265,
+      "different_input_ids": [],
+      "load_warnings": ""
+    },
+    {
+      "model": "camembert",
+      "native_model_type": "camembert",
+      "config_transformers_version": "4.3.2",
+      "fast_tokenizer": "CamembertTokenizerFast",
+      "slow_tokenizer": "CamembertTokenizer",
+      "backend_model": "Unigram",
+      "pre_tokenizer": {
+        "type": "Metaspace",
+        "replacement": "▁",
+        "prepend_scheme": "always",
+        "split": true
+      },
+      "fix_mistral_regex": null,
+      "samples_compared": 265,
+      "different_input_ids": [],
+      "load_warnings": ""
+    },
+    {
+      "model": "mbert",
+      "native_model_type": "bert",
+      "config_transformers_version": null,
+      "fast_tokenizer": "BertTokenizerFast",
+      "slow_tokenizer": "BertTokenizer",
+      "backend_model": "WordPiece",
+      "pre_tokenizer": {
+        "type": "BertPreTokenizer"
+      },
+      "fix_mistral_regex": false,
+      "samples_compared": 265,
+      "different_input_ids": [],
+      "load_warnings": "The tokenizer you are loading from 'C:\\Users\\ahiab\\OneDrive\\Bureau\\IA\\anonymis\\.cache\\ner_model_benchmark_v1\\models--Davlan--bert-base-multilingual-cased-ner-hrl\\snapshots\\e756de7f7b8f64fea0c3d7c3872f1322fab747b1' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.\n"
+    },
+    {
+      "model": "xlmr",
+      "native_model_type": "xlm-roberta",
+      "config_transformers_version": null,
+      "fast_tokenizer": "XLMRobertaTokenizerFast",
+      "slow_tokenizer": "XLMRobertaTokenizer",
+      "backend_model": "Unigram",
+      "pre_tokenizer": {
+        "type": "Metaspace",
+        "replacement": "▁",
+        "prepend_scheme": "always",
+        "split": true
+      },
+      "fix_mistral_regex": false,
+      "samples_compared": 265,
+      "different_input_ids": [],
+      "load_warnings": "The tokenizer you are loading from 'C:\\Users\\ahiab\\OneDrive\\Bureau\\IA\\anonymis\\.cache\\ner_model_benchmark_v1\\models--Davlan--xlm-roberta-base-ner-hrl\\snapshots\\253f557bd8249b8515114cfd7f71974fe5fa4d2f' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.\n"
+    }
+  ],
+  "experiment_parameters_changed": false
+}

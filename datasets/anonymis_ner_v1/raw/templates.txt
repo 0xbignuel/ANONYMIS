@@ -1,0 +1,412 @@
+# administrative
+Après vérification des pièces, {P} est autorisée à retirer le dossier conservé par {ORG} ; une copie restera dans les archives.
+En l'absence de réponse écrite, la commission considérera que {ORG} renonce au local proposé à {LOC}.
+Le registre distingue la demande initiale de {P} du recours présenté ensuite par {P2} ; ne pas fusionner les deux démarches.
+Pièce jointe au bordereau : mandat accordé à {ORG} pour représenter les résidents du secteur de {LOC}.
+La délibération ne deviendra applicable qu'après notification à {P}, dont le nom figure en toutes lettres sur le formulaire.
+Pour éviter une homonymie, inscrire {P} dans la rubrique mandataire et {P2} dans la rubrique bénéficiaire.
+Une erreur matérielle concerne le cachet de {ORG}, et non le nom du service ayant reçu le courrier.
+Au bas du feuillet, {P} a inscrit « reçu sous réserve » avant de rendre l'original à {ORG}.
+La convention précise que les permanences de {ORG} se déroulent à {LOC}, même lorsque les inscriptions sont déposées ailleurs.
+Avis rectificatif : le prestataire mentionné dans l'annexe est {ORG} ; l'ancien intitulé doit rester visible dans l'historique.
+Le certificat demandé par {P} ne pourra être délivré qu'après la clôture du registre des présences.
+Destination administrative du lot : {COUNTRY}. Organisme réceptionnaire : {ORG}. Ces deux rubriques ont été vérifiées séparément.
+Dans cette procédure fictive, {ORG} instruit les dossiers tandis que {ORG2} assure seulement leur transport.
+La secrétaire a entouré le nom {P} parce que la procuration portait une signature différente de celle du formulaire.
+Un exemplaire de l'arrêté sera affiché à {LOC} ; {ORG} conservera les deux autres dans une armoire fermée.
+Il manque la page sur laquelle {P} avait indiqué agir au nom de {ORG}, ce qui suspend l'enregistrement.
+L'intitulé {ORG} doit être reproduit entièrement sur le récépissé, sans abréger les mots qui composent son nom.
+Le dossier n'a pas été refusé : il a été retourné à {P} pour qu'une annexe illisible soit remplacée.
+Toute observation sur le découpage du quartier {QUARTER} sera jointe au compte rendu avant son envoi à {ORG}.
+Deux chemises portent le même numéro ; seule celle signée par {P2} contient le mandat de {P}.
+La demande de changement de salle émane de {ORG}, mais le bâtiment reste administré par {ORG2}.
+Relevé des décisions : consultation prolongée dans la région {REGION}, permanence supplémentaire confiée à {ORG}.
+Le nom de {P} apparaît une fois dans le corps de l'acte et une seconde fois dans la liste des destinataires : {P}.
+Le service invite Mme {P} à apporter l'original, car une photographie du document ne permet pas d'en lire le verso.
+La mention « pour ampliation » accompagne la signature de M. {P}, sans modifier sa qualité de représentant de {ORG}.
+Les représentants de {ORG} contestent uniquement le calendrier ; ils ne demandent pas l'annulation de la décision.
+L'autorité fictive désigne {ORG} comme organisme chargé de centraliser les observations reçues depuis {LOC}.
+Avant de classer la requête, distinguer le lieu de dépôt, {LOC}, de l'organisme cité, {ORG}.
+Sur l'exemplaire conservé par {ORG}, une note de {P} précise que le document a été remis en main propre.
+La liste alphabétique comporte deux lignes successives : {P} ; {P2}. Chacune renvoie à un dossier distinct.
+La commission a demandé à {ORG} une nouvelle traduction de la notice destinée aux habitants de {QUARTER}.
+Ce formulaire de simulation rattache l'établissement {ORG} au pays {COUNTRY}, sans décrire une implantation réelle.
+La demande collective a été déposée au nom de {ORG} ; les signatures individuelles sont réunies dans une annexe séparée.
+Il est demandé à {P} de conserver le coupon détachable jusqu'à ce que {ORG} confirme la réception définitive.
+Le parapheur a circulé de {ORG} à {ORG2} avant de revenir à {LOC} avec une page supplémentaire.
+# professional
+Nous avions prévu une livraison unique ; {ORG} propose maintenant deux arrivages et attend l'arbitrage de {P}.
+Si {P} accepte le nouveau périmètre, {ORG} pourra chiffrer les travaux sans attendre la prochaine réunion.
+Le devis reçu de {ORG} comprend la pose, alors que celui de {ORG2} concerne seulement la fourniture.
+Pendant la fermeture du bureau de {LOC}, les questions urgentes seront transmises directement à {P}.
+Merci de distinguer les remarques de {P} des engagements pris par {ORG} : le compte rendu mélange les deux.
+La proposition de {ORG} répond au besoin immédiat, mais {P} souhaite vérifier les coûts de maintenance sur trois ans.
+Nous conserverons la version annotée par {P2} ; {P} avait travaillé sur un exemplaire devenu obsolète.
+Le changement de fournisseur ne concerne pas {ORG}, qui reste responsable du contrôle à réception.
+À {LOC}, l'équipe de {ORG} a trouvé un accès condamné et a reporté le déchargement au lendemain.
+Le comité attend une estimation de {ORG} avant d'autoriser {P} à réserver le matériel.
+Le contrat cite {ORG} en qualité de sous-traitant, sans lui transférer les obligations de {ORG2}.
+Message à faire suivre à {P} : le colis est complet, mais le certificat demandé par {ORG} manque encore.
+La note de frais de {P} concerne deux déplacements distincts, l'un à {LOC}, l'autre à {LOC2}.
+Notre interlocutrice chez {ORG} demande un schéma lisible plutôt qu'une nouvelle capture de l'écran.
+À la demande de {P}, le compte rendu mentionnera explicitement les réserves formulées par {ORG}.
+La maintenance préventive confiée à {ORG} commencera après le départ du public, selon le créneau validé par {P}.
+Les équipes de {ORG} et de {ORG2} utiliseront le même espace, avec des plages horaires différentes.
+Le document de cadrage conserve la formulation de {P}, car la correction proposée en changeait le sens.
+Une enveloppe portant le nom de {ORG} a été déposée au bureau de {P2} au lieu de celui de {P}.
+Le planning place {P} en binôme avec {P2} pour la première journée, puis prévoit une rotation des équipes.
+Pour ce marché fictif, {ORG} assure la coordination et {P} reste l'unique personne habilitée à valider une modification.
+Le contrôle réalisé à {LOC} a révélé un écart de quantité que {ORG} doit expliquer par écrit.
+Sans engagement de {ORG} sur la date de livraison, nous ne confirmerons pas le déplacement de {P}.
+La fiche de transmission comporte le nom {P}, le destinataire {ORG} et une case distincte pour le motif de l'envoi.
+Le bureau de {LOC} reçoit désormais les commandes de {ORG}, mais ne traite pas ses réclamations.
+Le retour d'expérience préparé par {P} compare les méthodes de {ORG} et de {ORG2}, sans les classer par prix.
+Le document était intitulé « provisoire » lorsque {P} l'a envoyé ; {ORG} l'a pourtant utilisé comme version définitive.
+À compter de la prochaine permanence, {P2} reprendra les tâches que {P} assurait pour {ORG}.
+Le message de {ORG} demande une confirmation de lecture, pas une acceptation du devis joint.
+Après la visite de {LOC}, {P} a recommandé une seconde inspection avec les techniciens de {ORG}.
+Le tableau distingue les heures réalisées par {ORG} de celles réservées à la formation de {P}.
+La mention de {ORG2} dans l'offre de {ORG} ne vaut pas accord de partenariat ; une lettre séparée est nécessaire.
+Au lieu d'envoyer une nouvelle facture, {ORG} transmettra un avoir à l'attention de {P}.
+La réunion commencera par les contraintes de {ORG}, puis {P} présentera les options encore ouvertes.
+Sur le tableau de service, les noms sont affichés côte à côte sans ponctuation : {P} {P2}. Il s'agit bien de deux collègues.
+# conversation
+Tu sais si {P} a finalement trouvé quelqu'un pour reprendre son créneau à {LOC} ? Je peux attendre sa réponse.
+Non, je pensais à {ORG}, pas au petit magasin de la rue ; c'est cet organisme qui avait accepté de nous aider.
+J'ai croisé {P} près du quartier {QUARTER}, mais nous n'avons pas parlé de son dossier.
+Si tu passes à {LOC}, pourrais-tu laisser l'enveloppe destinée à {ORG} au point d'accueil ?
+Attends, {P} et {P2} n'ont pas demandé la même chose : l'une veut un duplicata, l'autre une correction.
+On m'avait parlé de {ORG}, alors j'ai demandé à {P} si cette entreprise pouvait intervenir rapidement.
+Ce n'est pas le trajet vers {LOC} qui m'inquiète ; c'est de ne pas trouver le bureau de {ORG} en arrivant.
+Je n'ai pas oublié {P} : son message était simplement rangé sous le nom de {ORG}.
+Quand {P2} aura fini, dis à {P} que nous l'attendons près de la sortie, sans urgence.
+Le nom exact m'échappait, puis j'ai retrouvé {ORG} écrit au dos du prospectus.
+Tu peux expliquer à {P} que le rendez-vous de {LOC} a été déplacé, mais que son inscription reste valable ?
+À mon avis, {ORG} n'a pas reçu la dernière pièce ; {P} devrait vérifier avant de refaire tout le dossier.
+Nous sommes déjà à {LOC}, alors autant déposer aussi le paquet de {ORG} avant de repartir.
+Je voulais remercier {P} personnellement, et pas seulement envoyer une réponse collective à {ORG}.
+La personne qui m'a rappelé s'est présentée comme {P} ; elle cherchait l'adresse du bureau de {ORG}.
+Tu confonds peut-être le quartier {QUARTER} avec la ville {LOC} : sur le plan, ce sont deux mentions différentes.
+Oui, {P} était là au début ; {P2} est arrivé au moment où nous rangions les chaises.
+Je préfère attendre l'avis de {ORG} plutôt que de faire modifier le document une deuxième fois.
+Le livre dont {P} parlait s'appelle {WORK} ; ce n'était pas le titre du film que nous avions vu ensemble.
+J'avais promis à {P} de rapporter {WORK}, le roman qu'on m'avait prêté pour le trajet.
+Ne raccroche pas : je cherche le papier où {P} a noté le nom de {ORG}.
+On pourrait proposer {LOC} comme point de rencontre, à condition que {ORG} puisse y envoyer quelqu'un.
+Je crois que {P} préfère recevoir la note complète, même si {ORG} ne demande qu'un résumé.
+Ce matin, {ORG} m'a répondu ; hier, c'était seulement un accusé automatique, donc je n'avais rien confirmé.
+Est-ce que Mme {P} viendra elle-même, ou faut-il attendre une personne mandatée par {ORG} ?
+J'ai reconnu le nom {P}, mais pas la signature ; mieux vaut demander confirmation à {ORG}.
+Pour aller à {LOC2}, {P} a choisi de passer par {LOC}, malgré le détour annoncé.
+Le film {WORK}, tu l'as vu jusqu'au bout ? {P} voudrait en discuter après la séance.
+Je ne savais pas que {ORG} avait changé de salle ; heureusement, {P} nous a prévenus à temps.
+Si {P} te pose la question, dis-lui que {ORG} a seulement réservé le matériel, pas confirmé l'événement.
+Tu as bien entendu {P} puis {P2} ? Les deux noms ont été prononcés très vite pendant l'appel.
+J'ai envoyé la photo à {P} pour qu'il reconnaisse l'entrée du bâtiment de {ORG}.
+Entre {LOC} et {LOC2}, je choisirais l'endroit où {ORG} dispose déjà d'un local accessible.
+Le nom de {ORG} est long ; peux-tu me le dicter doucement pendant que je remplis la fiche ?
+Voilà le mot que {P} a laissé : « Je reviens après la pause. Prévenir {ORG} si le colis arrive. »
+# ai_prompt
+Agis comme secrétaire de séance : sépare les demandes de {P} des réponses de {ORG}, puis signale les points restés ouverts.
+À partir du récit ci-dessous, rédige deux versions du courrier à {ORG}, l'une formelle et l'autre adaptée à un échange oral.
+Dans une simulation, {P} négocie avec {ORG}. Propose des questions de clarification sans inventer le contenu du contrat.
+Transforme la description du trajet {LOC}–{LOC2} en étapes numérotées, en conservant les noms géographiques tels qu'ils sont écrits.
+Lis cette note comme un correcteur : le nom {P} ne doit être ni traduit ni remplacé par celui de {P2}.
+Prépare une grille d'entretien pour {ORG} où les questions portent sur la méthode, pas sur les qualités supposées de ses employés.
+Réorganise les observations de {P} en faits, incertitudes et demandes adressées à {ORG} ; n'ajoute aucune conclusion.
+Imagine une affiche pour la projection de {WORK}, film fictif présenté par {ORG}, sans attribuer de réalisateur réel.
+Le récit se situe dans le pays {COUNTRY}. Fais parler {P} sans lui inventer une origine déduite de son patronyme.
+Rends ce passage plus accessible : {ORG} change les horaires de son antenne à {LOC}, mais les dossiers déjà déposés restent valables.
+À partir de ces fragments, reconstruis un message cohérent signé {P} et destiné à {ORG}, sans ajouter de coordonnées.
+Écris un dialogue où {P} demande des précisions à {P2} sur l'offre de {ORG} ; chaque interlocuteur doit garder son rôle.
+Propose un sommaire pour le rapport de {ORG} sur l'accueil du public dans le quartier {QUARTER}.
+Classe ces deux acteurs par rôle dans le texte : {ORG} finance l'opération ; {ORG2} prête simplement une salle.
+Réécris les consignes de {P} sous forme de checklist, tout en conservant l'exception accordée à {ORG}.
+Pour mon exercice de lecture, pose cinq questions sur {WORK}, un roman imaginaire dont je fournis le résumé ensuite.
+Donne un titre neutre au compte rendu de {P}, sans faire croire que {ORG} a déjà approuvé les propositions.
+Crée un formulaire fictif où l'organisation {ORG} et la localité {LOC} occupent des champs distincts.
+Dans ce brouillon, repère les passages où {P} parle en son nom et ceux où il représente {ORG}.
+Simule une relance courtoise après le silence de {ORG}, en rappelant uniquement les éléments fournis par {P}.
+Le document mentionne {P} {P2} comme deux signataires adjacents. Conserve leurs deux noms dans la mise en page finale.
+Explique la différence entre le pays {COUNTRY} cité comme destination et l'organisme {ORG} cité comme destinataire.
+Résume le désaccord entre {ORG} et {ORG2} sans choisir arbitrairement laquelle a raison.
+Convertis en tableau ce programme : accueil à {LOC}, intervention de {P}, présentation de {ORG} et questions du public.
+Rédige la quatrième de couverture du livre fictif {WORK} en t'appuyant seulement sur les notes de {P}.
+Joue le rôle d'un relecteur administratif : indique quelles pièces {P} doit encore transmettre à {ORG} d'après ce texte.
+Écris une réponse à {ORG} précisant que {P} accepte une réunion exploratoire, sans accepter pour autant l'offre commerciale.
+Compare deux itinéraires aboutissant à {LOC}, puis laisse à {P} le choix final sans lui prêter de préférence.
+Le titre du film est `{WORK}`. Garde ses signes internes lorsque tu transformes cette fiche en texte de présentation.
+Prépare un exercice de traduction où les noms {P} et {ORG} restent inchangés entre les deux versions.
+Propose des sous-titres pour une présentation de {ORG} destinée aux habitants de la région {REGION}.
+Reconstitue la chronologie à partir des messages de {P} et {P2}, même si leurs réponses sont présentées dans le désordre.
+Élabore une invitation à une lecture de {WORK}, organisée par {ORG}, en laissant les horaires à compléter.
+Explique cette note à {P} comme à une personne découvrant le dossier, sans simplifier le nom complet de {ORG}.
+Dans cette fiction professionnelle, {ORG} n'est pas un lieu. Réécris le passage pour éviter la confusion avec {LOC}.
+# finance
+Le rapprochement fait apparaître un versement de {ORG} qui n'a pas encore été imputé au compte de projet suivi par {P}.
+La facture établie par {ORG} regroupe deux prestations, mais {P} demande de distinguer les montants avant paiement.
+Dans le scénario comptable, {ORG} rembourse l'avance reçue de {ORG2} après réception de la dernière livraison.
+L'agence de {LOC} conserve la copie du bordereau signé par {P}, tandis que {ORG} reçoit l'original.
+La garantie fournie par {ORG} couvre seulement la phase préparatoire ; {P} doit obtenir un document pour la phase suivante.
+Le justificatif au nom de {P} est complet, sauf la référence du dossier transmis par {ORG}.
+Les écritures de {ORG} indiquent un acompte ; celles de {ORG2} présentent encore la même somme comme une créance ouverte.
+Le règlement ne sera déclenché qu'après validation du service fait par {P} pour le compte de {ORG}.
+Un écart de change est expliqué dans la note de {P}, pas dans la facture commerciale de {ORG}.
+La trésorerie de {ORG} prévoit une réserve pour les dépenses engagées dans le quartier {QUARTER}.
+Le compte rendu financier distingue les fonds propres de {ORG} des contributions recueillies par {ORG2}.
+Avant de rembourser {P}, le service demande pourquoi le reçu porte le nom de {P2}.
+La lettre de garantie mentionne intégralement {ORG}, sans employer l'acronyme utilisé dans les échanges précédents.
+Un financement en plusieurs tranches permettrait à {ORG} de maintenir la permanence de {LOC} pendant les travaux.
+Le budget annoté par {P} réserve une ligne aux frais de transport entre {LOC} et {LOC2}.
+La banque fictive {ORG} refuse de rapprocher deux opérations sur la seule ressemblance des noms {P} et {P2}.
+Le procès-verbal indique que {ORG} a approuvé le budget, sous réserve des corrections proposées par {P}.
+Pour ce cas pédagogique, {ORG} facture un service à {ORG2} sans percevoir immédiatement le montant dû.
+L'annexe situe la dépense dans le pays {COUNTRY} ; le bénéficiaire contractuel reste l'organisation {ORG}.
+Un avoir de {ORG} compense une partie de la facture que {P} avait déjà soumise à validation.
+Les pièces présentées par {P} justifient la dépense, mais ne prouvent pas que {ORG} a reçu le paiement.
+Le comité financier invite {ORG} à expliquer l'écart entre la prévision initiale et la commande validée par {P}.
+La subvention accordée à {ORG} ne peut pas être transférée automatiquement au partenaire {ORG2}.
+Une double saisie apparaît sous les noms {P} et {P2} ; le contrôleur doit vérifier qu'il ne s'agit pas de deux bénéficiaires différents.
+Le relevé de synthèse ne reproduit pas les numéros de compte : il cite seulement {ORG} et la personne habilitée, {P}.
+La convention de prêt signée par {ORG} prévoit une période de grâce avant le premier remboursement.
+Le livre fictif {WORK} sert d'exemple dans l'exercice : {ORG} avance les frais d'impression puis les récupère sur les ventes.
+Une provision pour transport a été ajoutée au budget de {ORG} après le déplacement de {P} à {LOC}.
+Le devis corrigé porte le même nom, {ORG}, mais un périmètre plus réduit que celui examiné par {P}.
+Le service achats de {ORG} attend une attestation de {ORG2} avant de libérer la retenue de garantie.
+La signature de Dr {P} confirme uniquement la réception du matériel, sans autoriser une modification du budget de {ORG}.
+Pour la clôture, {P} doit retrouver la pièce qui relie le versement de {ORG} à l'action menée à {LOC}.
+L'organisme {ORG} conserve un solde inutilisé ; sa note explique pourquoi il ne sera pas dépensé avant la fin du programme.
+La simulation compare un financement porté par {ORG} à un financement partagé avec {ORG2}, sans recommander de produit réel.
+Le contrôleur demande à {P} un tableau séparant l'engagement juridique de {ORG} et les sommes déjà versées.
+# mobile_money
+Au guichet de {LOC}, {P} présente un reçu du service {ORG} dont le statut reste en attente dans cette simulation.
+Le distributeur de {ORG} a expliqué à {P} qu'un message reçu ne suffisait pas à confirmer la disponibilité des fonds.
+Dans le journal de rapprochement, {ORG} distingue le dépôt effectué par {P} du retrait demandé ensuite par {P2}.
+La formation de {ORG} utilise un portefeuille fictif pour montrer à {P} la différence entre solde disponible et opération en cours.
+L'agent établi dans le quartier {QUARTER} transmet à {ORG} une réclamation au nom de {P}.
+Pour annuler le transfert simulé, {P} doit attendre que {ORG} termine la vérification du destinataire déclaré.
+Le numéro de ticket n'est pas un nom de personne ; le client de cet exercice est {P}, et l'opérateur est {ORG}.
+Une affiche de {ORG} demande de comparer le nom affiché, {P}, au nom prévu sur la fiche de formation.
+Le superviseur de {ORG} relit avec {P} les étapes qui ont précédé le double débit apparent.
+La boutique de {LOC} distribue les services de {ORG}, mais les réclamations sont instruites par une équipe distincte.
+Dans ce dialogue d'entraînement, {P} signale à {ORG} un dépôt effectué pour {P2}, sans fournir de données bancaires réelles.
+Le reçu comporte le nom de {ORG} et celui de {P} ; la ville {LOC} apparaît dans une rubrique différente.
+Avant de fermer le ticket, {ORG} demande à {P} de confirmer le montant attendu, pas de communiquer un code secret.
+L'atelier animé par {ORG} présente le parcours d'un paiement marchand dans le pays {COUNTRY}.
+La notice remise à {P} distingue l'application de consultation du service financier {ORG} qui exécute l'opération.
+Un agent de {ORG} accompagne {P} dans un exercice où le portefeuille est crédité après un délai volontairement simulé.
+Le rapport de {ORG} compare les incidents signalés à {LOC} et à {LOC2}, sans identifier de véritables clients.
+Au moment de confirmer, {P} remarque que le nom {P2} ne correspond pas au bénéficiaire prévu dans l'exercice.
+La médiation entre {P} et {ORG} porte sur le délai annoncé, non sur l'existence du versement.
+L'opérateur {ORG} fournit une fiche pédagogique que {P} doit lire avant de commencer le parcours de démonstration.
+Le commerçant fictif {ORG} accepte un paiement traité par {ORG2} et conserve un justificatif séparé de sa facture.
+La consigne de {ORG} impose à {P} de vérifier le statut final avant de remettre les marchandises.
+Le point de service du quartier {QUARTER} signale à {ORG} que plusieurs notifications arrivent dans le désordre.
+Pour sa démonstration, {P} choisit {ORG} comme opérateur émetteur et {ORG2} comme service de réception.
+Une erreur de saisie concerne le nom de {P}, mais {ORG} précise que le ticket ne sera pas clôturé avant correction.
+Le support de {ORG} répond à {P} par étapes : vérifier l'historique, relever le statut, puis reprendre contact si nécessaire.
+La tournée des agents de {ORG} passe par {LOC} avant de rejoindre la région {REGION} pour une session de formation.
+Le tableau de simulation oppose une demande créée par {P} à une demande réellement exécutée par {ORG}.
+En cas de contestation, {ORG} demande à {P} de conserver le reçu original et une description chronologique de l'incident.
+L'association {ORG} collecte des contributions via le service {ORG2}, sous la supervision de {P}.
+Le compte rendu de l'atelier cite {P} comme formatrice et {ORG} comme partenaire chargé de fournir les comptes de démonstration.
+L'agent a lu successivement {P} {P2} sur deux reçus différents ; les deux bénéficiaires ne doivent pas être fusionnés.
+La fiche de {ORG} explique qu'un identifiant d'opération doit être recopié exactement, même lorsque le client {P} change de téléphone.
+Le service {ORG} confirme la résolution du ticket ouvert à {LOC}, mais {P} souhaite encore obtenir une explication écrite.
+Le scénario se termine lorsque {P} et {ORG} constatent le même statut final sur leurs deux supports de suivi.
+# technical
+Le journal de déploiement cite {P} comme responsable de la validation, tandis que {ORG} héberge l'environnement de démonstration.
+Dans le fichier de configuration, la valeur du champ responsable est « {P} » ; le nom de variable reste un simple identifiant.
+L'équipe juridique de {BRAND_ORG} répond au courrier fictif de {ORG}, sans intervenir sur le fonctionnement du logiciel installé.
+Le serveur utilisé par {ORG} dessert l'antenne de {LOC} ; son nom technique ne doit pas être confondu avec ce lieu.
+La revue de code menée par {P} porte sur un connecteur destiné à {ORG}, pas sur les données d'un client réel.
+Une capture montre le champ organisation rempli avec {ORG} ; {P} demande que l'exemple reste entièrement fictif.
+Le paquet logiciel {BRAND} est installé localement, mais le contrat de support a été signé par {ORG}.
+La requête de test conserve le nom {P} comme chaîne de caractères pour vérifier que les accents survivent à la conversion.
+Le connecteur de {ORG} renvoie une erreur quand {P} soumet le formulaire depuis l'antenne de {LOC}.
+Le champ `titre` contient {WORK}, titre d'un roman fictif ; son apparence dans un fichier technique ne change pas la nature de la mention.
+Dans l'API de démonstration, {ORG} est une valeur de l'attribut client, alors que le nom de cet attribut n'est pas une organisation.
+La réunion entre {P} et {ORG} porte sur les droits d'accès, sans discussion de mots de passe réels.
+Le ticket signé {P} demande de conserver les espaces internes du nom {ORG} lors de l'export.
+Une liste de signataires doit afficher {P} puis {P2}, même si les deux noms arrivent dans un seul champ du formulaire.
+L'environnement de {ORG} utilise {TERM} ; {P} a documenté la procédure de reprise après une panne.
+Le paramètre de localisation vaut {LOC}, tandis que le paramètre de région contient {REGION} dans cet exemple.
+Le service technique de {ORG} a séparé les données de test fournies par {P} des journaux de fonctionnement.
+Le nom du film {WORK} sert à tester le moteur de recherche interne que {ORG} prépare pour une médiathèque fictive.
+Un test vérifie que la valeur `{P}` ne perd ni apostrophe ni trait d'union pendant sa transmission à {ORG}.
+La documentation de {ORG} cite {BRAND} comme outil logiciel et {P} comme personne chargée de sa mise en place.
+Les développeurs de {ORG} ont reproduit l'incident décrit par {P} sur une copie locale dépourvue de données privées.
+Le schéma oppose le nom d'entreprise {ORG} au code de version {CODE}, qui n'identifie aucune entité cible.
+Pour le prototype de {ORG}, {P} remplace la ville affichée par {LOC} afin d'illustrer une recherche géographique.
+Le responsable de {BRAND_ORG} et {P} discutent d'un partenariat fictif ; ici la marque désigne bien l'organisation.
+Le fichier de tests contient le titre {WORK} et le nom {P} dans deux champs distincts, afin de vérifier leurs frontières.
+Le contrat entre {ORG} et {ORG2} précise qui conserve les sauvegardes et qui valide leur restauration.
+Le guide rédigé par {P} pour {ORG} interdit d'interpréter une valeur manquante comme un nom d'organisation.
+La clé `auteur` et la valeur `{P}` ne jouent pas le même rôle dans le document que {ORG} veut exporter.
+La démo de {ORG} situe un incident fictif dans le quartier {QUARTER}, sans fournir de coordonnées ni de données de terrain.
+Le code traite {WORK} comme le titre exact d'un livre ; {P} demande de ne pas le remplacer par une traduction automatique.
+À la revue, {P} signale que {ORG} apparaît deux fois dans le résultat parce que deux mentions étaient présentes dans la source.
+L'application utilisée à {LOC} conserve {ORG} comme nom du gestionnaire, même lorsque le thème graphique est modifié.
+Le document de {ORG} contient un exemple {TERM} puis un paragraphe signé {P} ; seuls les noms propres ont une annotation NER cible.
+Le formulaire distingue l'organisation {ORG}, la personne {P} et le lieu {LOC}, même lorsque toutes les valeurs sont en capitales à l'écran.
+Le simulateur associe le code {CODE} à {ORG} ; ce code reste un identifiant technique et non une seconde organisation.
+# cultural
+La séance consacrée au film {WORK} commence par une présentation de {P}, suivie d'un échange avec le public.
+Le livre {WORK} a été choisi par {ORG} pour un atelier de lecture sans lien avec une œuvre réelle.
+Au catalogue de la médiathèque fictive, {WORK} figure comme roman et non comme nom d'association.
+Le personnage imaginé par {P} découvre {WORK}, un vieux livre qui sert de point de départ à l'histoire.
+Une affiche de {ORG} annonce une projection de {WORK} dans le quartier {QUARTER}.
+Le titre {WORK} est cité sur la couverture ; le nom {P} apparaît uniquement dans les remerciements de cet exemple fictif.
+La discussion animée par {P} porte sur la construction du récit dans le film {WORK}, pas sur sa réception commerciale.
+Pour la vitrine de {ORG}, le roman {WORK} sera présenté ouvert à une page sans texte reproduit ici.
+Le court métrage {WORK} est mentionné dans le programme préparé à {LOC} par {ORG}.
+Une note de {P} recommande de conserver l'article initial du titre {WORK} lorsqu'on classe ce livre.
+Le titre du livre est inscrit entre guillemets : « {WORK} ». Les guillemets ne font pas partie de son nom.
+Le film fictif {WORK} et le livre fictif {WORK2} portent des titres différents ; aucune adaptation n'est supposée.
+Dans le cahier de lecture de {P}, {WORK} apparaît comme un roman déjà lu, accompagné d'une appréciation très courte.
+L'association {ORG} propose une lecture collective de {WORK} avant la rencontre prévue à {LOC}.
+Le bibliothécaire a demandé à {P} de recopier le titre {WORK} exactement, avec ses signes internes.
+La fiche du documentaire {WORK} a été transmise par {ORG} à la salle partenaire de {LOC}.
+Une conversation entre {P} et {P2} compare deux interprétations du roman {WORK}, sans citer de passage du livre.
+Le carnet porte simplement « livre : {WORK} » ; il ne donne ni date de publication ni nom d'éditeur.
+Le festival fictif soutenu par {ORG} réserve sa dernière séance au film {WORK}, présenté par {P}.
+Le titre {WORK} désigne ici une œuvre, même si certains de ses mots peuvent aussi être des noms communs.
+À {LOC}, une table ronde organisée par {ORG} prendra le livre {WORK} comme support de discussion.
+Dans le récit inventé pour cet exercice, {P} offre {WORK}, un roman, à {P2} avant son départ.
+Le feuillet de {ORG} mentionne un seul film, {WORK}, puis donne des informations pratiques sans autre titre d'œuvre.
+Le dossier de presse fictif distingue le film {WORK} de l'organisme qui le présente, {ORG}.
+Une affiche abîmée laisse encore lire {WORK}, titre du documentaire projeté la veille dans le quartier {QUARTER}.
+Le titre `{WORK}` apparaît dans une commande de recherche, mais la phrase désigne explicitement le livre correspondant.
+Le roman {WORK} sert d'exemple au cours de {P}, dont les participants travaillent à {LOC}.
+Dans la bibliographie imaginaire de {ORG}, {WORK} précède {WORK2} ; chacun constitue une entrée distincte.
+Le message de {P} cite {WORK} comme titre d'un film à discuter, sans préciser s'il l'a apprécié.
+La couverture de {WORK}, livre fictif, affiche aussi le nom de l'association partenaire {ORG}.
+Le document intitulé « choix de séance » retient {WORK} comme film principal et demande à {P} de préparer les questions.
+À la fin de la rencontre, {ORG} prête plusieurs exemplaires du roman {WORK} aux personnes inscrites.
+Le titre {WORK} doit rester complet dans le sous-titrage de la présentation réalisée par {P} pour {ORG}.
+Une étagère porte le nom du quartier {QUARTER} ; le livre posé dessus s'intitule {WORK}, ce qui constitue une autre entité.
+Dans l'exercice de catalogage, {P} relève successivement le titre {WORK}, le lieu {LOC} et l'organisme prêteur {ORG}.
+# hard_negative_technical
+Le test {CODE} vérifie qu'une réponse HTTP sans contenu conserve un statut valide même lorsque le client attend un objet JSON.
+Une requête REST peut réussir sans provoquer de changement ; l'exercice {CODE} demande de distinguer lecture et modification.
+Dans le cas {CODE}, le JWT est volontairement absent afin de vérifier le comportement de l'écran lorsque la session expire.
+L'API de démonstration du lot {CODE} n'utilise que des valeurs factices et ne contient aucun nom de personne.
+Le champ UUID du scénario {CODE} sert de clé technique ; sa rareté ne transforme pas sa valeur en nom propre.
+La capture du cas {CODE} masque une adresse MAC et montre seulement la différence entre interface active et interface désactivée.
+Pendant l'essai {CODE}, le VPN reste coupé pour que les échanges de démonstration ne quittent pas la machine locale.
+Les rubriques BIC et SWIFT du formulaire {CODE} sont des libellés génériques laissés sans valeur bancaire réelle.
+La configuration Docker du lot {CODE} limite la mémoire disponible ; elle ne désigne pas ici une société ou son personnel.
+Le compilateur Java signale une parenthèse manquante dans l'exemple {CODE}, avant même l'exécution du programme.
+Le fichier Python associé à {CODE} contient une fonction vide, un commentaire et une valeur de retour constante.
+Le composant React de l'essai {CODE} affiche un compteur ; aucun texte de l'interface n'identifie une personne ou une organisation.
+Le démarrage Spring Boot du cas {CODE} échoue parce que deux paramètres de configuration utilisent le même port local.
+La requête MySQL utilisée dans {CODE} compte des lignes fictives sans consulter de table de clients.
+Le convertisseur PDF du test {CODE} conserve les pages blanches afin de ne pas décaler les numéros de section.
+Une notification SMS fictive est affichée dans {CODE}, mais aucun message n'est transmis à un téléphone.
+La documentation de {TERM} emploie des noms communs pour expliquer un mécanisme ; elle ne présente aucune organisation partenaire.
+Dans cette notice, {TERM} est cité comme technologie et non comme équipe, entreprise ou service chargé d'une démarche.
+Le test {CODE} compare deux versions de bibliothèque ; les chiffres après le point indiquent une version, pas une date de naissance.
+La variable {CODE} contient une chaîne vide, puis une valeur nulle, pour vérifier que ces deux états restent distincts.
+Une option appelée {CODE} active une branche du programme ; ce nom inventé n'est attribué à aucune personne.
+La commande de démonstration écrit {CODE} dans un fichier temporaire, sans accéder au carnet d'adresses de la machine.
+Le paramètre {CODE} représente une limite de pagination, même si son nom est écrit entièrement en capitales.
+L'en-tête Content-Type est absent dans la fixture {CODE} ; le parseur doit produire une erreur lisible plutôt qu'un nom d'entité.
+Le scénario {CODE} utilise TLS et DNS comme termes de protocole, sans citer d'opérateur ni de fournisseur.
+Les formats YAML et TOML sont comparés dans la fiche {CODE} uniquement sur leur manière de représenter une liste.
+Le journal de {CODE} répète OPTIONS avant chaque requête, parce que le navigateur effectue une vérification préalable.
+L'exemple {CODE} contient une expression XPath, une indentation irrégulière et aucun nom géographique.
+Le module {BRAND} est désinstallé dans l'environnement {CODE} ; la phrase concerne le logiciel, pas l'entreprise portant ce nom.
+Dans le test {CODE}, UTF-8 et UTF-16 désignent des encodages, tandis que SHA-256 désigne un algorithme.
+Le champ Passeport du formulaire {CODE} est un intitulé vide ; aucun document ni titulaire réel n'est décrit.
+Le bouton Exporter reste grisé dans {CODE} tant que la liste est vide, même si son libellé commence par une majuscule.
+Les mots Admin et Support de l'écran {CODE} désignent des rôles génériques, pas des organismes nommés.
+La référence {CODE} apparaît dans une pile d'erreur à côté d'un numéro de ligne ; elle ne désigne pas un lieu.
+L'exercice {CODE} demande une sortie Markdown contenant seulement des titres de sections génériques et des cases à cocher.
+# hard_negative_ordinary
+Sur l'étiquette {CODE}, le mot Rose décrit une couleur de tissu ; aucune personne n'est mentionnée dans cette observation.
+La rubrique {CODE} emploie Pierre pour parler d'un matériau de construction, sans lui attribuer d'action humaine.
+Dans la phrase classée {CODE}, Marine qualifie une nuance de bleu et ne sert pas de prénom.
+L'exercice {CODE} demande d'employer Clément comme adjectif décrivant le temps, et non comme nom d'un personnage.
+Le mot {COMMON} est présenté comme un élément de vocabulaire dans cette fiche, sans référent humain ni géographique.
+La première lettre de {COMMON} est capitale parce que le mot ouvre une ligne de l'exercice, pas parce qu'il désigne quelqu'un.
+L'échantillon {CODE} oppose une orange entière à une orange pressée ; il n'y est question d'aucune marque.
+Le panneau {CODE} indique seulement Accueil et Sortie, deux mots fonctionnels qui ne nomment pas des organisations.
+Dans la note {CODE}, la banque est un établissement non nommé et le directeur une fonction sans titulaire identifié.
+L'annonce {CODE} recherche une association disponible, mais ne cite le nom d'aucune association existante ou fictive.
+Le groupe nominal Service Financier du formulaire {CODE} décrit une rubrique générique, sans dénomination propre.
+La case Direction Générale de {CODE} est un titre de fonction collective, pas le nom d'une administration particulière.
+Dans le fragment {CODE}, l'université n'est pas nommée ; elle apparaît seulement comme type d'établissement possible.
+Le texte {CODE} mentionne une ville, un quartier et une région, mais laisse volontairement leurs noms à compléter.
+Le mot {COMMON} est répété trois fois pour comparer des polices, sans raconter un événement ni présenter un acteur.
+La ligne {CODE} contient les intitulés Nom, Prénom et Organisme ; ce sont des champs vides, pas des valeurs renseignées.
+Le document {CODE} parle d'un livre sans en donner le titre, puis d'un film dont le titre manque également.
+La phrase {CODE} décrit une grue près d'un mur et ne permet de nommer ni chantier ni entreprise.
+Dans la fiche {CODE}, le printemps désigne une saison et le crédit une somme disponible, sans référence à une enseigne.
+La consigne {CODE} demande de souligner le mot Patron lorsqu'il désigne un modèle de couture, pas une personne.
+Le titre de section {COMMON} sert à classer du vocabulaire courant ; il n'est présenté ni comme livre ni comme film.
+L'intitulé {CODE} appartient à un exercice de classement et ne doit pas être interprété comme un sigle d'organisation.
+La note {CODE} décrit une équipe anonyme, ses tâches et son horaire, mais aucun de ses membres n'est nommé.
+Dans l'exemple {CODE}, la signature est remplacée par un trait vide ; le texte ne donne aucune identité à reconstituer.
+Le mot {COMMON} figure entre guillemets pour qu'on examine son orthographe, sans désigner une œuvre ou une personne.
+L'annonce {CODE} évoque un opérateur mobile générique et un guichet non localisé, sans citer de marque.
+La liste {CODE} contient seulement des quantités, des unités et des catégories de fournitures non nommées.
+La mention {COMMON} est un choix de couleur dans un menu fictif ; elle n'attribue de nationalité à personne.
+Le texte {CODE} explique la différence entre une capitale géographique et une lettre capitale, sans nommer de ville.
+La scène {CODE} montre un berger et un troupeau ; aucun nom de personne ou de lieu n'est donné.
+Le mot {COMMON} a été découpé en syllabes pour un exercice sonore, sans association avec une identité.
+La note {CODE} décrit un conseil communal anonyme ; la majuscule initiale de Conseil ne crée pas une dénomination propre.
+Le feuillet {CODE} comporte une phrase en majuscules pour attirer l'attention, mais tous ses mots restent des noms communs.
+Dans le jeu de rôle {CODE}, un client et une agente discutent sans se présenter et sans nommer leur établissement.
+L'exemple {CODE} demande de conserver un espace libre à la place du nom du destinataire, car aucune personne n'a été choisie.
+# short_notes
+Voix off prévue : {P}.
+Portage juridique assuré par {ORG}.
+Escalier côté {QUARTER} inaccessible.
+Épreuve de couverture : {WORK}.
+Contreseing attendu de {P}.
+Planche-contact prêtée par {ORG}.
+Escale supprimée : {LOC}.
+Roman au pilon : {WORK}.
+Permanence reprise par {P}.
+Maître d'ouvrage fictif : {ORG}.
+Tournage déplacé vers {LOC}.
+Sous-titrage du film {WORK} achevé.
+Correspondance sous pli pour {P}.
+Acquisition portée par {ORG}.
+Couloir vers {QUARTER} fermé.
+Livre manquant : {WORK}.
+Régie confiée à {P}.
+Coproduction fictive avec {ORG}.
+Quai de départ : {LOC}.
+Roman proposé : {WORK}.
+Interprétation consécutive par {P}.
+Fonds documentaire légué à {ORG}.
+Prélèvement fictif près de {LOC}.
+Doublage du film {WORK} reporté.
+Visioconférence animée par {P}.
+Autorisation sollicitée auprès de {ORG}.
+Point de repli : {LOC}.
+Livre relié sous le titre {WORK}.
+Transmission réservée à {P} et {P2}.
+Co-signature de {ORG} et {ORG2}.
+# long_documents
+Le dossier a été ouvert lorsque {P} a demandé à {ORG} une intervention à {LOC}. L'équipe a d'abord proposé une simple visite, puis a constaté que le besoin était plus large. Dans la version révisée de la convention, {ORG} s'engage à remettre un diagnostic écrit avant toute commande. {P} conservera les deux versions afin que les modifications restent compréhensibles lors de la réunion de clôture.
+Au début de la séance, {P} pensait que {ORG} avait déjà validé le calendrier. Une lecture collective du courrier a montré qu'il s'agissait seulement d'un accord de principe. Les participants ont donc séparé les éléments acquis des questions encore ouvertes, puis demandé à {P2} de préparer une synthèse. Celle-ci sera relue par {ORG} avant d'être communiquée aux personnes absentes.
+Le projet imaginé pour cet exercice concerne le quartier {QUARTER}. {ORG} met une salle à disposition, tandis que {ORG2} prête du matériel sans participer à l'organisation des séances. Pour éviter une confusion sur les responsabilités, {P} propose un document distinguant les engagements de chacun. Aucun de ces engagements ne doit être présenté comme un fait réel concernant une organisation existante.
+La bibliothèque fictive prépare une rencontre autour du roman {WORK}. {P} avait initialement prévu une lecture seule, mais {ORG} a proposé d'ajouter un échange avec les participants. Le programme comporte désormais une présentation, une discussion et un temps de consultation des exemplaires. Le nom du livre doit rester complet sur tous les supports, même lorsque la place disponible dans la mise en page est réduite.
+Le rapport de {ORG} compare l'accueil organisé à {LOC} et celui organisé à {LOC2}. Les horaires, les contraintes d'accès et le nombre de salles disponibles diffèrent, ce qui empêche une comparaison directe des impressions recueillies. {P} recommande de décrire ces différences avant d'interpréter les réponses. Le document final devra conserver les réserves exprimées par {P2}, sans les réduire à une simple opposition au projet.
+Dans cette simulation financière, {ORG} reçoit une avance destinée à préparer une formation. {P} constate ensuite qu'une facture couvre aussi une prestation qui n'avait pas été prévue. Plutôt que de répartir arbitrairement le montant, le service demande un document corrigé. L'avance reste enregistrée séparément jusqu'à ce que {ORG} transmette une ventilation permettant de comprendre ce qui a réellement été commandé dans le scénario.
+Une démonstration de paiement mobile met en scène {P} et l'opérateur {ORG}. Le premier écran annonce la prise en compte de la demande, mais le second montre encore un statut intermédiaire. La formatrice explique que ces informations ne sont pas contradictoires. Le reçu définitif sera produit à la fin de la simulation ; il ne faut donc pas transformer immédiatement l'accusé de réception en preuve de règlement.
+Le document technique de {ORG} décrit un formulaire où {P} renseigne un nom d'organisation et une localité. Les données passent ensuite par plusieurs transformations avant d'être affichées. L'objectif du test est de vérifier que les accents, les espaces internes et les signes de ponctuation appartenant aux noms sont conservés. La ville choisie, {LOC}, sert uniquement à illustrer le fonctionnement de la recherche.
+Au terme de sa mission, {P} remet à {ORG} un compte rendu contenant les observations faites dans la région {REGION}. Certaines remarques portent sur l'organisation matérielle, d'autres sur la circulation de l'information. Le lecteur doit pouvoir distinguer ces deux niveaux sans attribuer toutes les difficultés à une personne. La conclusion réserve explicitement les points qui nécessitent encore une vérification documentaire.
+La projection du film fictif {WORK} devait avoir lieu à {LOC}. Après un problème d'accès à la salle, {ORG} a proposé un autre espace, mais le matériel n'y était pas encore disponible. {P} a donc rédigé un message expliquant le report et les démarches en cours. Le message ne promet aucune nouvelle date tant que l'ensemble des conditions pratiques n'a pas été confirmé.
+Le courrier adressé à {ORG} a été signé par {P} et {P2}. Les deux signataires défendent la même demande, mais présentent des observations différentes sur les événements précédents. Pour préparer la réponse, le secrétariat établit une chronologie commune puis conserve un encadré pour les points de désaccord. Les noms doivent rester associés à leurs observations respectives, même dans une version fortement abrégée du document.
+Le centre de formation fictif {ORG} veut préparer une session à {LOC} sans supposer que toutes les personnes disposent du même matériel. {P} propose de commencer par une démonstration collective, puis de prévoir un exercice en petits groupes. Cette organisation doit être décrite avant la liste des ressources nécessaires, afin que le lecteur comprenne pourquoi certains équipements sont partagés plutôt qu'attribués individuellement.
+Une note de {P} accompagne le livre {WORK} prêté par {ORG}. Elle indique quelles pages ont servi à l'atelier, mais aucun passage du livre n'est reproduit dans le dossier. Le retour de l'exemplaire dépend du calendrier de la prochaine rencontre. Le secrétariat demande seulement de garder la note avec le volume pour éviter de perdre le lien entre l'objet prêté et son usage pédagogique.
+Dans l'exemple administratif situé dans le pays {COUNTRY}, {ORG} centralise les demandes avant de les transmettre à {ORG2}. Une pièce manquante ne provoque pas automatiquement un rejet : elle suspend l'instruction jusqu'à réception du complément. {P} doit expliquer cette distinction dans une notice courte, puis vérifier que le formulaire permet de suivre séparément la date de dépôt et la date à laquelle le dossier devient complet.
+Le bilan de {ORG} mentionne plusieurs déplacements de {P} entre {LOC} et {LOC2}. Le tableau ne suffit toutefois pas à comprendre pourquoi certains trajets ont été répétés. Une annexe décrit les rendez-vous reportés, les documents oubliés et les visites supplémentaires demandées par le partenaire. L'objectif est de rendre la dépense intelligible sans transformer chaque déplacement en preuve automatique d'une prestation achevée.
+Pour corriger le formulaire de {ORG}, {P} compare une saisie manuelle à une importation depuis un fichier. Les deux chemins produisent la même apparence à l'écran, mais l'un ajoute un espace à la fin du nom. Le test doit donc porter sur la valeur conservée, et pas seulement sur une capture. Une seconde vérification contrôlera les noms contenant une apostrophe ou un trait d'union.
+La discussion sur le film {WORK} réunit {P}, {P2} et plusieurs personnes non nommées. Chacune propose une lecture différente de la dernière scène, sans prétendre connaître l'intention de l'auteur. Le compte rendu demandé par {ORG} doit restituer cette pluralité et éviter une conclusion artificiellement unanime. Les désaccords sont conservés comme des observations de lecture, non comme des erreurs à corriger.
+Le projet de {ORG} utilise une salle située dans le quartier {QUARTER}. Le plan annexé au contrat est ancien et ne montre pas une entrée récemment condamnée. Lors de la visite, {P} relève cette différence et propose une nouvelle description du parcours. Le contrat reste inchangé sur les autres points, mais l'annexe d'accès devra être remplacée avant l'arrivée du public.
+Dans le dossier de partenariat, {ORG} et {ORG2} ont employé deux expressions différentes pour désigner la même étape. {P} demande de ne pas choisir une formulation sans explication. Une version commune sera accompagnée d'une table de correspondance afin que les documents précédents restent lisibles. Cette table ne doit pas faire disparaître les réserves formulées au moment des échanges initiaux.
+Le texte de présentation préparé par {P} associe le roman {WORK} à une rencontre organisée par {ORG}. Une première version pouvait laisser croire que l'organisme avait publié le livre, alors qu'il accueille seulement la discussion dans cette fiction. La nouvelle version explicite les rôles avant de présenter le programme. Le titre de l'œuvre et le nom de l'organisation restent deux mentions distinctes.

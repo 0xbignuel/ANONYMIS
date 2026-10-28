@@ -1,0 +1,813 @@
+[
+  {
+    "id": "person_african_002",
+    "kind": "label",
+    "expected": {
+      "text": "Sena Amouzou",
+      "label": "PERSONNE",
+      "start": 19,
+      "end": 31
+    },
+    "predicted": {
+      "text": "Sena Amouzou",
+      "label": "LIEU",
+      "start": 19,
+      "end": 31,
+      "source": "NER",
+      "score": 0.9991773962974548
+    }
+  },
+  {
+    "id": "person_african_005",
+    "kind": "label",
+    "expected": {
+      "text": "Essozimna Banlé",
+      "label": "PERSONNE",
+      "start": 30,
+      "end": 45
+    },
+    "predicted": {
+      "text": "Essozimna Banlé",
+      "label": "LIEU",
+      "start": 30,
+      "end": 45,
+      "source": "NER",
+      "score": 0.9367977380752563
+    }
+  },
+  {
+    "id": "person_african_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Akouvi Sélom",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 12
+    },
+    "predicted": null
+  },
+  {
+    "id": "person_african_017",
+    "kind": "boundary",
+    "expected": {
+      "text": "Awa-Marie Konaté",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 16
+    },
+    "predicted": {
+      "text": "wa-Marie Konaté",
+      "label": "PERSONNE",
+      "start": 1,
+      "end": 16,
+      "source": "NER",
+      "score": 0.975365936756134
+    }
+  },
+  {
+    "id": "person_african_019",
+    "kind": "label",
+    "expected": {
+      "text": "Bintou Camara",
+      "label": "PERSONNE",
+      "start": 40,
+      "end": 53
+    },
+    "predicted": {
+      "text": "Bintou Camara",
+      "label": "LIEU",
+      "start": 40,
+      "end": 53,
+      "source": "NER",
+      "score": 0.9986226558685303
+    }
+  },
+  {
+    "id": "person_african_024",
+    "kind": "boundary",
+    "expected": {
+      "text": "Ayélé Akakpo",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 12
+    },
+    "predicted": {
+      "text": "Ayélé",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 5,
+      "source": "NER",
+      "score": 0.8103774189949036
+    }
+  },
+  {
+    "id": "person_other_011",
+    "kind": "boundary",
+    "expected": {
+      "text": "Rémi Chastel",
+      "label": "PERSONNE",
+      "start": 19,
+      "end": 31
+    },
+    "predicted": {
+      "text": "émi Chastel",
+      "label": "PERSONNE",
+      "start": 20,
+      "end": 31,
+      "source": "NER",
+      "score": 0.958142101764679
+    }
+  },
+  {
+    "id": "person_other_012",
+    "kind": "boundary",
+    "expected": {
+      "text": "Héloïse Marchand",
+      "label": "PERSONNE",
+      "start": 32,
+      "end": 48
+    },
+    "predicted": {
+      "text": "éloïse Marchand",
+      "label": "PERSONNE",
+      "start": 33,
+      "end": 48,
+      "source": "NER",
+      "score": 0.9145528674125671
+    }
+  },
+  {
+    "id": "person_other_013",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": ".",
+      "label": "PERSONNE",
+      "start": 1,
+      "end": 2,
+      "source": "NER",
+      "score": 0.7297616600990295
+    }
+  },
+  {
+    "id": "person_other_034",
+    "kind": "boundary",
+    "expected": {
+      "text": "Chloé-Marine Gauthier",
+      "label": "PERSONNE",
+      "start": 25,
+      "end": 46
+    },
+    "predicted": {
+      "text": "Marine Gauthier",
+      "label": "PERSONNE",
+      "start": 31,
+      "end": 46,
+      "source": "NER",
+      "score": 0.9926741719245911
+    }
+  },
+  {
+    "id": "org_african_007",
+    "kind": "boundary",
+    "expected": {
+      "text": "Institut des métiers du Golfe",
+      "label": "ORGANISATION",
+      "start": 32,
+      "end": 61
+    },
+    "predicted": {
+      "text": "Institut",
+      "label": "ORGANISATION",
+      "start": 32,
+      "end": 40,
+      "source": "NER",
+      "score": 0.7122014164924622
+    }
+  },
+  {
+    "id": "org_african_014",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Centre régional de formation de Sokodé",
+      "label": "ORGANISATION",
+      "start": 20,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Sokodé",
+      "label": "LIEU",
+      "start": 52,
+      "end": 58,
+      "source": "NER",
+      "score": 0.9899448752403259
+    }
+  },
+  {
+    "id": "org_african_018",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Union des artisans de Tsévié",
+      "label": "ORGANISATION",
+      "start": 17,
+      "end": 45
+    },
+    "predicted": {
+      "text": "Tsévié",
+      "label": "LIEU",
+      "start": 39,
+      "end": 45,
+      "source": "NER",
+      "score": 0.9956228137016296
+    }
+  },
+  {
+    "id": "org_african_020",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Maison des initiatives de Kpalimé",
+      "label": "ORGANISATION",
+      "start": 25,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Kpalimé",
+      "label": "LIEU",
+      "start": 51,
+      "end": 58,
+      "source": "NER",
+      "score": 0.9634270668029785
+    }
+  },
+  {
+    "id": "org_other_009",
+    "kind": "boundary",
+    "expected": {
+      "text": "Fondation des Horizons Solidaires",
+      "label": "ORGANISATION",
+      "start": 14,
+      "end": 47
+    },
+    "predicted": {
+      "text": "Horizons Solidaires",
+      "label": "ORGANISATION",
+      "start": 28,
+      "end": 47,
+      "source": "NER",
+      "score": 0.9300996661186218
+    }
+  },
+  {
+    "id": "org_other_014",
+    "kind": "boundary",
+    "expected": {
+      "text": "Centre de recherche des Hautes Vallées",
+      "label": "ORGANISATION",
+      "start": 18,
+      "end": 56
+    },
+    "predicted": {
+      "text": "Centre de recherche",
+      "label": "ORGANISATION",
+      "start": 18,
+      "end": 37,
+      "source": "NER",
+      "score": 0.9114761352539062
+    }
+  },
+  {
+    "id": "org_other_020",
+    "kind": "boundary",
+    "expected": {
+      "text": "Ligue des jardins partagés",
+      "label": "ORGANISATION",
+      "start": 18,
+      "end": 44
+    },
+    "predicted": {
+      "text": "jardins",
+      "label": "ORGANISATION",
+      "start": 28,
+      "end": 35,
+      "source": "NER",
+      "score": 0.7767117619514465
+    }
+  },
+  {
+    "id": "place_african_003",
+    "kind": "boundary",
+    "expected": {
+      "text": "Bè",
+      "label": "LIEU",
+      "start": 44,
+      "end": 46
+    },
+    "predicted": {
+      "text": "quartier de Bè",
+      "label": "LIEU",
+      "start": 32,
+      "end": 46,
+      "source": "NER",
+      "score": 0.8895097970962524
+    }
+  },
+  {
+    "id": "place_other_003",
+    "kind": "boundary",
+    "expected": {
+      "text": "Belleville",
+      "label": "LIEU",
+      "start": 43,
+      "end": 53
+    },
+    "predicted": {
+      "text": "quartier de Belleville",
+      "label": "LIEU",
+      "start": 31,
+      "end": 53,
+      "source": "NER",
+      "score": 0.9906052947044373
+    }
+  },
+  {
+    "id": "misc_positive_001",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Jardins de l'aube",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 30
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_002",
+    "kind": "absence",
+    "expected": {
+      "text": "La Dernière Pirogue",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 27
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_003",
+    "kind": "absence",
+    "expected": {
+      "text": "Le Cahier des saisons",
+      "label": "AUTRE",
+      "start": 23,
+      "end": 44
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_004",
+    "kind": "absence",
+    "expected": {
+      "text": "Au-delà des collines",
+      "label": "AUTRE",
+      "start": 29,
+      "end": 49
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_005",
+    "kind": "absence",
+    "expected": {
+      "text": "L'Ombre du flamboyant",
+      "label": "AUTRE",
+      "start": 24,
+      "end": 45
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_006",
+    "kind": "absence",
+    "expected": {
+      "text": "Trois jours de lumière",
+      "label": "AUTRE",
+      "start": 38,
+      "end": 60
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Le Silence des quais",
+      "label": "AUTRE",
+      "start": 28,
+      "end": 48
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_008",
+    "kind": "absence",
+    "expected": {
+      "text": "La Route des lucioles",
+      "label": "AUTRE",
+      "start": 21,
+      "end": 42
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_009",
+    "kind": "absence",
+    "expected": {
+      "text": "À contre-marée",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 23
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_010",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Voix du grenier",
+      "label": "AUTRE",
+      "start": 28,
+      "end": 47
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_011",
+    "kind": "absence",
+    "expected": {
+      "text": "Un matin sans horloge",
+      "label": "AUTRE",
+      "start": 27,
+      "end": 48
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_012",
+    "kind": "absence",
+    "expected": {
+      "text": "L'Étoile et le sentier",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 31
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_013",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Cerfs-volants de décembre",
+      "label": "AUTRE",
+      "start": 26,
+      "end": 55
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_014",
+    "kind": "absence",
+    "expected": {
+      "text": "Derrière la porte bleue",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 32
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_015",
+    "kind": "absence",
+    "expected": {
+      "text": "Le Pont des brumes",
+      "label": "AUTRE",
+      "start": 24,
+      "end": 42
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_015",
+    "kind": "absence",
+    "expected": {
+      "text": "La Maison du large",
+      "label": "AUTRE",
+      "start": 46,
+      "end": 64
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_016",
+    "kind": "absence",
+    "expected": {
+      "text": "AUBE",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 14
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_017",
+    "kind": "absence",
+    "expected": {
+      "text": "JSON",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 13
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_018",
+    "kind": "absence",
+    "expected": {
+      "text": "Passerelle",
+      "label": "AUTRE",
+      "start": 24,
+      "end": 34
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_019",
+    "kind": "absence",
+    "expected": {
+      "text": "Nuit-Étoile",
+      "label": "AUTRE",
+      "start": 23,
+      "end": 34
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_020",
+    "kind": "absence",
+    "expected": {
+      "text": "V2",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 11
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_021",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Cartes du souvenir",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 30
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_022",
+    "kind": "absence",
+    "expected": {
+      "text": "Une lettre pour demain",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 31
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_023",
+    "kind": "absence",
+    "expected": {
+      "text": "Sous les toits rouges",
+      "label": "AUTRE",
+      "start": 16,
+      "end": 37
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_024",
+    "kind": "absence",
+    "expected": {
+      "text": "L'Archipel des promesses",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 33
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_025",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Passagers du vent calme",
+      "label": "AUTRE",
+      "start": 17,
+      "end": 44
+    },
+    "predicted": null
+  },
+  {
+    "id": "ai_prompt_004",
+    "kind": "absence",
+    "expected": {
+      "text": "Lire sous les Manguiers",
+      "label": "ORGANISATION",
+      "start": 39,
+      "end": 62
+    },
+    "predicted": null
+  },
+  {
+    "id": "ai_prompt_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Réseau des ateliers citoyens",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 55
+    },
+    "predicted": null
+  },
+  {
+    "id": "ai_prompt_008",
+    "kind": "absence",
+    "expected": {
+      "text": "Le Balcon des pluies",
+      "label": "AUTRE",
+      "start": 30,
+      "end": 50
+    },
+    "predicted": null
+  },
+  {
+    "id": "technical_positive_001",
+    "kind": "boundary",
+    "expected": {
+      "text": "Mélissa Valette",
+      "label": "PERSONNE",
+      "start": 39,
+      "end": 54
+    },
+    "predicted": {
+      "text": "élissa Valette",
+      "label": "PERSONNE",
+      "start": 40,
+      "end": 54,
+      "source": "NER",
+      "score": 0.9752183556556702
+    }
+  },
+  {
+    "id": "technical_positive_002",
+    "kind": "absence",
+    "expected": {
+      "text": "Atsu N'Kpé",
+      "label": "PERSONNE",
+      "start": 37,
+      "end": 47
+    },
+    "predicted": null
+  },
+  {
+    "id": "technical_positive_003",
+    "kind": "boundary",
+    "expected": {
+      "text": "Laboratoire des systèmes du Mono",
+      "label": "ORGANISATION",
+      "start": 28,
+      "end": 60
+    },
+    "predicted": {
+      "text": "Laboratoire des systèmes",
+      "label": "ORGANISATION",
+      "start": 28,
+      "end": 52,
+      "source": "NER",
+      "score": 0.9920660257339478
+    }
+  },
+  {
+    "id": "technical_positive_004",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "API",
+      "label": "ORGANISATION",
+      "start": 2,
+      "end": 5,
+      "source": "NER",
+      "score": 0.9941856861114502
+    }
+  },
+  {
+    "id": "technical_positive_007",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "JSON",
+      "label": "ORGANISATION",
+      "start": 8,
+      "end": 12,
+      "source": "NER",
+      "score": 0.8927907943725586
+    }
+  },
+  {
+    "id": "technical_positive_009",
+    "kind": "absence",
+    "expected": {
+      "text": "L'Aube des machines",
+      "label": "AUTRE",
+      "start": 23,
+      "end": 42
+    },
+    "predicted": null
+  },
+  {
+    "id": "technical_positive_013",
+    "kind": "absence",
+    "expected": {
+      "text": "Les Archives du soir",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 30
+    },
+    "predicted": null
+  },
+  {
+    "id": "technical_positive_014",
+    "kind": "absence",
+    "expected": {
+      "text": "AUBE",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15
+    },
+    "predicted": null
+  },
+  {
+    "id": "technical_positive_015",
+    "kind": "absence",
+    "expected": {
+      "text": "Noro Conseil",
+      "label": "ORGANISATION",
+      "start": 9,
+      "end": 21
+    },
+    "predicted": null
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Docker",
+      "label": "PERSONNE",
+      "start": 13,
+      "end": 19,
+      "source": "NER",
+      "score": 0.8758959174156189
+    }
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Re",
+      "label": "ORGANISATION",
+      "start": 13,
+      "end": 15,
+      "source": "NER",
+      "score": 0.7479150295257568
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_002",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Pierre",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 6,
+      "source": "NER",
+      "score": 0.8115752339363098
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Clément",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 7,
+      "source": "NER",
+      "score": 0.9977839589118958
+    }
+  }
+]

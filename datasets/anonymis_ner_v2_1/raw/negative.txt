@@ -1,0 +1,156 @@
+[conversation]
+Tu peux m'envoyer le fichier JSON quand tu retrouves ton ordinateur ?
+Chez moi, le lien affiche HTTP 404 au lieu du document attendu.
+J'ai laissé le ticket SUP-482 près du clavier pour qu'on le retrouve facilement.
+Ton export CSV s'ouvre bien, mais les colonnes sont un peu décalées.
+Le message parle d'un UUID ; je ne sais pas où le retrouver dans l'écran.
+On peut regarder ensemble ce problème de JWT après le déjeuner ?
+Tu as reçu la version v2.4 du document ou seulement le premier brouillon ?
+La touche RETOUR ne répond plus depuis que j'ai renversé du café.
+J'avais prévu de passer tôt, mais le bus a pris du retard.
+Pour demain, on garde le même horaire ou on décale un peu ?
+Les assiettes propres sont dans le placard, au-dessus des grandes tasses.
+Je crois que j'ai oublié de fermer la fenêtre en partant.
+[professional]
+Merci de joindre l'export CSV au compte rendu avant de le transmettre.
+Le ticket REF-731 reste ouvert tant que le devis corrigé manque.
+Nous attendons un exemple JSON pour vérifier le format des données reçues.
+L'accès à l'API doit être confirmé avant de valider le calendrier de livraison.
+La version v2.4 apporte une nouvelle annexe ; merci de relire uniquement cette partie.
+Le fichier XML reçu ce matin semble incomplet à partir de la deuxième page.
+La note UTF-8 concerne l'import des caractères accentués dans le tableau partagé.
+Le bouton APPROUVER doit rester accessible aux personnes chargées de la validation.
+Pourriez-vous préciser si le prix proposé comprend les frais de livraison ?
+La réunion de demain servira à répartir les tâches encore en attente.
+Nous avons bien reçu les pièces jointes et reviendrons vers vous après examen.
+Le planning provisoire tient compte des absences signalées en début de semaine.
+[support]
+Le serveur répond HTTP 502 alors que la page de connexion reste accessible.
+Le contenu JSON apparaît en double dans l'aperçu après une deuxième tentative.
+Le ticket INC-218 décrit un gel qui survient lorsque la fenêtre est redimensionnée.
+Le JWT expire pendant le chargement ; la page revient alors au formulaire initial.
+L'UUID copié depuis le journal ne correspond pas à celui affiché dans le détail.
+L'installation de la version v1.8 se termine sans afficher le bouton de lancement.
+Le fichier YAML contient une tabulation que le lecteur refuse d'interpréter.
+La commande CLI renvoie une erreur de permission sur le répertoire temporaire.
+Le menu AIDE s'ouvre derrière la fenêtre active et donne l'impression de ne pas fonctionner.
+L'écran devient noir à la sortie de veille, mais le pointeur reste visible.
+Le téléchargement s'arrête avant la fin, même lorsque la connexion semble stable.
+Le clavier saisit deux caractères à chaque pression depuis le dernier redémarrage.
+[documentation]
+Un objet JSON vide est représenté par des accolades sans propriété à l'intérieur.
+La réponse HTTP 204 confirme l'opération sans fournir de contenu supplémentaire.
+Un UUID peut servir de clé de corrélation entre plusieurs étapes d'un traitement.
+Le paramètre retry du fichier YAML fixe le nombre de nouvelles tentatives autorisées.
+L'encodage UTF-8 permet de conserver les accents lors de l'échange de fichiers texte.
+La commande CLI accepte un chemin relatif à partir du répertoire courant.
+Le format CSV exige de traiter correctement les séparateurs présents dans une cellule.
+La référence REF-906 sert à retrouver l'exemple complet dans l'annexe technique.
+Le titre INSTALLATION introduit les prérequis avant la description des étapes.
+Une sauvegarde récente permet de restaurer le contenu avant la dernière modification.
+La liste déroulante présente les options disponibles pour le dossier actuellement ouvert.
+Le bouton situé en bas de page applique les changements à la vue courante.
+[ai_prompt]
+Explique la différence entre JSON et XML avec deux exemples de petite taille.
+Relis cette requête SQL et indique pourquoi elle peut retourner une liste vide.
+Propose un message compréhensible pour une erreur HTTP 409 lors d'un enregistrement.
+Montre comment valider un UUID avant de l'utiliser dans un chemin de requête.
+Aide-moi à comprendre l'expiration d'un JWT pendant une session prolongée.
+Transforme ce tableau CSV en une liste lisible en conservant les cellules vides.
+Compare la version v2.4 et le brouillon précédent à partir des passages fournis.
+Rédige une introduction pour la section OBJECTIFS de mon rapport de stage.
+Pose-moi trois questions pour clarifier les besoins avant de proposer une solution.
+Reformule ce paragraphe pour un public débutant sans ajouter de faits nouveaux.
+Prépare une liste de vérifications pour organiser une réunion courte et utile.
+Propose deux façons de résumer ce texte en gardant ses réserves et ses nuances.
+[finance]
+Le tableau CSV sépare les dépenses engagées des paiements effectivement réalisés.
+La référence FAC-613 permet de rapprocher le reçu et la demande de remboursement.
+Le service HTTP renvoie un délai dépassé pendant la consultation du relevé.
+La requête SQL additionne les montants après avoir retiré les lignes annulées.
+Le document XML distingue le montant net, les frais et le total à régler.
+Le code TVA manque dans l'export, ce qui empêche le contrôle automatique.
+La version v2.4 de la feuille corrige un arrondi sur la dernière colonne.
+Le statut EN_ATTENTE reste affiché jusqu'à la réception du justificatif.
+Le total demandé ne correspond pas à la somme des trois lignes du devis.
+Le remboursement sera examiné une fois le reçu original joint au dossier.
+Le budget prévu laisse une petite réserve pour les dépenses imprévues.
+Le paiement en double doit être vérifié avant toute écriture de correction.
+[mobile_money]
+La trace JSON montre que la réponse est arrivée après l'expiration de l'écran.
+La référence TX-582 relie la tentative initiale à la confirmation reçue plus tard.
+Un retour HTTP 504 ne permet pas à lui seul de conclure que le transfert a échoué.
+Le relevé CSV contient une colonne pour les frais et une autre pour le montant net.
+Le menu USSD demande une confirmation après l'affichage du montant saisi.
+Le SMS de confirmation arrive parfois alors que le terminal a déjà quitté la session.
+L'API de suivi conserve l'état provisoire tant que la réponse finale manque.
+Le code RETRY apparaît à l'écran après une interruption de la connexion.
+Le solde disponible n'a pas encore été actualisé après le dernier dépôt.
+Le reçu imprimé est trop pâle pour distinguer le montant des frais.
+Le carnet de caisse contient deux lignes pour ce qui semble être le même retrait.
+Le guichet manque de liquidités et propose de revenir en début d'après-midi.
+[administrative]
+Le récépissé ADM-364 doit être conservé jusqu'à la fin de l'instruction du dossier.
+Le champ UUID est rempli automatiquement lors de la première validation du formulaire.
+Le tableau CSV classe les demandes selon leur date de réception au guichet.
+L'annexe PDF contient une copie lisible de la pièce déposée sur place.
+Le fichier XML joint au courrier ne remplace pas la signature demandée sur le formulaire.
+La référence DOS-742 figure dans l'objet et dans le coin supérieur du document.
+Le formulaire de la version v2.4 prévoit une case supplémentaire pour les observations.
+La rubrique PIÈCES JOINTES précise quels documents doivent être fournis en copie.
+Le dossier reste incomplet tant que la date du dépôt n'est pas confirmée.
+La procuration doit indiquer l'objet et la durée de la représentation demandée.
+Une copie sera remise au demandeur après vérification de la pièce originale.
+Le créneau d'entretien proposé peut être déplacé si l'indisponibilité est signalée à temps.
+[notes]
+Export JSON à vérifier : champ date vide sur les deux dernières lignes.
+Ticket REF-906 : réponse reçue, pièce complémentaire attendue avant clôture.
+Test JWT : session prolongée, expiration à contrôler après une mise en veille.
+Requête SQL : revoir le regroupement avant de calculer les totaux.
+Fichier CSV : séparateur correct, première ligne à conserver comme en-tête.
+Schéma XML : comparer les balises de début et de fin dans l'annexe.
+Version v2.4 : relire les commentaires ajoutés après la dernière réunion.
+À FAIRE : retrouver le chargeur, vider le sac et préparer les documents.
+Commande reçue ; vérifier le contenu avant de jeter l'emballage.
+Réunion reportée ; prévenir les participants et libérer la salle réservée.
+Impression en attente ; manque de papier dans le bac inférieur.
+Retour de prêt : compter les exemplaires et ranger ceux qui sont abîmés à part.
+[development]
+Le parseur JSON refuse la virgule placée après la dernière propriété de l'objet.
+Le middleware JWT vérifie l'expiration avant de transmettre la requête au contrôleur.
+La requête SQL doit lier les paramètres au lieu de concaténer le contenu du formulaire.
+Le client HTTP relance uniquement les opérations dont la répétition est prévue.
+L'option CLI active les traces détaillées pour la seule exécution courante.
+Le schéma YAML définit les valeurs par défaut lorsque la configuration locale manque.
+La version v3.2 retire un chargement inutile à l'ouverture de la fenêtre.
+Le test DEV-318 couvre le passage d'une liste vide à plusieurs éléments.
+La variable resultCount est remise à zéro avant le parcours des résultats.
+Le bouton ANNULER restaure la valeur précédente sans fermer le panneau latéral.
+La fonction de tri doit conserver l'ordre initial lorsque les deux valeurs sont égales.
+Le test échoue seulement lorsque le répertoire temporaire contient déjà un fichier.
+[ordinary]
+Le fichier CSV m'aide à répartir les courses entre les différents rayons.
+Le colis porte la référence COL-427 sur une étiquette collée sous le carton.
+Le plan PDF est difficile à lire une fois imprimé sur une petite feuille.
+La mention HTTP apparaît dans les détails de la connexion du téléphone.
+La version v2.4 du document conserve les anciennes photos de la salle.
+Le tableau JSON exporté depuis l'application contient aussi les tâches terminées.
+La note UTF-8 explique pourquoi les accents avaient disparu de la liste.
+L'étiquette FRAGILE s'est décollée pendant le transport du carton.
+La nappe est encore humide ; mieux vaut attendre avant de la ranger.
+Les étagères du bas peuvent accueillir les objets que l'on utilise rarement.
+La porte ferme mal lorsque le tapis glisse sous le battant.
+Le dernier bus est passé juste avant la fin de la pluie.
+[cultural]
+La notice JSON associe chaque extrait enregistré à sa durée de lecture.
+La référence ARC-529 relie l'affiche conservée et le programme de la soirée.
+Le catalogue CSV distingue les exemplaires disponibles de ceux qui sont en restauration.
+Le fichier XML garde les titres complets même lorsque l'affichage les raccourcit.
+Le lecteur HTTP reprend le téléchargement audio à partir de la dernière position enregistrée.
+L'API du catalogue permet de filtrer les résultats par type de document.
+La version v2.4 de la notice corrige la durée annoncée pour la séance.
+La rubrique PROGRAMME présente les horaires sans détailler le contenu des échanges.
+Le public a demandé une pause plus longue entre la lecture et le débat.
+La salle peut être disposée en cercle pour faciliter les échanges après la séance.
+Les exemplaires abîmés sont mis de côté en attendant une petite réparation.
+La couverture attire l'attention, mais le résumé donne peu d'indications sur le récit.

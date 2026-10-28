@@ -1,0 +1,3768 @@
+[
+  {
+    "id": "v2_negative_administrative_011_02",
+    "text": "Une copie sera remise au demandeur après vérification de la pièce originale. Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_011",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_administrative_012_00",
+    "text": "Le créneau d'entretien proposé peut être déplacé si l'indisponibilité est signalée à temps. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_012",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_administrative_009_00",
+    "text": "Le dossier de l'Institut Ravirane accepte désormais les annexes PDF produites à partir d'un document numérisé. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [
+      {
+        "text": "Institut Ravirane",
+        "label": "ORGANISATION",
+        "start": 16,
+        "end": 33
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_009",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "ORG": "Institut Ravirane"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_administrative_009_05",
+    "text": "Le dossier de la Coopérative Walirane accepte désormais les annexes PDF produites à partir d'un document numérisé. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [
+      {
+        "text": "Coopérative Walirane",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 37
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_009",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Coopérative Walirane"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_administrative_016_05",
+    "text": "La convocation demande la présence de Basile Sarr ou, à défaut, celle de Bérangère Yaméogo. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [
+      {
+        "text": "Basile Sarr",
+        "label": "PERSONNE",
+        "start": 38,
+        "end": 49
+      },
+      {
+        "text": "Bérangère Yaméogo",
+        "label": "PERSONNE",
+        "start": 73,
+        "end": 90
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_016",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "P": "Basile Sarr",
+        "Q": "Bérangère Yaméogo"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_ai_prompt_011_00",
+    "text": "Prépare une liste de vérifications pour organiser une réunion courte et utile. Commence par une explication courte, puis donne un exemple concret que je pourrai adapter sans avoir à tout réécrire.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_011",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_ai_prompt_011_03",
+    "text": "Prépare une liste de vérifications pour organiser une réunion courte et utile. Présente le résultat sous forme de tableau compact, puis ajoute une phrase pour expliquer le choix qui te semble le plus pertinent.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_011",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_ai_prompt_002_01",
+    "text": "Réécris la proposition de la Fondation Lumanore pour l'API en gardant le ton prudent et les conditions de livraison. Si une information manque, pose une question précise au lieu de la deviner ; je préfère avancer en quelques étapes vérifiables.",
+    "entities": [
+      {
+        "text": "Fondation Lumanore",
+        "label": "ORGANISATION",
+        "start": 29,
+        "end": 47
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_002",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Fondation Lumanore"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_ai_prompt_005_05",
+    "text": "Explique à Ayaba D'Avignon pourquoi une réponse HTTP 204 peut être correcte même si son corps est vide. Si une information manque, pose une question précise au lieu de la deviner ; je préfère avancer en quelques étapes vérifiables.",
+    "entities": [
+      {
+        "text": "Ayaba D'Avignon",
+        "label": "PERSONNE",
+        "start": 11,
+        "end": 26
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_005",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "P": "Ayaba D'Avignon"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_conversation_005_01",
+    "text": "Le message parle d'un UUID ; je ne sais pas où le retrouver dans l'écran. Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_005",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_conversation_005_02",
+    "text": "Le message parle d'un UUID ; je ne sais pas où le retrouver dans l'écran. On en reparlera demain, parce que je dois partir chercher les enfants et que la circulation commence à ralentir.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_005",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_conversation_006_05",
+    "text": "Si Awa Kouadio rappelle, explique que le fichier JSON arrive dans la soirée. Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "entities": [
+      {
+        "text": "Awa Kouadio",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 14
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_006",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "P": "Awa Kouadio"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_conversation_012_04",
+    "text": "Pour joindre l'Atelier Félivane, essaie plutôt en début de matinée, quand le standard ouvre. Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "entities": [
+      {
+        "text": "Atelier Félivane",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 31
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_012",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "ORG": "Atelier Félivane"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_cultural_003_02",
+    "text": "Le catalogue CSV distingue les exemplaires disponibles de ceux qui sont en restauration. Le prêt reste possible pendant les horaires habituels, à condition de rapporter les ouvrages en bon état et de respecter la date convenue.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_003",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_cultural_003_03",
+    "text": "Le catalogue CSV distingue les exemplaires disponibles de ceux qui sont en restauration. Nous aimerions recueillir les retours du public pour améliorer la prochaine rencontre, notamment sur la durée et la disposition de la salle.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_003",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_cultural_007_00",
+    "text": "Le carnet d'Aminata Anani garde une trace de la rencontre organisée à San-Pédro. Une discussion ouverte suivra la séance ; chacun pourra poser une question ou partager brièvement son impression sans préparer une intervention formelle.",
+    "entities": [
+      {
+        "text": "Aminata Anani",
+        "label": "PERSONNE",
+        "start": 12,
+        "end": 25
+      },
+      {
+        "text": "San-Pédro",
+        "label": "LIEU",
+        "start": 70,
+        "end": 79
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Aminata Anani",
+        "LOC": "San-Pédro"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_cultural_014_03",
+    "text": "Le catalogue CSV complété par Délali Diomandé distingue les œuvres consultables et celles en restauration. Nous aimerions recueillir les retours du public pour améliorer la prochaine rencontre, notamment sur la durée et la disposition de la salle.",
+    "entities": [
+      {
+        "text": "Délali Diomandé",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 45
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_014",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "P": "Délali Diomandé"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_development_001_03",
+    "text": "Le parseur JSON refuse la virgule placée après la dernière propriété de l'objet. L'exécution locale ne doit pas dépendre d'un service distant ; préparons une entrée minimale pour reproduire le comportement de manière stable.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_001",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_development_010_00",
+    "text": "Le bouton ANNULER restaure la valeur précédente sans fermer le panneau latéral. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_010",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_development_004_03",
+    "text": "La page consacrée à « Les Saisons des départs tardifs » utilise une route stable même lorsque le titre affiché change. L'exécution locale ne doit pas dépendre d'un service distant ; préparons une entrée minimale pour reproduire le comportement de manière stable.",
+    "entities": [
+      {
+        "text": "Les Saisons des départs tardifs",
+        "label": "AUTRE",
+        "start": 22,
+        "end": 53
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "WORK": "Les Saisons des départs tardifs"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_development_004_04",
+    "text": "La page consacrée à « Le Grenier des départs tardifs » utilise une route stable même lorsque le titre affiché change. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [
+      {
+        "text": "Le Grenier des départs tardifs",
+        "label": "AUTRE",
+        "start": 22,
+        "end": 52
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_004",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "WORK": "Le Grenier des départs tardifs"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_development_012_01",
+    "text": "À Verviers, l'équipe de la Coopérative Walilade reproduit le problème sur une installation propre. La revue peut se concentrer sur cette petite fonction ; les changements de présentation seront traités séparément pour faciliter la comparaison.",
+    "entities": [
+      {
+        "text": "Verviers",
+        "label": "LIEU",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "text": "Coopérative Walilade",
+        "label": "ORGANISATION",
+        "start": 27,
+        "end": 47
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_012",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "LOC": "Verviers",
+        "ORG": "Coopérative Walilade"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_documentation_004_03",
+    "text": "Le paramètre retry du fichier YAML fixe le nombre de nouvelles tentatives autorisées. Les exemples servent à expliquer le fonctionnement général ; adaptez les valeurs à votre situation et conservez une trace des choix effectués.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_documentation_011_00",
+    "text": "La liste déroulante présente les options disponibles pour le dossier actuellement ouvert. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_011",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_documentation_011_01",
+    "text": "La liste déroulante présente les options disponibles pour le dossier actuellement ouvert. Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_documentation_005_00",
+    "text": "Pour reprendre l'exemple d'Oumar Bocoum, un objet JSON vide ne signifie pas que la requête a échoué. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [
+      {
+        "text": "Oumar Bocoum",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 39
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_005",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "P": "Oumar Bocoum"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_documentation_010_04",
+    "text": "Une note de Souleymane N'Goran précise que la commande doit être exécutée depuis le répertoire du projet. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [
+      {
+        "text": "Souleymane N'Goran",
+        "label": "PERSONNE",
+        "start": 12,
+        "end": 30
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_010",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Souleymane N'Goran"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_finance_007_00",
+    "text": "La version v2.4 de la feuille corrige un arrondi sur la dernière colonne. Avant de finaliser le rapprochement, comparons les pièces disponibles et gardons les opérations contestées dans une liste séparée pour examen.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_finance_008_03",
+    "text": "Le statut EN_ATTENTE reste affiché jusqu'à la réception du justificatif. Pour le mois prochain, il serait utile de distinguer les dépenses régulières des achats ponctuels afin de rendre le suivi plus lisible.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_finance_019_02",
+    "text": "Dans la requête SQL d'Anissa D'Aboville, les montants arrondis sont regroupés avant le calcul de la somme. La clôture sera préparée en fin de journée, une fois les derniers reçus classés et les totaux contrôlés par une autre personne.",
+    "entities": [
+      {
+        "text": "Anissa D'Aboville",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 39
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_019",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Anissa D'Aboville"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_finance_019_04",
+    "text": "Dans la requête SQL d'Assétou Kouadio, les montants arrondis sont regroupés avant le calcul de la somme. Avant de finaliser le rapprochement, comparons les pièces disponibles et gardons les opérations contestées dans une liste séparée pour examen.",
+    "entities": [
+      {
+        "text": "Assétou Kouadio",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 37
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_019",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "P": "Assétou Kouadio"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_mobile_money_004_00",
+    "text": "Le relevé CSV contient une colonne pour les frais et une autre pour le montant net. Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_004",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_mobile_money_010_00",
+    "text": "Le reçu imprimé est trop pâle pour distinguer le montant des frais. Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_010",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_mobile_money_002_05",
+    "text": "Le point de collecte du Collectif Hélimane demande un récapitulatif XML avant la fermeture de la caisse. L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "entities": [
+      {
+        "text": "Collectif Hélimane",
+        "label": "ORGANISATION",
+        "start": 24,
+        "end": 42
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_002",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Collectif Hélimane"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_mobile_money_018_04",
+    "text": "La permanence de Tambacounda transmettra à l'Agence Yalisire les opérations restées en attente pendant la coupure. Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "entities": [
+      {
+        "text": "Tambacounda",
+        "label": "LIEU",
+        "start": 17,
+        "end": 28
+      },
+      {
+        "text": "Agence Yalisire",
+        "label": "ORGANISATION",
+        "start": 45,
+        "end": 60
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_018",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "LOC": "Tambacounda",
+        "ORG": "Agence Yalisire"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_notes_005_00",
+    "text": "Fichier CSV : séparateur correct, première ligne à conserver comme en-tête. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_005",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_notes_005_01",
+    "text": "Fichier CSV : séparateur correct, première ligne à conserver comme en-tête. Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_005",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_notes_006_04",
+    "text": "Point du Centre Kalinive pour lundi : ordre du jour bref, annexes accessibles avant la séance. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [
+      {
+        "text": "Centre Kalinive",
+        "label": "ORGANISATION",
+        "start": 9,
+        "end": 24
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_006",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "ORG": "Centre Kalinive"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_notes_007_02",
+    "text": "Appel d'Ibrahim Anani depuis Dosso : arrivée décalée, salle toujours disponible. Faire une copie des documents utiles, ranger les brouillons à part et laisser la table libre pour la prochaine séance.",
+    "entities": [
+      {
+        "text": "Ibrahim Anani",
+        "label": "PERSONNE",
+        "start": 8,
+        "end": 21
+      },
+      {
+        "text": "Dosso",
+        "label": "LIEU",
+        "start": 29,
+        "end": 34
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_007",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Ibrahim Anani",
+        "LOC": "Dosso"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_ordinary_011_01",
+    "text": "La porte ferme mal lorsque le tapis glisse sous le battant. Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_ordinary_011_02",
+    "text": "La porte ferme mal lorsque le tapis glisse sous le battant. La prochaine fois, prenons un peu plus de temps pour préparer les choses ; cela évitera de courir au dernier moment.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_011",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_ordinary_001_01",
+    "text": "J'ai mis de côté le sac de Habib Fall pendant que nous rangions les tables. Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [
+      {
+        "text": "Habib Fall",
+        "label": "PERSONNE",
+        "start": 27,
+        "end": 37
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_001",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Habib Fall"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_ordinary_009_02",
+    "text": "Le message de l'Agence Galamore donne la référence COL-427 pour retrouver le colis au dépôt. La prochaine fois, prenons un peu plus de temps pour préparer les choses ; cela évitera de courir au dernier moment.",
+    "entities": [
+      {
+        "text": "Agence Galamore",
+        "label": "ORGANISATION",
+        "start": 16,
+        "end": 31
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_009",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "ORG": "Agence Galamore"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_professional_010_00",
+    "text": "La réunion de demain servira à répartir les tâches encore en attente. Pour la suite, nous proposons un point bref chaque semaine afin de suivre les décisions et les tâches encore ouvertes.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_010",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_professional_010_02",
+    "text": "La réunion de demain servira à répartir les tâches encore en attente. Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_010",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_professional_004_03",
+    "text": "Le compte rendu cite « Les Saisons des rendez-vous manqués » comme ressource de préparation à la prochaine séance. Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive.",
+    "entities": [
+      {
+        "text": "Les Saisons des rendez-vous manqués",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 58
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "WORK": "Les Saisons des rendez-vous manqués"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_professional_004_05",
+    "text": "Le compte rendu cite « La Table des rendez-vous manqués » comme ressource de préparation à la prochaine séance. Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "entities": [
+      {
+        "text": "La Table des rendez-vous manqués",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 55
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_004",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "WORK": "La Table des rendez-vous manqués"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_support_008_03",
+    "text": "La commande CLI renvoie une erreur de permission sur le répertoire temporaire. Nous avons conservé la configuration actuelle pour pouvoir revenir en arrière, puis préparé un essai dans un dossier temporaire distinct.",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_support_009_01",
+    "text": "Le menu AIDE s'ouvre derrière la fenêtre active et donne l'impression de ne pas fonctionner. L'essai réalisé sur un second poste donne un résultat différent ; il faudrait comparer les réglages avant de conclure.",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {}
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_support_015_04",
+    "text": "Un retour du Centre Célisane est nécessaire pour savoir si le problème survient aussi hors connexion. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Centre Célisane",
+        "label": "ORGANISATION",
+        "start": 13,
+        "end": 28
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_015",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "ORG": "Centre Célisane"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_positive_support_016_00",
+    "text": "L'UUID indiqué par Kamina Kouadio change à chaque tentative ; cela complique la recherche du journal correspondant. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Kamina Kouadio",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 33
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_016",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "P": "Kamina Kouadio"
+      }
+    },
+    "split": "test_internal"
+  },
+  {
+    "id": "v2_negative_administrative_003_02",
+    "text": "Le tableau CSV classe les demandes selon leur date de réception au guichet. Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_003",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_administrative_007_02",
+    "text": "Le formulaire de la version v2.4 prévoit une case supplémentaire pour les observations. Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_007",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_administrative_010_01",
+    "text": "La procuration doit indiquer l'objet et la durée de la représentation demandée. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_010",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_002_02",
+    "text": "Au nom de l'Institut Almérane, nous sollicitons un report de l'échéance pour compléter le dossier. Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "entities": [
+      {
+        "text": "Institut Almérane",
+        "label": "ORGANISATION",
+        "start": 12,
+        "end": 29
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_002",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "ORG": "Institut Almérane"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_003_00",
+    "text": "La séance de Labé permettra à l'Atelier Elorane de présenter les documents encore manquants. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [
+      {
+        "text": "Labé",
+        "label": "LIEU",
+        "start": 13,
+        "end": 17
+      },
+      {
+        "text": "Atelier Elorane",
+        "label": "ORGANISATION",
+        "start": 32,
+        "end": 47
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_003",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "LOC": "Labé",
+        "ORG": "Atelier Elorane"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_008_03",
+    "text": "Une attestation de dépôt accompagne l'exemplaire de « Une Nuit de la mer intérieure » transmis au secrétariat. La prochaine permanence sera annoncée sur le panneau d'affichage ; il est conseillé de vérifier les horaires avant de se déplacer.",
+    "entities": [
+      {
+        "text": "Une Nuit de la mer intérieure",
+        "label": "AUTRE",
+        "start": 54,
+        "end": 83
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "WORK": "Une Nuit de la mer intérieure"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_013_02",
+    "text": "La notice « La Lampe de la mer intérieure » explique comment demander la correction d'une information inexacte. Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "entities": [
+      {
+        "text": "La Lampe de la mer intérieure",
+        "label": "AUTRE",
+        "start": 12,
+        "end": 41
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_013",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "WORK": "La Lampe de la mer intérieure"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_020_04",
+    "text": "L'accusé de l'Institut Arotèle cite la référence DOS-742, tandis que l'objet du courrier reprend le sujet complet. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [
+      {
+        "text": "Institut Arotèle",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 30
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_020",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "ORG": "Institut Arotèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_administrative_020_05",
+    "text": "L'accusé de l'Association Bélatèle cite la référence DOS-742, tandis que l'objet du courrier reprend le sujet complet. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [
+      {
+        "text": "Association Bélatèle",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 34
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_020",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Association Bélatèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ai_prompt_003_02",
+    "text": "Propose un message compréhensible pour une erreur HTTP 409 lors d'un enregistrement. Garde un ton simple et indique les limites de ta réponse, surtout lorsque plusieurs interprétations du passage restent possibles.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_003",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ai_prompt_007_00",
+    "text": "Compare la version v2.4 et le brouillon précédent à partir des passages fournis. Commence par une explication courte, puis donne un exemple concret que je pourrai adapter sans avoir à tout réécrire.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ai_prompt_009_01",
+    "text": "Pose-moi trois questions pour clarifier les besoins avant de proposer une solution. Si une information manque, pose une question précise au lieu de la deviner ; je préfère avancer en quelques étapes vérifiables.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ai_prompt_004_02",
+    "text": "Compare les deux paragraphes de « Un Matin du quartier disparu » ci-dessous, sans inventer de citation supplémentaire. Garde un ton simple et indique les limites de ta réponse, surtout lorsque plusieurs interprétations du passage restent possibles.",
+    "entities": [
+      {
+        "text": "Un Matin du quartier disparu",
+        "label": "AUTRE",
+        "start": 34,
+        "end": 62
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_004",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "WORK": "Un Matin du quartier disparu"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ai_prompt_018_00",
+    "text": "Écris une invitation à Abomey au nom du Centre Célivile, en laissant la date à compléter. Commence par une explication courte, puis donne un exemple concret que je pourrai adapter sans avoir à tout réécrire.",
+    "entities": [
+      {
+        "text": "Abomey",
+        "label": "LIEU",
+        "start": 23,
+        "end": 29
+      },
+      {
+        "text": "Centre Célivile",
+        "label": "ORGANISATION",
+        "start": 40,
+        "end": 55
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_018",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "LOC": "Abomey",
+        "ORG": "Centre Célivile"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_conversation_002_02",
+    "text": "Chez moi, le lien affiche HTTP 404 au lieu du document attendu. On en reparlera demain, parce que je dois partir chercher les enfants et que la circulation commence à ralentir.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_002",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_conversation_006_01",
+    "text": "On peut regarder ensemble ce problème de JWT après le déjeuner ? Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_006",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_conversation_012_00",
+    "text": "Je crois que j'ai oublié de fermer la fenêtre en partant. Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_012",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_conversation_002_04",
+    "text": "Pour l'Atelier Elovane, on garde le rendez-vous du ticket RDV-274 ou on attend leur réponse ? Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "entities": [
+      {
+        "text": "Atelier Elovane",
+        "label": "ORGANISATION",
+        "start": 7,
+        "end": 22
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_002",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "ORG": "Atelier Elovane"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_conversation_003_03",
+    "text": "J'ai retrouvé le parapluie d'Alassane Dramé derrière la porte ; préviens-moi avant de passer. J'ai pris une photo pour m'en souvenir, mais elle est floue ; je vais essayer de faire autrement.",
+    "entities": [
+      {
+        "text": "Alassane Dramé",
+        "label": "PERSONNE",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_003",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "P": "Alassane Dramé"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_conversation_014_05",
+    "text": "On a parlé de la Fondation Dalilune pendant le trajet vers Limoges, sans parvenir à se décider. Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "entities": [
+      {
+        "text": "Fondation Dalilune",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 35
+      },
+      {
+        "text": "Limoges",
+        "label": "LIEU",
+        "start": 59,
+        "end": 66
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_014",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Fondation Dalilune",
+        "LOC": "Limoges"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_cultural_005_00",
+    "text": "Le lecteur HTTP reprend le téléchargement audio à partir de la dernière position enregistrée. Une discussion ouverte suivra la séance ; chacun pourra poser une question ou partager brièvement son impression sans préparer une intervention formelle.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_005",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_cultural_011_00",
+    "text": "Les exemplaires abîmés sont mis de côté en attendant une petite réparation. Une discussion ouverte suivra la séance ; chacun pourra poser une question ou partager brièvement son impression sans préparer une intervention formelle.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_011",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_cultural_009_04",
+    "text": "L'archive de l'Atelier Elorive utilise la référence ARC-529 pour relier l'affiche et le programme de la soirée. Une discussion ouverte suivra la séance ; chacun pourra poser une question ou partager brièvement son impression sans préparer une intervention formelle.",
+    "entities": [
+      {
+        "text": "Atelier Elorive",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 30
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_009",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "ORG": "Atelier Elorive"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_cultural_015_02",
+    "text": "La salle de l'Atelier Vélirive permet une disposition en cercle pour les échanges avec le public. Le prêt reste possible pendant les horaires habituels, à condition de rapporter les ouvrages en bon état et de respecter la date convenue.",
+    "entities": [
+      {
+        "text": "Atelier Vélirive",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 30
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_015",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "ORG": "Atelier Vélirive"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_cultural_020_03",
+    "text": "Le livret du Collectif Hélitane renvoie à « Une Escale de la rive opposée » pour prolonger les échanges après la séance. Nous aimerions recueillir les retours du public pour améliorer la prochaine rencontre, notamment sur la durée et la disposition de la salle.",
+    "entities": [
+      {
+        "text": "Collectif Hélitane",
+        "label": "ORGANISATION",
+        "start": 13,
+        "end": 31
+      },
+      {
+        "text": "Une Escale de la rive opposée",
+        "label": "AUTRE",
+        "start": 44,
+        "end": 73
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_020",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Collectif Hélitane",
+        "WORK": "Une Escale de la rive opposée"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_development_004_00",
+    "text": "Le client HTTP relance uniquement les opérations dont la répétition est prévue. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_004",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_development_011_01",
+    "text": "La fonction de tri doit conserver l'ordre initial lorsque les deux valeurs sont égales. La revue peut se concentrer sur cette petite fonction ; les changements de présentation seront traités séparément pour faciliter la comparaison.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_development_012_00",
+    "text": "Le test échoue seulement lorsque le répertoire temporaire contient déjà un fichier. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_012",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_development_012_03",
+    "text": "Le test échoue seulement lorsque le répertoire temporaire contient déjà un fichier. L'exécution locale ne doit pas dépendre d'un service distant ; préparons une entrée minimale pour reproduire le comportement de manière stable.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_012",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_development_009_02",
+    "text": "Le contrat API du Centre Kalilade impose une réponse explicite quand aucune ligne ne correspond au filtre. Il reste à vérifier le chemin d'erreur et à s'assurer que les ressources ouvertes sont libérées même lorsque l'opération est interrompue.",
+    "entities": [
+      {
+        "text": "Centre Kalilade",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 33
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_009",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "ORG": "Centre Kalilade"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_development_013_00",
+    "text": "La fiche de « Le Cahier rouge du retour des pluies » conserve les guillemets dans le contenu, mais pas dans son identifiant de route. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [
+      {
+        "text": "Le Cahier rouge du retour des pluies",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 50
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_013",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "WORK": "Le Cahier rouge du retour des pluies"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_development_014_02",
+    "text": "La requête SQL d'Assétou Traoré doit utiliser un paramètre lié pour chaque valeur fournie par le formulaire. Il reste à vérifier le chemin d'erreur et à s'assurer que les ressources ouvertes sont libérées même lorsque l'opération est interrompue.",
+    "entities": [
+      {
+        "text": "Assétou Traoré",
+        "label": "PERSONNE",
+        "start": 17,
+        "end": 31
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_014",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Assétou Traoré"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_documentation_009_00",
+    "text": "Le titre INSTALLATION introduit les prérequis avant la description des étapes. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_009",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_documentation_009_01",
+    "text": "Le titre INSTALLATION introduit les prérequis avant la description des étapes. Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_documentation_003_01",
+    "text": "L'édition distribuée à Fribourg contient une annexe ajoutée par la Coopérative Walirèle. Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "entities": [
+      {
+        "text": "Fribourg",
+        "label": "LIEU",
+        "start": 23,
+        "end": 31
+      },
+      {
+        "text": "Coopérative Walirèle",
+        "label": "ORGANISATION",
+        "start": 67,
+        "end": 87
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_003",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "LOC": "Fribourg",
+        "ORG": "Coopérative Walirèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_documentation_013_05",
+    "text": "Sous le titre « Le Mur des attentes paisibles », le catalogue classe ce texte parmi les ouvrages de référence. Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "entities": [
+      {
+        "text": "Le Mur des attentes paisibles",
+        "label": "AUTRE",
+        "start": 16,
+        "end": 45
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_013",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "WORK": "Le Mur des attentes paisibles"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_documentation_017_02",
+    "text": "On trouvera dans « Le Grenier des attentes paisibles » une présentation de la méthode retenue par le Centre Célitive. En cas d'interruption, reprenez à la dernière étape confirmée et consultez le récapitulatif avant de recommencer toute la procédure.",
+    "entities": [
+      {
+        "text": "Le Grenier des attentes paisibles",
+        "label": "AUTRE",
+        "start": 19,
+        "end": 52
+      },
+      {
+        "text": "Centre Célitive",
+        "label": "ORGANISATION",
+        "start": 101,
+        "end": 116
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_017",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "WORK": "Le Grenier des attentes paisibles",
+        "ORG": "Centre Célitive"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_documentation_020_05",
+    "text": "La documentation de l'Association Jorinore utilise API comme terme général, sans imposer de protocole particulier. Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "entities": [
+      {
+        "text": "Association Jorinore",
+        "label": "ORGANISATION",
+        "start": 22,
+        "end": 42
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_020",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Association Jorinore"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_finance_001_01",
+    "text": "Le tableau CSV sépare les dépenses engagées des paiements effectivement réalisés. Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_001",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_finance_009_01",
+    "text": "Le total demandé ne correspond pas à la somme des trois lignes du devis. Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_finance_011_01",
+    "text": "Merci de confirmer à Téné Kouadio si l'acompte couvre aussi la livraison des exemplaires. Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "entities": [
+      {
+        "text": "Téné Kouadio",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 33
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Téné Kouadio"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_finance_014_00",
+    "text": "Selon la note d'Yasmina Dago, le code TVA est absent de plusieurs lignes de l'export XML. Avant de finaliser le rapprochement, comparons les pièces disponibles et gardons les opérations contestées dans une liste séparée pour examen.",
+    "entities": [
+      {
+        "text": "Yasmina Dago",
+        "label": "PERSONNE",
+        "start": 16,
+        "end": 28
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_014",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "P": "Yasmina Dago"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_mobile_money_001_01",
+    "text": "La trace JSON montre que la réponse est arrivée après l'expiration de l'écran. L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_001",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_mobile_money_006_03",
+    "text": "Le SMS de confirmation arrive parfois alors que le terminal a déjà quitté la session. Le client souhaite surtout connaître le délai de traitement ; il faut lui expliquer les prochaines étapes sans promettre une heure précise.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_006",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_mobile_money_005_04",
+    "text": "La trace JSON envoyée par Djeneba Diomandé indique que la confirmation est arrivée après l'expiration de l'écran. Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "entities": [
+      {
+        "text": "Djeneba Diomandé",
+        "label": "PERSONNE",
+        "start": 26,
+        "end": 42
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_005",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "P": "Djeneba Diomandé"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_mobile_money_013_01",
+    "text": "Le reçu correspondant à « La Table des promesses anciennes » manque dans le téléchargement de fin de journée. L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "entities": [
+      {
+        "text": "La Table des promesses anciennes",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 58
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_013",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "WORK": "La Table des promesses anciennes"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_mobile_money_015_01",
+    "text": "La feuille du Collectif Hélisire sépare désormais les dépôts en espèces et les transferts entrants. L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "entities": [
+      {
+        "text": "Collectif Hélisire",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_015",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "ORG": "Collectif Hélisire"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_notes_004_03",
+    "text": "Requête SQL : revoir le regroupement avant de calculer les totaux. Prévoir une marge dans le planning : le trajet risque de prendre plus de temps si la pluie continue dans l'après-midi.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_notes_011_00",
+    "text": "Impression en attente ; manque de papier dans le bac inférieur. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_011",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_notes_011_01",
+    "text": "Impression en attente ; manque de papier dans le bac inférieur. Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_notes_004_00",
+    "text": "Lecture de « Le Banc des départs tardifs » : reprendre la troisième partie, noter les passages difficiles. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [
+      {
+        "text": "Le Banc des départs tardifs",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 40
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_004",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "WORK": "Le Banc des départs tardifs"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_notes_005_04",
+    "text": "Retour de Gustave Koda : JSON lisible, champ date à harmoniser, test mobile encore incomplet. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [
+      {
+        "text": "Gustave Koda",
+        "label": "PERSONNE",
+        "start": 10,
+        "end": 22
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_005",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "P": "Gustave Koda"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_notes_009_00",
+    "text": "Pour l'Atelier Mélinive : référence REF-906, échéance déplacée, confirmation écrite attendue. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [
+      {
+        "text": "Atelier Mélinive",
+        "label": "ORGANISATION",
+        "start": 7,
+        "end": 23
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_009",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "ORG": "Atelier Mélinive"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_notes_018_03",
+    "text": "Étape de Saguenay : rencontre de la Coopérative Navavose, pause puis visite du local disponible. Prévoir une marge dans le planning : le trajet risque de prendre plus de temps si la pluie continue dans l'après-midi.",
+    "entities": [
+      {
+        "text": "Saguenay",
+        "label": "LIEU",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "text": "Coopérative Navavose",
+        "label": "ORGANISATION",
+        "start": 36,
+        "end": 56
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_018",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "LOC": "Saguenay",
+        "ORG": "Coopérative Navavose"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ordinary_002_02",
+    "text": "Le colis porte la référence COL-427 sur une étiquette collée sous le carton. La prochaine fois, prenons un peu plus de temps pour préparer les choses ; cela évitera de courir au dernier moment.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_002",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ordinary_004_00",
+    "text": "La mention HTTP apparaît dans les détails de la connexion du téléphone. Je vais finir de ranger avant de sortir ; il reste quelques affaires sur la table et les chaises gênent encore le passage.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_004",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_ordinary_004_03",
+    "text": "La mention HTTP apparaît dans les détails de la connexion du téléphone. J'ai demandé qu'on me prévienne en arrivant, car la sonnette fonctionne mal et je risque de ne pas entendre depuis la cour.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ordinary_003_00",
+    "text": "À San-Pédro, nous avons suivi les indications laissées par l'Institut Arodèle sur la porte. Je vais finir de ranger avant de sortir ; il reste quelques affaires sur la table et les chaises gênent encore le passage.",
+    "entities": [
+      {
+        "text": "San-Pédro",
+        "label": "LIEU",
+        "start": 2,
+        "end": 11
+      },
+      {
+        "text": "Institut Arodèle",
+        "label": "ORGANISATION",
+        "start": 61,
+        "end": 77
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_003",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "LOC": "San-Pédro",
+        "ORG": "Institut Arodèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ordinary_007_03",
+    "text": "En arrivant à Delémont, Louis-Paul Guérandel a préféré marcher jusqu'au lieu de rendez-vous. J'ai demandé qu'on me prévienne en arrivant, car la sonnette fonctionne mal et je risque de ne pas entendre depuis la cour.",
+    "entities": [
+      {
+        "text": "Delémont",
+        "label": "LIEU",
+        "start": 14,
+        "end": 22
+      },
+      {
+        "text": "Louis-Paul Guérandel",
+        "label": "PERSONNE",
+        "start": 24,
+        "end": 44
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_007",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "LOC": "Delémont",
+        "P": "Louis-Paul Guérandel"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ordinary_011_01",
+    "text": "Il faudra demander à Mariam Adéossi quelle table garder près de la fenêtre. Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [
+      {
+        "text": "Mariam Adéossi",
+        "label": "PERSONNE",
+        "start": 21,
+        "end": 35
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Mariam Adéossi"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_ordinary_016_01",
+    "text": "Le trajet proposé par Samira Tounkara est plus long que celui de Sékou Anani, mais il évite la route dégradée. Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [
+      {
+        "text": "Samira Tounkara",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 37
+      },
+      {
+        "text": "Sékou Anani",
+        "label": "PERSONNE",
+        "start": 65,
+        "end": 76
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_016",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Samira Tounkara",
+        "Q": "Sékou Anani"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_professional_002_03",
+    "text": "Le ticket REF-731 reste ouvert tant que le devis corrigé manque. Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_002",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_professional_007_03",
+    "text": "La note UTF-8 concerne l'import des caractères accentués dans le tableau partagé. Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_007",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_professional_005_05",
+    "text": "Après validation de Pascaline Ménand, le lot CSV pourra être transmis à l'Association Balidore. Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "entities": [
+      {
+        "text": "Pascaline Ménand",
+        "label": "PERSONNE",
+        "start": 20,
+        "end": 36
+      },
+      {
+        "text": "Association Balidore",
+        "label": "ORGANISATION",
+        "start": 74,
+        "end": 94
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_005",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "P": "Pascaline Ménand",
+        "ORG": "Association Balidore"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_professional_009_01",
+    "text": "Pour le contrat de l'Association Joridore, la rubrique VERSION conserve provisoirement la valeur v2.4. Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "entities": [
+      {
+        "text": "Association Joridore",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 41
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Association Joridore"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_professional_012_03",
+    "text": "À Lausanne, la fermeture anticipée des bureaux oblige le Collectif Zoradore à déplacer la permanence. Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive.",
+    "entities": [
+      {
+        "text": "Lausanne",
+        "label": "LIEU",
+        "start": 2,
+        "end": 10
+      },
+      {
+        "text": "Collectif Zoradore",
+        "label": "ORGANISATION",
+        "start": 57,
+        "end": 75
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_012",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {
+        "LOC": "Lausanne",
+        "ORG": "Collectif Zoradore"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_professional_014_02",
+    "text": "La note d'Yasmina Sarr distingue clairement l'accès à l'API et la consultation des archives. Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "entities": [
+      {
+        "text": "Yasmina Sarr",
+        "label": "PERSONNE",
+        "start": 10,
+        "end": 22
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_014",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "P": "Yasmina Sarr"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_professional_018_02",
+    "text": "Avant le déplacement à Kindia, vérifiez la disponibilité de l'équipe de l'Institut Ivamire. Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "entities": [
+      {
+        "text": "Kindia",
+        "label": "LIEU",
+        "start": 23,
+        "end": 29
+      },
+      {
+        "text": "Institut Ivamire",
+        "label": "ORGANISATION",
+        "start": 74,
+        "end": 90
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_018",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "LOC": "Kindia",
+        "ORG": "Institut Ivamire"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_support_005_00",
+    "text": "L'UUID copié depuis le journal ne correspond pas à celui affiché dans le détail. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_005",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_support_011_02",
+    "text": "Le téléchargement s'arrête avant la fin, même lorsque la connexion semble stable. Une capture de la fenêtre entière aiderait à comprendre la situation, à condition de masquer les informations qui ne sont pas utiles.",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_011",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_support_007_04",
+    "text": "Le ticket INC-218, ouvert par Fadima Kaboré, contient les étapes pour reproduire le gel de l'interface. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Fadima Kaboré",
+        "label": "PERSONNE",
+        "start": 30,
+        "end": 43
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_007",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "P": "Fadima Kaboré"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_support_013_00",
+    "text": "Le poste de permanence à Ouahigouya utilise toujours la version v1.8 du client local. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Ouahigouya",
+        "label": "LIEU",
+        "start": 25,
+        "end": 35
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_013",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {
+        "LOC": "Ouahigouya"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_support_018_04",
+    "text": "Pour « Les Voix des attentes paisibles », la recherche retourne une couverture ancienne malgré le remplacement du fichier. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Les Voix des attentes paisibles",
+        "label": "AUTRE",
+        "start": 7,
+        "end": 38
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_018",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {
+        "WORK": "Les Voix des attentes paisibles"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_support_019_01",
+    "text": "L'équipe de la Fondation Dalirèle a confirmé que le bouton RESTAURER reste désactivé après redémarrage. L'essai réalisé sur un second poste donne un résultat différent ; il faudrait comparer les réglages avant de conclure.",
+    "entities": [
+      {
+        "text": "Fondation Dalirèle",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 33
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_019",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Fondation Dalirèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_positive_support_019_05",
+    "text": "L'équipe du Collectif Hélirèle a confirmé que le bouton RESTAURER reste désactivé après redémarrage. L'essai réalisé sur un second poste donne un résultat différent ; il faudrait comparer les réglages avant de conclure.",
+    "entities": [
+      {
+        "text": "Collectif Hélirèle",
+        "label": "ORGANISATION",
+        "start": 12,
+        "end": 30
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_019",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "ORG": "Collectif Hélirèle"
+      }
+    },
+    "split": "train"
+  },
+  {
+    "id": "v2_negative_administrative_008_00",
+    "text": "La rubrique PIÈCES JOINTES précise quels documents doivent être fournis en copie. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_008",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_administrative_008_01",
+    "text": "La rubrique PIÈCES JOINTES précise quels documents doivent être fournis en copie. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_008",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_administrative_008_03",
+    "text": "La rubrique PIÈCES JOINTES précise quels documents doivent être fournis en copie. La prochaine permanence sera annoncée sur le panneau d'affichage ; il est conseillé de vérifier les horaires avant de se déplacer.",
+    "entities": [],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_administrative_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_administrative_004_00",
+    "text": "Le formulaire mentionne « Le Retour de la mer intérieure » dans la liste des publications déposées avec la demande. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [
+      {
+        "text": "Le Retour de la mer intérieure",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 56
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_004",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "WORK": "Le Retour de la mer intérieure"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_administrative_004_04",
+    "text": "Le formulaire mentionne « Le Chemin de la mer intérieure » dans la liste des publications déposées avec la demande. Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "entities": [
+      {
+        "text": "Le Chemin de la mer intérieure",
+        "label": "AUTRE",
+        "start": 26,
+        "end": 56
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_004",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "WORK": "Le Chemin de la mer intérieure"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_administrative_014_01",
+    "text": "Selon Agathe Ménand, le champ UUID du formulaire sert uniquement au suivi informatique du dépôt. Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "entities": [
+      {
+        "text": "Agathe Ménand",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 19
+      }
+    ],
+    "category": "administrative",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_administrative_014",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "P": "Agathe Ménand"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_ai_prompt_005_02",
+    "text": "Aide-moi à comprendre l'expiration d'un JWT pendant une session prolongée. Garde un ton simple et indique les limites de ta réponse, surtout lorsque plusieurs interprétations du passage restent possibles.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_005",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_ai_prompt_005_03",
+    "text": "Aide-moi à comprendre l'expiration d'un JWT pendant une session prolongée. Présente le résultat sous forme de tableau compact, puis ajoute une phrase pour expliquer le choix qui te semble le plus pertinent.",
+    "entities": [],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ai_prompt_005",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_ai_prompt_006_04",
+    "text": "Transforme les remarques du Centre Célinore en une liste d'actions que je pourrai vérifier moi-même. Commence par une explication courte, puis donne un exemple concret que je pourrai adapter sans avoir à tout réécrire.",
+    "entities": [
+      {
+        "text": "Centre Célinore",
+        "label": "ORGANISATION",
+        "start": 28,
+        "end": 43
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_006",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "ORG": "Centre Célinore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_ai_prompt_020_05",
+    "text": "Reformule pour la Coopérative Farilore ce message d'erreur JWT ; le lecteur ne connaît pas le vocabulaire technique. Si une information manque, pose une question précise au lieu de la deviner ; je préfère avancer en quelques étapes vérifiables.",
+    "entities": [
+      {
+        "text": "Coopérative Farilore",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 38
+      }
+    ],
+    "category": "ai_prompt",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ai_prompt_020",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Coopérative Farilore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_conversation_011_01",
+    "text": "Les assiettes propres sont dans le placard, au-dessus des grandes tasses. Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_011",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_conversation_011_03",
+    "text": "Les assiettes propres sont dans le placard, au-dessus des grandes tasses. J'ai pris une photo pour m'en souvenir, mais elle est floue ; je vais essayer de faire autrement.",
+    "entities": [],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_conversation_011",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_conversation_007_00",
+    "text": "À propos de l'Atelier Mélivane, qui peut confirmer la réception de la pièce jointe ? Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "entities": [
+      {
+        "text": "Atelier Mélivane",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 30
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "ORG": "Atelier Mélivane"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_conversation_016_04",
+    "text": "Je viens de montrer à Hawa Tchibozo le bouton intitulé VALIDER ; chez moi, il reste grisé. Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "entities": [
+      {
+        "text": "Hawa Tchibozo",
+        "label": "PERSONNE",
+        "start": 22,
+        "end": 35
+      }
+    ],
+    "category": "conversation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_conversation_016",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "P": "Hawa Tchibozo"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_cultural_001_02",
+    "text": "La notice JSON associe chaque extrait enregistré à sa durée de lecture. Le prêt reste possible pendant les horaires habituels, à condition de rapporter les ouvrages en bon état et de respecter la date convenue.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_001",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_cultural_002_02",
+    "text": "La référence ARC-529 relie l'affiche conservée et le programme de la soirée. Le prêt reste possible pendant les horaires habituels, à condition de rapporter les ouvrages en bon état et de respecter la date convenue.",
+    "entities": [],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_cultural_002",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_cultural_004_03",
+    "text": "Dans « La Cour des fenêtres allumées », le dernier dialogue donne un sens nouveau à la scène d'ouverture. Nous aimerions recueillir les retours du public pour améliorer la prochaine rencontre, notamment sur la durée et la disposition de la salle.",
+    "entities": [
+      {
+        "text": "La Cour des fenêtres allumées",
+        "label": "AUTRE",
+        "start": 7,
+        "end": 36
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_004",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "WORK": "La Cour des fenêtres allumées"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_cultural_004_05",
+    "text": "Dans « Les Pas des fenêtres allumées », le dernier dialogue donne un sens nouveau à la scène d'ouverture. Les bénévoles installeront les chaises avant l'ouverture des portes, puis garderont quelques places libres pour les personnes qui arrivent plus tard.",
+    "entities": [
+      {
+        "text": "Les Pas des fenêtres allumées",
+        "label": "AUTRE",
+        "start": 7,
+        "end": 36
+      }
+    ],
+    "category": "cultural",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_cultural_004",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "WORK": "Les Pas des fenêtres allumées"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_development_008_01",
+    "text": "Le test DEV-318 couvre le passage d'une liste vide à plusieurs éléments. La revue peut se concentrer sur cette petite fonction ; les changements de présentation seront traités séparément pour faciliter la comparaison.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_008",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_development_008_02",
+    "text": "Le test DEV-318 couvre le passage d'une liste vide à plusieurs éléments. Il reste à vérifier le chemin d'erreur et à s'assurer que les ressources ouvertes sont libérées même lorsque l'opération est interrompue.",
+    "entities": [],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_development_008",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_development_018_02",
+    "text": "La page de Kindia charge le plan fourni par l'Institut Ivadèle après confirmation de l'utilisateur. Il reste à vérifier le chemin d'erreur et à s'assurer que les ressources ouvertes sont libérées même lorsque l'opération est interrompue.",
+    "entities": [
+      {
+        "text": "Kindia",
+        "label": "LIEU",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "text": "Institut Ivadèle",
+        "label": "ORGANISATION",
+        "start": 46,
+        "end": 62
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_018",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {
+        "LOC": "Kindia",
+        "ORG": "Institut Ivadèle"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_development_018_05",
+    "text": "La page d'Ettelbruck charge le plan fourni par la Fondation Lumadèle après confirmation de l'utilisateur. La revue peut se concentrer sur cette petite fonction ; les changements de présentation seront traités séparément pour faciliter la comparaison.",
+    "entities": [
+      {
+        "text": "Ettelbruck",
+        "label": "LIEU",
+        "start": 10,
+        "end": 20
+      },
+      {
+        "text": "Fondation Lumadèle",
+        "label": "ORGANISATION",
+        "start": 50,
+        "end": 68
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_018",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {
+        "LOC": "Ettelbruck",
+        "ORG": "Fondation Lumadèle"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_development_019_04",
+    "text": "L'option CLI proposée par Fodé Tchabi active le mode détaillé seulement pour l'exécution courante. Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "entities": [
+      {
+        "text": "Fodé Tchabi",
+        "label": "PERSONNE",
+        "start": 26,
+        "end": 37
+      }
+    ],
+    "category": "development",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_development_019",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {
+        "P": "Fodé Tchabi"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_documentation_003_00",
+    "text": "Un UUID peut servir de clé de corrélation entre plusieurs étapes d'un traitement. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_003",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_documentation_003_03",
+    "text": "Un UUID peut servir de clé de corrélation entre plusieurs étapes d'un traitement. Les exemples servent à expliquer le fonctionnement général ; adaptez les valeurs à votre situation et conservez une trace des choix effectués.",
+    "entities": [],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_documentation_003",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_documentation_009_02",
+    "text": "Le schéma YAML proposé par le Centre Corative comporte une clé facultative nommée retry. En cas d'interruption, reprenez à la dernière étape confirmée et consultez le récapitulatif avant de recommencer toute la procédure.",
+    "entities": [
+      {
+        "text": "Centre Corative",
+        "label": "ORGANISATION",
+        "start": 30,
+        "end": 45
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_009",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "ORG": "Centre Corative"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_documentation_018_04",
+    "text": "Le chapitre sur Agadez sera complété lorsque le Centre Coranore aura fourni le plan des locaux. Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "entities": [
+      {
+        "text": "Agadez",
+        "label": "LIEU",
+        "start": 16,
+        "end": 22
+      },
+      {
+        "text": "Centre Coranore",
+        "label": "ORGANISATION",
+        "start": 48,
+        "end": 63
+      }
+    ],
+    "category": "documentation",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_documentation_018",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Niger",
+      "slot_values": {
+        "LOC": "Agadez",
+        "ORG": "Centre Coranore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_finance_002_00",
+    "text": "La référence FAC-613 permet de rapprocher le reçu et la demande de remboursement. Avant de finaliser le rapprochement, comparons les pièces disponibles et gardons les opérations contestées dans une liste séparée pour examen.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_002",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_finance_010_03",
+    "text": "Le remboursement sera examiné une fois le reçu original joint au dossier. Pour le mois prochain, il serait utile de distinguer les dépenses régulières des achats ponctuels afin de rendre le suivi plus lisible.",
+    "entities": [],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_finance_010",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_finance_006_02",
+    "text": "Le règlement de l'Atelier Vélilore sera rapproché du devis dès que le justificatif sera disponible. La clôture sera préparée en fin de journée, une fois les derniers reçus classés et les totaux contrôlés par une autre personne.",
+    "entities": [
+      {
+        "text": "Atelier Vélilore",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 34
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_006",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "ORG": "Atelier Vélilore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_finance_009_01",
+    "text": "Le rapprochement demandé par l'Association Bélalore utilise la référence FAC-613 dans le tableau de suivi. Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "entities": [
+      {
+        "text": "Association Bélalore",
+        "label": "ORGANISATION",
+        "start": 31,
+        "end": 51
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_009",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Association Bélalore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_finance_020_05",
+    "text": "L'API consultée par l'Association Balimane renvoie le statut EN_ATTENTE jusqu'à confirmation du règlement. Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "entities": [
+      {
+        "text": "Association Balimane",
+        "label": "ORGANISATION",
+        "start": 22,
+        "end": 42
+      }
+    ],
+    "category": "finance",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_finance_020",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Association Balimane"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_mobile_money_012_00",
+    "text": "Le guichet manque de liquidités et propose de revenir en début d'après-midi. Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_012",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Sénégal",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_mobile_money_012_01",
+    "text": "Le guichet manque de liquidités et propose de revenir en début d'après-midi. L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "entities": [],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_mobile_money_012",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_mobile_money_006_03",
+    "text": "Le lot de versements de l'Association Solamane attend la vérification du total annoncé par l'agent. Le client souhaite surtout connaître le délai de traitement ; il faut lui expliquer les prochaines étapes sans promettre une heure précise.",
+    "entities": [
+      {
+        "text": "Association Solamane",
+        "label": "ORGANISATION",
+        "start": 26,
+        "end": 46
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_006",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Association Solamane"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_mobile_money_008_03",
+    "text": "La vente de « Le Mur des promesses anciennes » apparaît deux fois dans le carnet de caisse ; comparons les reçus. Le client souhaite surtout connaître le délai de traitement ; il faut lui expliquer les prochaines étapes sans promettre une heure précise.",
+    "entities": [
+      {
+        "text": "Le Mur des promesses anciennes",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 44
+      }
+    ],
+    "category": "mobile_money",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_mobile_money_008",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "WORK": "Le Mur des promesses anciennes"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_notes_007_00",
+    "text": "Version v2.4 : relire les commentaires ajoutés après la dernière réunion. Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_007",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Guinée",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_notes_007_01",
+    "text": "Version v2.4 : relire les commentaires ajoutés après la dernière réunion. Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "entities": [],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_notes_007",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "Suisse",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_notes_001_01",
+    "text": "À rappeler : Éléonore Barro, après réception du devis corrigé. Ne pas oublier la question du délai. Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "entities": [
+      {
+        "text": "Éléonore Barro",
+        "label": "PERSONNE",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_001",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {
+        "P": "Éléonore Barro"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_notes_015_05",
+    "text": "Réponse de la Fondation Dalivose reçue ce matin : accord sur l'API, calendrier à discuter. Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "entities": [
+      {
+        "text": "Fondation Dalivose",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "category": "notes",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_notes_015",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Fondation Dalivose"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_ordinary_001_01",
+    "text": "Le fichier CSV m'aide à répartir les courses entre les différents rayons. Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_001",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_ordinary_009_03",
+    "text": "La nappe est encore humide ; mieux vaut attendre avant de la ranger. J'ai demandé qu'on me prévienne en arrivant, car la sonnette fonctionne mal et je risque de ne pas entendre depuis la cour.",
+    "entities": [],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_ordinary_009",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Luxembourg",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_ordinary_017_02",
+    "text": "Une caisse de livres destinée à l'Agence Lorimore contient plusieurs exemplaires de « Le Cahier rouge des fenêtres allumées ». La prochaine fois, prenons un peu plus de temps pour préparer les choses ; cela évitera de courir au dernier moment.",
+    "entities": [
+      {
+        "text": "Agence Lorimore",
+        "label": "ORGANISATION",
+        "start": 34,
+        "end": 49
+      },
+      {
+        "text": "Le Cahier rouge des fenêtres allumées",
+        "label": "AUTRE",
+        "start": 86,
+        "end": 123
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_017",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Bénin",
+      "slot_values": {
+        "ORG": "Agence Lorimore",
+        "WORK": "Le Cahier rouge des fenêtres allumées"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_ordinary_017_05",
+    "text": "Une caisse de livres destinée à l'Association Balisule contient plusieurs exemplaires de « La Route des fenêtres allumées ». Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "entities": [
+      {
+        "text": "Association Balisule",
+        "label": "ORGANISATION",
+        "start": 34,
+        "end": 54
+      },
+      {
+        "text": "La Route des fenêtres allumées",
+        "label": "AUTRE",
+        "start": 91,
+        "end": 121
+      }
+    ],
+    "category": "ordinary",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_ordinary_017",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "ORG": "Association Balisule",
+        "WORK": "La Route des fenêtres allumées"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_professional_006_02",
+    "text": "Le fichier XML reçu ce matin semble incomplet à partir de la deuxième page. Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_006",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_professional_012_02",
+    "text": "Le planning provisoire tient compte des absences signalées en début de semaine. Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "entities": [],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_professional_012",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Togo",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_professional_002_05",
+    "text": "La contribution de Mawéna Ouattara figure dans l'annexe JSON ; les autres retours arriveront vendredi. Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "entities": [
+      {
+        "text": "Mawéna Ouattara",
+        "label": "PERSONNE",
+        "start": 19,
+        "end": 34
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_002",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Canada",
+      "slot_values": {
+        "P": "Mawéna Ouattara"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_professional_015_00",
+    "text": "Merci au Centre Célidore pour l'envoi ; nous reviendrons sur les modalités pratiques après examen. Pour la suite, nous proposons un point bref chaque semaine afin de suivre les décisions et les tâches encore ouvertes.",
+    "entities": [
+      {
+        "text": "Centre Célidore",
+        "label": "ORGANISATION",
+        "start": 9,
+        "end": 24
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_015",
+      "variant": 0,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "ORG": "Centre Célidore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_professional_015_05",
+    "text": "Merci au Collectif Moradore pour l'envoi ; nous reviendrons sur les modalités pratiques après examen. Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "entities": [
+      {
+        "text": "Collectif Moradore",
+        "label": "ORGANISATION",
+        "start": 9,
+        "end": 27
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_015",
+      "variant": 5,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "ORG": "Collectif Moradore"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_professional_016_03",
+    "text": "Notre suivi porte désormais sur deux interlocuteurs : Afi Dossou et Agathe Kanté. Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive.",
+    "entities": [
+      {
+        "text": "Afi Dossou",
+        "label": "PERSONNE",
+        "start": 54,
+        "end": 64
+      },
+      {
+        "text": "Agathe Kanté",
+        "label": "PERSONNE",
+        "start": 68,
+        "end": 80
+      }
+    ],
+    "category": "professional",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_professional_016",
+      "variant": 3,
+      "editorial_context": "other_context",
+      "country_context": "Belgique",
+      "slot_values": {
+        "P": "Afi Dossou",
+        "Q": "Agathe Kanté"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_support_012_01",
+    "text": "Le clavier saisit deux caractères à chaque pression depuis le dernier redémarrage. L'essai réalisé sur un second poste donne un résultat différent ; il faudrait comparer les réglages avant de conclure.",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_012",
+      "variant": 1,
+      "editorial_context": "other_context",
+      "country_context": "France",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_negative_support_012_02",
+    "text": "Le clavier saisit deux caractères à chaque pression depuis le dernier redémarrage. Une capture de la fenêtre entière aiderait à comprendre la situation, à condition de masquer les informations qui ne sont pas utiles.",
+    "entities": [],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_negative_support_012",
+      "variant": 2,
+      "editorial_context": "african_context",
+      "country_context": "Burkina Faso",
+      "slot_values": {}
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_support_012_04",
+    "text": "Merci de demander à l'Atelier Vélisane une capture de l'erreur, en masquant les données affichées. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Atelier Vélisane",
+        "label": "ORGANISATION",
+        "start": 22,
+        "end": 38
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_012",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Mali",
+      "slot_values": {
+        "ORG": "Atelier Vélisane"
+      }
+    },
+    "split": "validation"
+  },
+  {
+    "id": "v2_positive_support_017_04",
+    "text": "Le clavier de la salle à Daloa ne permet plus à l'Institut Almérèle de saisir les accents correctement. Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "entities": [
+      {
+        "text": "Daloa",
+        "label": "LIEU",
+        "start": 25,
+        "end": 30
+      },
+      {
+        "text": "Institut Almérèle",
+        "label": "ORGANISATION",
+        "start": 50,
+        "end": 67
+      }
+    ],
+    "category": "support",
+    "source": "synthetic_template",
+    "metadata": {
+      "template_id": "v2_positive_support_017",
+      "variant": 4,
+      "editorial_context": "african_context",
+      "country_context": "Côte d'Ivoire",
+      "slot_values": {
+        "LOC": "Daloa",
+        "ORG": "Institut Almérèle"
+      }
+    },
+    "split": "validation"
+  }
+]

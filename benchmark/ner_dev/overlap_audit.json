@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "person_african_001",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.6140350877192983
+  },
+  {
+    "id": "person_african_002",
+    "nearest_old_id": "ai_prompt_019",
+    "similarity": 0.44285714285714284
+  },
+  {
+    "id": "person_african_003",
+    "nearest_old_id": "african_context_018",
+    "similarity": 0.5050505050505051
+  },
+  {
+    "id": "person_african_004",
+    "nearest_old_id": "hard_negative_036",
+    "similarity": 0.45161290322580644
+  },
+  {
+    "id": "person_african_005",
+    "nearest_old_id": "african_context_024",
+    "similarity": 0.44680851063829785
+  },
+  {
+    "id": "person_african_006",
+    "nearest_old_id": "african_context_041",
+    "similarity": 0.47619047619047616
+  },
+  {
+    "id": "person_african_007",
+    "nearest_old_id": "african_context_017",
+    "similarity": 0.39215686274509803
+  },
+  {
+    "id": "person_african_008",
+    "nearest_old_id": "african_context_006",
+    "similarity": 0.4791666666666667
+  },
+  {
+    "id": "person_african_009",
+    "nearest_old_id": "identity_002",
+    "similarity": 0.4418604651162791
+  },
+  {
+    "id": "person_african_010",
+    "nearest_old_id": "african_context_040",
+    "similarity": 0.46808510638297873
+  },
+  {
+    "id": "person_african_011",
+    "nearest_old_id": "identity_019",
+    "similarity": 0.425531914893617
+  },
+  {
+    "id": "person_african_012",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.448
+  },
+  {
+    "id": "person_african_013",
+    "nearest_old_id": "african_context_035",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "person_african_014",
+    "nearest_old_id": "holdout_identity_025",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "person_african_015",
+    "nearest_old_id": "african_context_031",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "person_african_016",
+    "nearest_old_id": "mobile_money_025",
+    "similarity": 0.45098039215686275
+  },
+  {
+    "id": "person_african_017",
+    "nearest_old_id": "identity_003",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "person_african_018",
+    "nearest_old_id": "identity_018",
+    "similarity": 0.49019607843137253
+  },
+  {
+    "id": "person_african_019",
+    "nearest_old_id": "ai_prompt_025",
+    "similarity": 0.4461538461538462
+  },
+  {
+    "id": "person_african_020",
+    "nearest_old_id": "mobile_money_026",
+    "similarity": 0.4421052631578947
+  },
+  {
+    "id": "person_african_021",
+    "nearest_old_id": "identity_024",
+    "similarity": 0.5242718446601942
+  },
+  {
+    "id": "person_african_022",
+    "nearest_old_id": "identity_024",
+    "similarity": 0.6371681415929203
+  },
+  {
+    "id": "person_african_023",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.5
+  },
+  {
+    "id": "person_african_024",
+    "nearest_old_id": "hard_negative_039",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "person_african_025",
+    "nearest_old_id": "ai_prompt_024",
+    "similarity": 0.5
+  },
+  {
+    "id": "person_african_026",
+    "nearest_old_id": "hard_negative_036",
+    "similarity": 0.5208333333333334
+  },
+  {
+    "id": "person_african_027",
+    "nearest_old_id": "holdout_african_context_021",
+    "similarity": 0.43478260869565216
+  },
+  {
+    "id": "person_african_028",
+    "nearest_old_id": "identity_025",
+    "similarity": 0.4375
+  },
+  {
+    "id": "person_african_029",
+    "nearest_old_id": "hard_negative_047",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "person_african_030",
+    "nearest_old_id": "hard_negative_036",
+    "similarity": 0.46296296296296297
+  },
+  {
+    "id": "person_african_031",
+    "nearest_old_id": "holdout_identity_023",
+    "similarity": 0.49230769230769234
+  },
+  {
+    "id": "person_african_032",
+    "nearest_old_id": "african_context_002",
+    "similarity": 0.5737704918032787
+  },
+  {
+    "id": "person_african_033",
+    "nearest_old_id": "african_context_037",
+    "similarity": 0.48598130841121495
+  },
+  {
+    "id": "person_african_034",
+    "nearest_old_id": "ai_prompt_002",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "person_african_035",
+    "nearest_old_id": "african_context_030",
+    "similarity": 0.4339622641509434
+  },
+  {
+    "id": "person_other_001",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.6722689075630253
+  },
+  {
+    "id": "person_other_002",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.41739130434782606
+  },
+  {
+    "id": "person_other_003",
+    "nearest_old_id": "african_context_035",
+    "similarity": 0.5357142857142857
+  },
+  {
+    "id": "person_other_004",
+    "nearest_old_id": "hard_negative_036",
+    "similarity": 0.4807692307692308
+  },
+  {
+    "id": "person_other_005",
+    "nearest_old_id": "identity_010",
+    "similarity": 0.4489795918367347
+  },
+  {
+    "id": "person_other_006",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.4462809917355372
+  },
+  {
+    "id": "person_other_007",
+    "nearest_old_id": "hard_negative_031",
+    "similarity": 0.3783783783783784
+  },
+  {
+    "id": "person_other_008",
+    "nearest_old_id": "holdout_identity_011",
+    "similarity": 0.4258064516129032
+  },
+  {
+    "id": "person_other_009",
+    "nearest_old_id": "hard_negative_010",
+    "similarity": 0.4842105263157895
+  },
+  {
+    "id": "person_other_010",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.43902439024390244
+  },
+  {
+    "id": "person_other_011",
+    "nearest_old_id": "hard_negative_045",
+    "similarity": 0.46616541353383456
+  },
+  {
+    "id": "person_other_012",
+    "nearest_old_id": "identity_026",
+    "similarity": 0.4778761061946903
+  },
+  {
+    "id": "person_other_013",
+    "nearest_old_id": "holdout_hard_negative_010",
+    "similarity": 0.44274809160305345
+  },
+  {
+    "id": "person_other_014",
+    "nearest_old_id": "african_context_024",
+    "similarity": 0.43373493975903615
+  },
+  {
+    "id": "person_other_015",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.6262626262626263
+  },
+  {
+    "id": "person_other_016",
+    "nearest_old_id": "holdout_hard_negative_007",
+    "similarity": 0.4406779661016949
+  },
+  {
+    "id": "person_other_017",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.47706422018348627
+  },
+  {
+    "id": "person_other_018",
+    "nearest_old_id": "african_context_019",
+    "similarity": 0.46464646464646464
+  },
+  {
+    "id": "person_other_019",
+    "nearest_old_id": "identity_008",
+    "similarity": 0.5098039215686274
+  },
+  {
+    "id": "person_other_020",
+    "nearest_old_id": "hard_negative_039",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "person_other_021",
+    "nearest_old_id": "african_context_001",
+    "similarity": 0.45045045045045046
+  },
+  {
+    "id": "person_other_022",
+    "nearest_old_id": "identity_024",
+    "similarity": 0.5
+  },
+  {
+    "id": "person_other_023",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.47191011235955055
+  },
+  {
+    "id": "person_other_024",
+    "nearest_old_id": "hard_negative_020",
+    "similarity": 0.4819277108433735
+  },
+  {
+    "id": "person_other_025",
+    "nearest_old_id": "ai_prompt_004",
+    "similarity": 0.5128205128205128
+  },
+  {
+    "id": "person_other_026",
+    "nearest_old_id": "african_context_013",
+    "similarity": 0.4909090909090909
+  },
+  {
+    "id": "person_other_027",
+    "nearest_old_id": "technical_029",
+    "similarity": 0.45614035087719296
+  },
+  {
+    "id": "person_other_028",
+    "nearest_old_id": "identity_021",
+    "similarity": 0.4948453608247423
+  },
+  {
+    "id": "person_other_029",
+    "nearest_old_id": "hard_negative_007",
+    "similarity": 0.43137254901960786
+  },
+  {
+    "id": "person_other_030",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.48
+  },
+  {
+    "id": "person_other_031",
+    "nearest_old_id": "mobile_money_034",
+    "similarity": 0.5370370370370371
+  },
+  {
+    "id": "person_other_032",
+    "nearest_old_id": "hard_negative_045",
+    "similarity": 0.5070422535211268
+  },
+  {
+    "id": "person_other_033",
+    "nearest_old_id": "african_context_045",
+    "similarity": 0.48
+  },
+  {
+    "id": "person_other_034",
+    "nearest_old_id": "holdout_hard_negative_024",
+    "similarity": 0.4107142857142857
+  },
+  {
+    "id": "person_other_035",
+    "nearest_old_id": "african_context_049",
+    "similarity": 0.5217391304347826
+  },
+  {
+    "id": "org_african_001",
+    "nearest_old_id": "african_context_031",
+    "similarity": 0.43564356435643564
+  },
+  {
+    "id": "org_african_002",
+    "nearest_old_id": "identity_023",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "org_african_003",
+    "nearest_old_id": "identity_007",
+    "similarity": 0.4444444444444444
+  },
+  {
+    "id": "org_african_004",
+    "nearest_old_id": "african_context_005",
+    "similarity": 0.49572649572649574
+  },
+  {
+    "id": "org_african_005",
+    "nearest_old_id": "identity_028",
+    "similarity": 0.5116279069767442
+  },
+  {
+    "id": "org_african_006",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.5054945054945055
+  },
+  {
+    "id": "org_african_007",
+    "nearest_old_id": "ai_prompt_016",
+    "similarity": 0.4460431654676259
+  },
+  {
+    "id": "org_african_008",
+    "nearest_old_id": "identity_028",
+    "similarity": 0.5
+  },
+  {
+    "id": "org_african_009",
+    "nearest_old_id": "african_context_035",
+    "similarity": 0.5178571428571429
+  },
+  {
+    "id": "org_african_010",
+    "nearest_old_id": "holdout_identity_015",
+    "similarity": 0.4755244755244755
+  },
+  {
+    "id": "org_african_011",
+    "nearest_old_id": "identity_015",
+    "similarity": 0.5576923076923077
+  },
+  {
+    "id": "org_african_012",
+    "nearest_old_id": "african_context_040",
+    "similarity": 0.45614035087719296
+  },
+  {
+    "id": "org_african_013",
+    "nearest_old_id": "african_context_040",
+    "similarity": 0.47706422018348627
+  },
+  {
+    "id": "org_african_014",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.49504950495049505
+  },
+  {
+    "id": "org_african_015",
+    "nearest_old_id": "hard_negative_021",
+    "similarity": 0.45161290322580644
+  },
+  {
+    "id": "org_african_016",
+    "nearest_old_id": "hard_negative_042",
+    "similarity": 0.4489795918367347
+  },
+  {
+    "id": "org_african_017",
+    "nearest_old_id": "african_context_031",
+    "similarity": 0.4731182795698925
+  },
+  {
+    "id": "org_african_018",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.4576271186440678
+  },
+  {
+    "id": "org_african_019",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.46846846846846846
+  },
+  {
+    "id": "org_african_020",
+    "nearest_old_id": "hard_negative_033",
+    "similarity": 0.5517241379310345
+  },
+  {
+    "id": "org_other_001",
+    "nearest_old_id": "hard_negative_043",
+    "similarity": 0.46153846153846156
+  },
+  {
+    "id": "org_other_002",
+    "nearest_old_id": "hard_negative_018",
+    "similarity": 0.5233644859813084
+  },
+  {
+    "id": "org_other_003",
+    "nearest_old_id": "ai_prompt_016",
+    "similarity": 0.49635036496350365
+  },
+  {
+    "id": "org_other_004",
+    "nearest_old_id": "african_context_010",
+    "similarity": 0.42016806722689076
+  },
+  {
+    "id": "org_other_005",
+    "nearest_old_id": "identity_034",
+    "similarity": 0.45714285714285713
+  },
+  {
+    "id": "org_other_006",
+    "nearest_old_id": "african_context_007",
+    "similarity": 0.48214285714285715
+  },
+  {
+    "id": "org_other_007",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.47368421052631576
+  },
+  {
+    "id": "org_other_008",
+    "nearest_old_id": "hard_negative_021",
+    "similarity": 0.47619047619047616
+  },
+  {
+    "id": "org_other_009",
+    "nearest_old_id": "hard_negative_044",
+    "similarity": 0.5196850393700787
+  },
+  {
+    "id": "org_other_010",
+    "nearest_old_id": "identity_015",
+    "similarity": 0.44036697247706424
+  },
+  {
+    "id": "org_other_011",
+    "nearest_old_id": "holdout_african_context_019",
+    "similarity": 0.45255474452554745
+  },
+  {
+    "id": "org_other_012",
+    "nearest_old_id": "holdout_african_context_003",
+    "similarity": 0.453125
+  },
+  {
+    "id": "org_other_013",
+    "nearest_old_id": "african_context_014",
+    "similarity": 0.43478260869565216
+  },
+  {
+    "id": "org_other_014",
+    "nearest_old_id": "identity_014",
+    "similarity": 0.4727272727272727
+  },
+  {
+    "id": "org_other_015",
+    "nearest_old_id": "african_context_040",
+    "similarity": 0.46464646464646464
+  },
+  {
+    "id": "org_other_016",
+    "nearest_old_id": "hard_negative_043",
+    "similarity": 0.4918032786885246
+  },
+  {
+    "id": "org_other_017",
+    "nearest_old_id": "holdout_hard_negative_035",
+    "similarity": 0.47058823529411764
+  },
+  {
+    "id": "org_other_018",
+    "nearest_old_id": "holdout_hard_negative_020",
+    "similarity": 0.4536082474226804
+  },
+  {
+    "id": "org_other_019",
+    "nearest_old_id": "holdout_identity_006",
+    "similarity": 0.4375
+  },
+  {
+    "id": "org_other_020",
+    "nearest_old_id": "holdout_ai_prompt_002",
+    "similarity": 0.46464646464646464
+  },
+  {
+    "id": "place_african_001",
+    "nearest_old_id": "ai_prompt_022",
+    "similarity": 0.5178571428571429
+  },
+  {
+    "id": "place_african_002",
+    "nearest_old_id": "identity_022",
+    "similarity": 0.5168539325842697
+  },
+  {
+    "id": "place_african_003",
+    "nearest_old_id": "identity_050",
+    "similarity": 0.49206349206349204
+  },
+  {
+    "id": "place_african_004",
+    "nearest_old_id": "identity_026",
+    "similarity": 0.4931506849315068
+  },
+  {
+    "id": "place_african_005",
+    "nearest_old_id": "african_context_016",
+    "similarity": 0.4470588235294118
+  },
+  {
+    "id": "place_african_006",
+    "nearest_old_id": "identity_012",
+    "similarity": 0.4672897196261682
+  },
+  {
+    "id": "place_african_007",
+    "nearest_old_id": "holdout_hard_negative_024",
+    "similarity": 0.5054945054945055
+  },
+  {
+    "id": "place_african_008",
+    "nearest_old_id": "identity_018",
+    "similarity": 0.46153846153846156
+  },
+  {
+    "id": "place_african_009",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.48598130841121495
+  },
+  {
+    "id": "place_african_010",
+    "nearest_old_id": "hard_negative_040",
+    "similarity": 0.5168539325842697
+  },
+  {
+    "id": "place_african_011",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.5274725274725275
+  },
+  {
+    "id": "place_african_012",
+    "nearest_old_id": "hard_negative_029",
+    "similarity": 0.4948453608247423
+  },
+  {
+    "id": "place_african_013",
+    "nearest_old_id": "hard_negative_031",
+    "similarity": 0.5797101449275363
+  },
+  {
+    "id": "place_african_014",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.574468085106383
+  },
+  {
+    "id": "place_african_015",
+    "nearest_old_id": "african_context_039",
+    "similarity": 0.5185185185185185
+  },
+  {
+    "id": "place_african_016",
+    "nearest_old_id": "identity_017",
+    "similarity": 0.42696629213483145
+  },
+  {
+    "id": "place_african_017",
+    "nearest_old_id": "hard_negative_010",
+    "similarity": 0.4418604651162791
+  },
+  {
+    "id": "place_african_018",
+    "nearest_old_id": "identity_026",
+    "similarity": 0.44680851063829785
+  },
+  {
+    "id": "place_african_019",
+    "nearest_old_id": "hard_negative_031",
+    "similarity": 0.5454545454545454
+  },
+  {
+    "id": "place_african_020",
+    "nearest_old_id": "holdout_identity_015",
+    "similarity": 0.49624060150375937
+  },
+  {
+    "id": "place_other_001",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.5227272727272727
+  },
+  {
+    "id": "place_other_002",
+    "nearest_old_id": "african_context_009",
+    "similarity": 0.4594594594594595
+  },
+  {
+    "id": "place_other_003",
+    "nearest_old_id": "hard_negative_026",
+    "similarity": 0.5370370370370371
+  },
+  {
+    "id": "place_other_004",
+    "nearest_old_id": "hard_negative_031",
+    "similarity": 0.5
+  },
+  {
+    "id": "place_other_005",
+    "nearest_old_id": "hard_negative_020",
+    "similarity": 0.4791666666666667
+  },
+  {
+    "id": "place_other_006",
+    "nearest_old_id": "identity_012",
+    "similarity": 0.4672897196261682
+  },
+  {
+    "id": "place_other_007",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.5
+  },
+  {
+    "id": "place_other_008",
+    "nearest_old_id": "identity_018",
+    "similarity": 0.5135135135135135
+  },
+  {
+    "id": "place_other_009",
+    "nearest_old_id": "hard_negative_042",
+    "similarity": 0.4583333333333333
+  },
+  {
+    "id": "place_other_010",
+    "nearest_old_id": "african_context_013",
+    "similarity": 0.46153846153846156
+  },
+  {
+    "id": "place_other_011",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.5504587155963303
+  },
+  {
+    "id": "place_other_012",
+    "nearest_old_id": "identity_036",
+    "similarity": 0.4634146341463415
+  },
+  {
+    "id": "place_other_013",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.5272727272727272
+  },
+  {
+    "id": "place_other_014",
+    "nearest_old_id": "holdout_hard_negative_020",
+    "similarity": 0.4842105263157895
+  },
+  {
+    "id": "place_other_015",
+    "nearest_old_id": "hard_negative_013",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "place_other_016",
+    "nearest_old_id": "hard_negative_007",
+    "similarity": 0.49411764705882355
+  },
+  {
+    "id": "place_other_017",
+    "nearest_old_id": "hard_negative_005",
+    "similarity": 0.45454545454545453
+  },
+  {
+    "id": "place_other_018",
+    "nearest_old_id": "mobile_money_018",
+    "similarity": 0.496
+  },
+  {
+    "id": "place_other_019",
+    "nearest_old_id": "african_context_003",
+    "similarity": 0.4918032786885246
+  },
+  {
+    "id": "place_other_020",
+    "nearest_old_id": "holdout_identity_015",
+    "similarity": 0.4715447154471545
+  },
+  {
+    "id": "misc_positive_001",
+    "nearest_old_id": "african_context_007",
+    "similarity": 0.46017699115044247
+  },
+  {
+    "id": "misc_positive_002",
+    "nearest_old_id": "hard_negative_032",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "misc_positive_003",
+    "nearest_old_id": "ai_prompt_016",
+    "similarity": 0.5205479452054794
+  },
+  {
+    "id": "misc_positive_004",
+    "nearest_old_id": "african_context_015",
+    "similarity": 0.4888888888888889
+  },
+  {
+    "id": "misc_positive_005",
+    "nearest_old_id": "hard_negative_042",
+    "similarity": 0.47058823529411764
+  },
+  {
+    "id": "misc_positive_006",
+    "nearest_old_id": "holdout_hard_negative_013",
+    "similarity": 0.40875912408759124
+  },
+  {
+    "id": "misc_positive_007",
+    "nearest_old_id": "african_context_014",
+    "similarity": 0.44
+  },
+  {
+    "id": "misc_positive_008",
+    "nearest_old_id": "hard_negative_033",
+    "similarity": 0.43859649122807015
+  },
+  {
+    "id": "misc_positive_009",
+    "nearest_old_id": "hard_negative_001",
+    "similarity": 0.49557522123893805
+  },
+  {
+    "id": "misc_positive_010",
+    "nearest_old_id": "african_context_047",
+    "similarity": 0.47619047619047616
+  },
+  {
+    "id": "misc_positive_011",
+    "nearest_old_id": "african_context_015",
+    "similarity": 0.47191011235955055
+  },
+  {
+    "id": "misc_positive_012",
+    "nearest_old_id": "hard_negative_033",
+    "similarity": 0.46153846153846156
+  },
+  {
+    "id": "misc_positive_013",
+    "nearest_old_id": "hard_negative_005",
+    "similarity": 0.5050505050505051
+  },
+  {
+    "id": "misc_positive_014",
+    "nearest_old_id": "identity_001",
+    "similarity": 0.5225225225225225
+  },
+  {
+    "id": "misc_positive_015",
+    "nearest_old_id": "holdout_hard_negative_035",
+    "similarity": 0.44047619047619047
+  },
+  {
+    "id": "misc_positive_016",
+    "nearest_old_id": "african_context_038",
+    "similarity": 0.43478260869565216
+  },
+  {
+    "id": "misc_positive_017",
+    "nearest_old_id": "hard_negative_018",
+    "similarity": 0.46464646464646464
+  },
+  {
+    "id": "misc_positive_018",
+    "nearest_old_id": "holdout_hard_negative_004",
+    "similarity": 0.4852941176470588
+  },
+  {
+    "id": "misc_positive_019",
+    "nearest_old_id": "african_context_019",
+    "similarity": 0.48936170212765956
+  },
+  {
+    "id": "misc_positive_020",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.5271317829457365
+  },
+  {
+    "id": "misc_positive_021",
+    "nearest_old_id": "african_context_001",
+    "similarity": 0.5040650406504065
+  },
+  {
+    "id": "misc_positive_022",
+    "nearest_old_id": "holdout_identity_009",
+    "similarity": 0.4418604651162791
+  },
+  {
+    "id": "misc_positive_023",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.46846846846846846
+  },
+  {
+    "id": "misc_positive_024",
+    "nearest_old_id": "mobile_money_003",
+    "similarity": 0.46017699115044247
+  },
+  {
+    "id": "misc_positive_025",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.4915254237288136
+  },
+  {
+    "id": "ai_prompt_001",
+    "nearest_old_id": "holdout_identity_011",
+    "similarity": 0.4457831325301205
+  },
+  {
+    "id": "ai_prompt_002",
+    "nearest_old_id": "holdout_hard_negative_010",
+    "similarity": 0.47058823529411764
+  },
+  {
+    "id": "ai_prompt_003",
+    "nearest_old_id": "mobile_money_034",
+    "similarity": 0.4393939393939394
+  },
+  {
+    "id": "ai_prompt_004",
+    "nearest_old_id": "holdout_african_context_020",
+    "similarity": 0.45751633986928103
+  },
+  {
+    "id": "ai_prompt_005",
+    "nearest_old_id": "ai_prompt_002",
+    "similarity": 0.5142857142857142
+  },
+  {
+    "id": "ai_prompt_006",
+    "nearest_old_id": "holdout_identity_024",
+    "similarity": 0.45714285714285713
+  },
+  {
+    "id": "ai_prompt_007",
+    "nearest_old_id": "hard_negative_001",
+    "similarity": 0.44642857142857145
+  },
+  {
+    "id": "ai_prompt_008",
+    "nearest_old_id": "ai_prompt_016",
+    "similarity": 0.5766871165644172
+  },
+  {
+    "id": "ai_prompt_009",
+    "nearest_old_id": "holdout_hard_negative_011",
+    "similarity": 0.5106382978723404
+  },
+  {
+    "id": "ai_prompt_010",
+    "nearest_old_id": "ai_prompt_004",
+    "similarity": 0.5294117647058824
+  },
+  {
+    "id": "ai_prompt_011",
+    "nearest_old_id": "ai_prompt_007",
+    "similarity": 0.4714285714285714
+  },
+  {
+    "id": "ai_prompt_012",
+    "nearest_old_id": "ai_prompt_025",
+    "similarity": 0.5
+  },
+  {
+    "id": "ai_prompt_013",
+    "nearest_old_id": "identity_036",
+    "similarity": 0.4339622641509434
+  },
+  {
+    "id": "ai_prompt_014",
+    "nearest_old_id": "hard_negative_020",
+    "similarity": 0.45901639344262296
+  },
+  {
+    "id": "ai_prompt_015",
+    "nearest_old_id": "african_context_031",
+    "similarity": 0.5
+  },
+  {
+    "id": "technical_positive_001",
+    "nearest_old_id": "identity_026",
+    "similarity": 0.5154639175257731
+  },
+  {
+    "id": "technical_positive_002",
+    "nearest_old_id": "hard_negative_021",
+    "similarity": 0.5894736842105263
+  },
+  {
+    "id": "technical_positive_003",
+    "nearest_old_id": "identity_021",
+    "similarity": 0.5094339622641509
+  },
+  {
+    "id": "technical_positive_004",
+    "nearest_old_id": "identity_010",
+    "similarity": 0.5365853658536586
+  },
+  {
+    "id": "technical_positive_005",
+    "nearest_old_id": "african_context_040",
+    "similarity": 0.46601941747572817
+  },
+  {
+    "id": "technical_positive_006",
+    "nearest_old_id": "holdout_mobile_money_016",
+    "similarity": 0.4230769230769231
+  },
+  {
+    "id": "technical_positive_007",
+    "nearest_old_id": "identity_014",
+    "similarity": 0.4742268041237113
+  },
+  {
+    "id": "technical_positive_008",
+    "nearest_old_id": "identity_002",
+    "similarity": 0.49382716049382713
+  },
+  {
+    "id": "technical_positive_009",
+    "nearest_old_id": "holdout_hard_negative_027",
+    "similarity": 0.43902439024390244
+  },
+  {
+    "id": "technical_positive_010",
+    "nearest_old_id": "hard_negative_029",
+    "similarity": 0.4406779661016949
+  },
+  {
+    "id": "technical_positive_011",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.47540983606557374
+  },
+  {
+    "id": "technical_positive_012",
+    "nearest_old_id": "holdout_identity_020",
+    "similarity": 0.425
+  },
+  {
+    "id": "technical_positive_013",
+    "nearest_old_id": "holdout_african_context_016",
+    "similarity": 0.41916167664670656
+  },
+  {
+    "id": "technical_positive_014",
+    "nearest_old_id": "holdout_mobile_money_018",
+    "similarity": 0.4397905759162304
+  },
+  {
+    "id": "technical_positive_015",
+    "nearest_old_id": "african_context_013",
+    "similarity": 0.46017699115044247
+  },
+  {
+    "id": "hard_negative_technical_001",
+    "nearest_old_id": "hard_negative_016",
+    "similarity": 0.4305555555555556
+  },
+  {
+    "id": "hard_negative_technical_002",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.4727272727272727
+  },
+  {
+    "id": "hard_negative_technical_003",
+    "nearest_old_id": "holdout_hard_negative_011",
+    "similarity": 0.4580152671755725
+  },
+  {
+    "id": "hard_negative_technical_004",
+    "nearest_old_id": "holdout_hard_negative_013",
+    "similarity": 0.46715328467153283
+  },
+  {
+    "id": "hard_negative_technical_005",
+    "nearest_old_id": "hard_negative_013",
+    "similarity": 0.6213592233009708
+  },
+  {
+    "id": "hard_negative_technical_006",
+    "nearest_old_id": "hard_negative_026",
+    "similarity": 0.5576923076923077
+  },
+  {
+    "id": "hard_negative_technical_007",
+    "nearest_old_id": "holdout_hard_negative_035",
+    "similarity": 0.5217391304347826
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "nearest_old_id": "holdout_hard_negative_019",
+    "similarity": 0.4489795918367347
+  },
+  {
+    "id": "hard_negative_technical_009",
+    "nearest_old_id": "african_context_041",
+    "similarity": 0.509090909090909
+  },
+  {
+    "id": "hard_negative_technical_010",
+    "nearest_old_id": "african_context_035",
+    "similarity": 0.4485981308411215
+  },
+  {
+    "id": "hard_negative_technical_011",
+    "nearest_old_id": "mobile_money_034",
+    "similarity": 0.45045045045045046
+  },
+  {
+    "id": "hard_negative_technical_012",
+    "nearest_old_id": "holdout_hard_negative_024",
+    "similarity": 0.5656565656565656
+  },
+  {
+    "id": "hard_negative_technical_013",
+    "nearest_old_id": "holdout_hard_negative_013",
+    "similarity": 0.39705882352941174
+  },
+  {
+    "id": "hard_negative_technical_014",
+    "nearest_old_id": "holdout_hard_negative_006",
+    "similarity": 0.4714285714285714
+  },
+  {
+    "id": "hard_negative_technical_015",
+    "nearest_old_id": "identity_018",
+    "similarity": 0.4421052631578947
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "nearest_old_id": "african_context_038",
+    "similarity": 0.47058823529411764
+  },
+  {
+    "id": "hard_negative_technical_017",
+    "nearest_old_id": "hard_negative_042",
+    "similarity": 0.49504950495049505
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "nearest_old_id": "holdout_hard_negative_023",
+    "similarity": 0.4672897196261682
+  },
+  {
+    "id": "hard_negative_technical_019",
+    "nearest_old_id": "hard_negative_050",
+    "similarity": 0.5132743362831859
+  },
+  {
+    "id": "hard_negative_technical_020",
+    "nearest_old_id": "holdout_hard_negative_024",
+    "similarity": 0.4642857142857143
+  },
+  {
+    "id": "hard_negative_technical_021",
+    "nearest_old_id": "hard_negative_051",
+    "similarity": 0.4716981132075472
+  },
+  {
+    "id": "hard_negative_technical_022",
+    "nearest_old_id": "african_context_023",
+    "similarity": 0.46296296296296297
+  },
+  {
+    "id": "hard_negative_technical_023",
+    "nearest_old_id": "holdout_hard_negative_009",
+    "similarity": 0.46
+  },
+  {
+    "id": "hard_negative_technical_024",
+    "nearest_old_id": "hard_negative_035",
+    "similarity": 0.5054945054945055
+  },
+  {
+    "id": "hard_negative_technical_025",
+    "nearest_old_id": "hard_negative_042",
+    "similarity": 0.4536082474226804
+  },
+  {
+    "id": "hard_negative_technical_026",
+    "nearest_old_id": "identity_021",
+    "similarity": 0.4946236559139785
+  },
+  {
+    "id": "hard_negative_technical_027",
+    "nearest_old_id": "hard_negative_021",
+    "similarity": 0.5862068965517241
+  },
+  {
+    "id": "hard_negative_technical_028",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.6504065040650406
+  },
+  {
+    "id": "hard_negative_technical_029",
+    "nearest_old_id": "holdout_hard_negative_020",
+    "similarity": 0.4144144144144144
+  },
+  {
+    "id": "hard_negative_technical_030",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.48484848484848486
+  },
+  {
+    "id": "hard_negative_technical_031",
+    "nearest_old_id": "holdout_identity_015",
+    "similarity": 0.453125
+  },
+  {
+    "id": "hard_negative_technical_032",
+    "nearest_old_id": "identity_003",
+    "similarity": 0.4946236559139785
+  },
+  {
+    "id": "hard_negative_technical_033",
+    "nearest_old_id": "hard_negative_029",
+    "similarity": 0.5040650406504065
+  },
+  {
+    "id": "hard_negative_technical_034",
+    "nearest_old_id": "hard_negative_018",
+    "similarity": 0.5567010309278351
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "nearest_old_id": "hard_negative_037",
+    "similarity": 0.46153846153846156
+  },
+  {
+    "id": "hard_negative_technical_036",
+    "nearest_old_id": "holdout_hard_negative_038",
+    "similarity": 0.4666666666666667
+  },
+  {
+    "id": "hard_negative_technical_037",
+    "nearest_old_id": "hard_negative_022",
+    "similarity": 0.6386554621848739
+  },
+  {
+    "id": "hard_negative_technical_038",
+    "nearest_old_id": "african_context_015",
+    "similarity": 0.5054945054945055
+  },
+  {
+    "id": "hard_negative_technical_039",
+    "nearest_old_id": "hard_negative_011",
+    "similarity": 0.4642857142857143
+  },
+  {
+    "id": "hard_negative_technical_040",
+    "nearest_old_id": "holdout_hard_negative_010",
+    "similarity": 0.43609022556390975
+  },
+  {
+    "id": "hard_negative_ordinary_001",
+    "nearest_old_id": "hard_negative_003",
+    "similarity": 0.4807692307692308
+  },
+  {
+    "id": "hard_negative_ordinary_002",
+    "nearest_old_id": "identity_036",
+    "similarity": 0.43137254901960786
+  },
+  {
+    "id": "hard_negative_ordinary_003",
+    "nearest_old_id": "hard_negative_013",
+    "similarity": 0.449438202247191
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "nearest_old_id": "hard_negative_048",
+    "similarity": 0.464
+  },
+  {
+    "id": "hard_negative_ordinary_005",
+    "nearest_old_id": "identity_012",
+    "similarity": 0.45
+  },
+  {
+    "id": "hard_negative_ordinary_006",
+    "nearest_old_id": "hard_negative_026",
+    "similarity": 0.5454545454545454
+  },
+  {
+    "id": "hard_negative_ordinary_007",
+    "nearest_old_id": "mobile_money_035",
+    "similarity": 0.45161290322580644
+  },
+  {
+    "id": "hard_negative_ordinary_008",
+    "nearest_old_id": "hard_negative_050",
+    "similarity": 0.46551724137931033
+  },
+  {
+    "id": "hard_negative_ordinary_009",
+    "nearest_old_id": "holdout_hard_negative_024",
+    "similarity": 0.4631578947368421
+  },
+  {
+    "id": "hard_negative_ordinary_010",
+    "nearest_old_id": "holdout_hard_negative_019",
+    "similarity": 0.49230769230769234
+  },
+  {
+    "id": "hard_negative_ordinary_011",
+    "nearest_old_id": "hard_negative_029",
+    "similarity": 0.5
+  },
+  {
+    "id": "hard_negative_ordinary_012",
+    "nearest_old_id": "hard_negative_035",
+    "similarity": 0.5217391304347826
+  },
+  {
+    "id": "hard_negative_ordinary_013",
+    "nearest_old_id": "african_context_005",
+    "similarity": 0.5416666666666666
+  },
+  {
+    "id": "hard_negative_ordinary_014",
+    "nearest_old_id": "holdout_hard_negative_013",
+    "similarity": 0.5205479452054794
+  },
+  {
+    "id": "hard_negative_ordinary_015",
+    "nearest_old_id": "identity_038",
+    "similarity": 0.5094339622641509
+  },
+  {
+    "id": "hard_negative_ordinary_016",
+    "nearest_old_id": "mobile_money_015",
+    "similarity": 0.45217391304347826
+  },
+  {
+    "id": "hard_negative_ordinary_017",
+    "nearest_old_id": "african_context_041",
+    "similarity": 0.56
+  },
+  {
+    "id": "hard_negative_ordinary_018",
+    "nearest_old_id": "holdout_hard_negative_007",
+    "similarity": 0.4918032786885246
+  },
+  {
+    "id": "hard_negative_ordinary_019",
+    "nearest_old_id": "hard_negative_040",
+    "similarity": 0.4235294117647059
+  },
+  {
+    "id": "hard_negative_ordinary_020",
+    "nearest_old_id": "holdout_african_context_011",
+    "similarity": 0.4580152671755725
+  }
+]

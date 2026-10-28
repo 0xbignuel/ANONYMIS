@@ -1,0 +1,74 @@
+{
+  "conversation": [
+    "Je serai disponible après le repas si tu veux qu'on prenne quelques minutes pour en discuter tranquillement.",
+    "Mon téléphone n'a presque plus de batterie ; si je ne réponds pas, laisse simplement un message vocal.",
+    "On en reparlera demain, parce que je dois partir chercher les enfants et que la circulation commence à ralentir.",
+    "J'ai pris une photo pour m'en souvenir, mais elle est floue ; je vais essayer de faire autrement."
+  ],
+  "professional": [
+    "Pour la suite, nous proposons un point bref chaque semaine afin de suivre les décisions et les tâches encore ouvertes.",
+    "Merci de nous signaler vos contraintes de disponibilité assez tôt pour que nous puissions adapter l'organisation de la prochaine séance.",
+    "Une copie du compte rendu sera déposée dans le dossier partagé après validation ; les annexes resteront consultables séparément.",
+    "Le délai initial reste notre objectif, mais nous préférons confirmer les étapes restantes avant de fixer une date définitive."
+  ],
+  "support": [
+    "Pouvez-vous préciser les étapes suivies juste avant le problème et indiquer si celui-ci se reproduit après un redémarrage complet ?",
+    "L'essai réalisé sur un second poste donne un résultat différent ; il faudrait comparer les réglages avant de conclure.",
+    "Une capture de la fenêtre entière aiderait à comprendre la situation, à condition de masquer les informations qui ne sont pas utiles.",
+    "Nous avons conservé la configuration actuelle pour pouvoir revenir en arrière, puis préparé un essai dans un dossier temporaire distinct."
+  ],
+  "documentation": [
+    "Avant de commencer, vérifiez que vous disposez des droits nécessaires et d'une copie récente des éléments que vous allez modifier.",
+    "Les illustrations présentent une configuration courante ; certaines options peuvent apparaître à un autre endroit selon la taille de la fenêtre.",
+    "En cas d'interruption, reprenez à la dernière étape confirmée et consultez le récapitulatif avant de recommencer toute la procédure.",
+    "Les exemples servent à expliquer le fonctionnement général ; adaptez les valeurs à votre situation et conservez une trace des choix effectués."
+  ],
+  "ai_prompt": [
+    "Commence par une explication courte, puis donne un exemple concret que je pourrai adapter sans avoir à tout réécrire.",
+    "Si une information manque, pose une question précise au lieu de la deviner ; je préfère avancer en quelques étapes vérifiables.",
+    "Garde un ton simple et indique les limites de ta réponse, surtout lorsque plusieurs interprétations du passage restent possibles.",
+    "Présente le résultat sous forme de tableau compact, puis ajoute une phrase pour expliquer le choix qui te semble le plus pertinent."
+  ],
+  "finance": [
+    "Avant de finaliser le rapprochement, comparons les pièces disponibles et gardons les opérations contestées dans une liste séparée pour examen.",
+    "Le montant annoncé doit encore être confirmé ; une petite différence peut venir d'un arrondi ou de frais présentés sur une autre ligne.",
+    "La clôture sera préparée en fin de journée, une fois les derniers reçus classés et les totaux contrôlés par une autre personne.",
+    "Pour le mois prochain, il serait utile de distinguer les dépenses régulières des achats ponctuels afin de rendre le suivi plus lisible."
+  ],
+  "mobile_money": [
+    "Avant toute nouvelle tentative, demandons le statut de l'opération afin d'éviter un doublon lorsque la confirmation arrive avec du retard.",
+    "L'agent note les opérations restées en attente dans un carnet, puis les compare au relevé lorsque le réseau redevient stable.",
+    "La caisse sera vérifiée au changement d'équipe ; les reçus illisibles devront être rapprochés des montants inscrits pendant la permanence.",
+    "Le client souhaite surtout connaître le délai de traitement ; il faut lui expliquer les prochaines étapes sans promettre une heure précise."
+  ],
+  "administrative": [
+    "Le demandeur pourra consulter l'avancement auprès du guichet d'accueil, muni du récépissé remis lors de son premier passage.",
+    "Si une pièce manque, un courrier précisera ce qui est attendu et le délai prévu pour compléter la demande avant son examen.",
+    "Les documents originaux seront rendus après contrôle des copies ; une mention indiquera la date à laquelle cette vérification a eu lieu.",
+    "La prochaine permanence sera annoncée sur le panneau d'affichage ; il est conseillé de vérifier les horaires avant de se déplacer."
+  ],
+  "notes": [
+    "Garder un moment en fin de matinée pour reprendre les points ouverts et préparer les éléments à transmettre à l'équipe suivante.",
+    "Ne pas oublier le rendez-vous de demain ; mettre les affaires nécessaires dans le sac avant de quitter la maison.",
+    "Faire une copie des documents utiles, ranger les brouillons à part et laisser la table libre pour la prochaine séance.",
+    "Prévoir une marge dans le planning : le trajet risque de prendre plus de temps si la pluie continue dans l'après-midi."
+  ],
+  "development": [
+    "Un test ciblé doit vérifier le cas limite avant la modification, puis confirmer le comportement attendu avec une entrée plus courante.",
+    "La revue peut se concentrer sur cette petite fonction ; les changements de présentation seront traités séparément pour faciliter la comparaison.",
+    "Il reste à vérifier le chemin d'erreur et à s'assurer que les ressources ouvertes sont libérées même lorsque l'opération est interrompue.",
+    "L'exécution locale ne doit pas dépendre d'un service distant ; préparons une entrée minimale pour reproduire le comportement de manière stable."
+  ],
+  "ordinary": [
+    "Je vais finir de ranger avant de sortir ; il reste quelques affaires sur la table et les chaises gênent encore le passage.",
+    "Avec la chaleur, nous préférons commencer tôt et garder l'après-midi pour les tâches qui peuvent se faire à l'intérieur.",
+    "La prochaine fois, prenons un peu plus de temps pour préparer les choses ; cela évitera de courir au dernier moment.",
+    "J'ai demandé qu'on me prévienne en arrivant, car la sonnette fonctionne mal et je risque de ne pas entendre depuis la cour."
+  ],
+  "cultural": [
+    "Une discussion ouverte suivra la séance ; chacun pourra poser une question ou partager brièvement son impression sans préparer une intervention formelle.",
+    "Les bénévoles installeront les chaises avant l'ouverture des portes, puis garderont quelques places libres pour les personnes qui arrivent plus tard.",
+    "Le prêt reste possible pendant les horaires habituels, à condition de rapporter les ouvrages en bon état et de respecter la date convenue.",
+    "Nous aimerions recueillir les retours du public pour améliorer la prochaine rencontre, notamment sur la durée et la disposition de la salle."
+  ]
+}

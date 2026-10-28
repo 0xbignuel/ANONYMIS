@@ -1,0 +1,7 @@
+{
+  "command": ".\\.venv\\Scripts\\python.exe -m pytest -q",
+  "passed": 302,
+  "failed": 0,
+  "new_cases": 17,
+  "seconds": 2.93
+}

@@ -1,0 +1,24 @@
+{
+  "verdict": "NOT_READY_FOR_FINE_TUNING",
+  "criteria": {
+    "volume_2000_3000": true,
+    "schema_spans_bio_provenance_unique": true,
+    "labels_200_org_20_50_percent": true,
+    "negatives_20_35_percent_100_structures_max4": true,
+    "negative_diversity": true,
+    "hard_negatives_150": true,
+    "technical_presence_and_gap": false,
+    "no_major_artificial_shortcut": false,
+    "positive_diversity": true,
+    "contexts": true,
+    "split_ratios": true,
+    "split_coverage": true,
+    "unseen_entities": true,
+    "no_detected_leakage": true,
+    "known_linguistic_patterns": true,
+    "editorial_review": false,
+    "reproduction_integrity_tests": true
+  },
+  "data_freeze_sha256": "eee3b663809919395cf3b699120a64dde7fd8beb5f7eddf5f6c5da893cba7422",
+  "reviewer": "Même assistant auteur et relecteur ; pas de double annotation indépendante."
+}

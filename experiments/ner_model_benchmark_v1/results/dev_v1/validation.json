@@ -1,0 +1,8 @@
+{
+  "command": ".\\.venv\\Scripts\\python.exe -m pytest -q",
+  "passed": 285,
+  "failed": 0,
+  "duration_seconds": 3.04,
+  "new_cases": 9,
+  "scope": "Suite complète backend et benchmark ; mapping BIO, label inconnu, exclusion DATE explicite, projection trois labels et hard negatives"
+}

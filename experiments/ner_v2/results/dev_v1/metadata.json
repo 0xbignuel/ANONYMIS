@@ -1,0 +1,65 @@
+{
+  "dataset_sha256": "23d9cfa26433c0c739d3c6dc2296bc177597541c34602ad9d397c857bb15ba13",
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "pydantic": "2.13.5",
+    "transformers": "4.57.6",
+    "torch": "2.14.0",
+    "tokenizers": "0.22.2",
+    "sentencepiece": "0.2.2",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0"
+  },
+  "offline": true,
+  "device": "cpu",
+  "seed": 0,
+  "torch_threads": 1,
+  "model_name": "cmarkea/distilcamembert-base-ner",
+  "min_score": 0.7,
+  "ner_used": true,
+  "source_sha256": {
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/config.py": "1679de14793589db6d442e0505cb42ec3ae48f00d9578666712230641a382052",
+    "backend/app/detectors/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/detectors/ner_detector.py": "f17d0fb4af6ced7cfb733a4b3f084c49a4fa5b5cc2bfd0224c458c72e647a0ef",
+    "backend/app/detectors/regex_detector.py": "5d0667133c1c8e942250393c1e9b147e57d98d2276333799bae4ee1f38ec1438",
+    "backend/app/main.py": "643396b53a5521251ad5e2b3b66c91ae7909417fa50ee496f3e2b5b66ef7f083",
+    "backend/app/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/models/schemas.py": "ab19083a3b35e0b9478d6d58074233a95e33f7ba18ebb5dab22f3e4ecfc6274b",
+    "backend/app/services/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/services/anonymizer.py": "0ecffb5f253ec5b600b3f2211460d9987353e778a48ffd4eb0d519d2ed98ed85",
+    "backend/app/services/entity_merger.py": "89f506b1956ea8685448a62f553b10071cf71f4882bd998fce459751627ea868",
+    "backend/app/services/file_anonymizer.py": "206bda91ca1df7cdaf058327543010d99612c3bcffad2fae89fb9340f8687c5a",
+    "backend/app/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/utils/text_utils.py": "e379a92c83cbe77a6903e5dc9f0451a6dbf2b750e9d089a1c9d67612819b42db",
+    "benchmark/__init__.py": "178b9cbe7d6e3b0edece6f508362ef02092431bbc3368246367613fb9357c0b6",
+    "benchmark/build_dataset.py": "8cfa84d7ae47b13f441fc4c76ad4db896f5e5ab5adbc5b0d0d2c05b0eaaf5967",
+    "benchmark/dataset.py": "b2acf9cd60d44fb7198cb4de6465ec3e0c331969126590f109bdfa4917d110ae",
+    "benchmark/engine.py": "f9fc6d8aba8627a21ca268d157d282fe9cc3017375a3a67e04cb432641f5819b",
+    "benchmark/metrics.py": "c8eefce961c12e5db42ccb168799aeb95137d8c7d92d023dc381ff099a63da73",
+    "benchmark/report.py": "ac48b012c03de78b4ef62a53decfb122b6eba92907d273d9fd1da39b0d96df49",
+    "benchmark/run.py": "817702bf1a6ba84630fb279b9c892003a2bbdf402edab07a48435a61f79dde57"
+  },
+  "git_commit": "b7a7ad355d811df1d464c04e34a66d9758324662",
+  "git_dirty": true,
+  "model_revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+  "model_files_sha256": {
+    "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+    "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+    "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+    "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+  },
+  "started_at": "2026-09-24T22:51:06.244360+00:00",
+  "protocol_sha256": "6eefea03c9f6f337b7fd46af9c29f400da30a93b13167ba49fa37b9a00b935ac",
+  "experiment_source_sha256": {
+    "experiments/ner_v2/run.py": "6ddb79e97e0004c990482cef63f27a24a8592663b070c9925b623e1784a5d8d6"
+  },
+  "id2label": {
+    "0": "O",
+    "1": "I-LOC",
+    "2": "I-PER",
+    "3": "I-MISC",
+    "4": "I-ORG"
+  }
+}

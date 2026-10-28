@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-09-25T10:52:40.306031+00:00",
+  "files_sha256": {
+    "benchmark/tests/test_ner_dataset_v2.py": "ef0ee6c411d73f93b091688ca6003b06f4db304733fa498992d639ba9c3fe643",
+    "datasets/anonymis_ner_v2/ANNOTATION_GUIDELINES.md": "47065ad08598e28dc18dfdc82593a7234a7377c5d718d75748d7e0b051158658",
+    "datasets/anonymis_ner_v2/DATA_SOURCES.md": "27bc17d7172612a676b9871e7c85c96d61bd5f4b7dec96d6d91d8d293157fc41",
+    "datasets/anonymis_ner_v2/processed/base_similarity.json": "d49a7e60304b6177dd6bf0e93149d1799cc41a88159c02d657b2f0e660ac2787",
+    "datasets/anonymis_ner_v2/processed/canonical.bio.jsonl": "56911195fa8dcc63d621647bcc017a7466a642c41996ea8d3a84922e0fe5bc8c",
+    "datasets/anonymis_ner_v2/processed/canonical.jsonl": "89678c7302320e53cbf8bee91f7d984a0a577c79564062f583914c0cbd263068",
+    "datasets/anonymis_ner_v2/processed/groups.json": "f0bb13629333f1bd5faf30725d2fc6656f50b2ec4912a4efd79d03670eb1eacd",
+    "datasets/anonymis_ner_v2/processed/internal_similarity.json": "ed819215c3d1089267fc8e0d1dc8e990926e5b7820c9cef537a8af55272a4013",
+    "datasets/anonymis_ner_v2/processed/protected_before.json": "e80b8fd086c13ad950dae667aeff5c266a4d74964cb5abb21b620e05de9ffdd2",
+    "datasets/anonymis_ner_v2/processed/split_assignment.json": "39df2d9b1a6fe06745b1230c812ff713c8db33fd2936faa449eb9502995e98fd",
+    "datasets/anonymis_ner_v2/processed/test_internal.bio.jsonl": "b6a2134814f1d4a7a43e060569150022579408ab5e6336129b2e736d1410e229",
+    "datasets/anonymis_ner_v2/processed/train.bio.jsonl": "a6e9be4465415949116a78b1fc23466eb925570ed90e662cae9ad001cfb220c4",
+    "datasets/anonymis_ner_v2/processed/validation.bio.jsonl": "c0c7ce1ff22d7024cc3e7a3e1ea66ae6f3163276bc31f51ed02b722cecb7946a",
+    "datasets/anonymis_ner_v2/PROTOCOL_V2.md": "049c17afcd589a4070f15a48c626ec537e14883052960c118331a6857c80d1a1",
+    "datasets/anonymis_ner_v2/raw/lexicon.json": "ba4fd9be157861022b755e4b4c489e75d18c3ce0b013fea8b322726e7faed80b",
+    "datasets/anonymis_ner_v2/raw/lexicon_extensions.json": "6fc3b2bbf037b0cc41b48851adf1f5f1de5fd0bc63921f23f8bb713de0c685c6",
+    "datasets/anonymis_ner_v2/raw/negative.txt": "ded8d924d6a1f588fe1ba78ae5e8fe7cf1926b6f9309b01b934ff75e778151d3",
+    "datasets/anonymis_ner_v2/raw/negative_tails.json": "d19e8bdbe97f69656757cf20fdb56f621cf901062e821c378801b054bef45f5b",
+    "datasets/anonymis_ner_v2/raw/positive.txt": "6b9025fd13c703c3f3f6a9f7fab44e51a4348a9375b0517ce44f67d25b272f14",
+    "datasets/anonymis_ner_v2/test_internal.jsonl": "08572b923e5784a89ae05690c62ad2dadad6baa4c4cbf75f8e3724b64cc89055",
+    "datasets/anonymis_ner_v2/train.jsonl": "9457cb889194b8c95f56aef2aadc4f7d191531a0268c4400da69d7b1c5b9e95d",
+    "datasets/anonymis_ner_v2/validation.jsonl": "2d6e9a391e127041af7d222cb9960aa6583719cbec3df6ac0fc4b414fb395ebd",
+    "scripts/audit_ner_dataset_v2.py": "accb669becb096e58c395df882fb5dba934c113fd7743279f4ae569f34b1f117",
+    "scripts/ner_dataset_common.py": "8d6f00a99df159ce9768bb00c5de542edb5e6a0355bffcbe7797cc6805347f12",
+    "scripts/ner_dataset_v2.py": "e675f848d6f87e7a9d9a4f0dabbf33be7663c5148ac438a39cf2d9106fc78939",
+    "scripts/prepare_ner_v2_lexicon.py": "231f3715fd730239ca43b14ffc82dba55030cfea66e41ac6da942c011e6a30cd",
+    "scripts/split_ner_dataset.py": "25f9d7dad379ee327ced707239dc96c2925531771e9c54c2964dcd3c456543a1"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 20260925,
+  "templates": 400,
+  "categories_templates": {
+    "administrative": 35,
+    "professional": 35,
+    "conversation": 35,
+    "ai_prompt": 35,
+    "finance": 35,
+    "mobile_money": 35,
+    "technical": 35,
+    "cultural": 35,
+    "hard_negative_technical": 35,
+    "hard_negative_ordinary": 35,
+    "short_notes": 30,
+    "long_documents": 20
+  },
+  "generated_candidates": 2400,
+  "retained": 2400,
+  "rejected": []
+}

@@ -1,0 +1,13 @@
+{
+  "inspection_seconds": 27.1518,
+  "inspection_status": "ok",
+  "public_email_kept": true,
+  "inspection_has_no_values": true,
+  "page_origin_rejected": true,
+  "session_seconds": 24.6861,
+  "two_private_emails_masked": true,
+  "exact_restoration_and_unknown_preserved": true,
+  "session_closed": true,
+  "closed_session_rejected": true,
+  "passed": true
+}

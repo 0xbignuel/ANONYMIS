@@ -1,0 +1,876 @@
+[
+  {
+    "id": "org_african_004",
+    "kind": "absence",
+    "expected": {
+      "text": "Université de Lomé",
+      "label": "ORGANISATION",
+      "start": 11,
+      "end": 29
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_african_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Institut des métiers du Golfe",
+      "label": "ORGANISATION",
+      "start": 32,
+      "end": 61
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_african_009",
+    "kind": "absence",
+    "expected": {
+      "text": "Flooz",
+      "label": "ORGANISATION",
+      "start": 11,
+      "end": 16
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_african_014",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Centre régional de formation de Sokodé",
+      "label": "ORGANISATION",
+      "start": 20,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Centre régional",
+      "label": "LIEU",
+      "start": 20,
+      "end": 35,
+      "source": "NER",
+      "score": 0.8109135031700134
+    }
+  },
+  {
+    "id": "org_african_018",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Union des artisans de Tsévié",
+      "label": "ORGANISATION",
+      "start": 17,
+      "end": 45
+    },
+    "predicted": {
+      "text": "Tsévié",
+      "label": "LIEU",
+      "start": 39,
+      "end": 45,
+      "source": "NER",
+      "score": 0.9903161525726318
+    }
+  },
+  {
+    "id": "org_african_019",
+    "kind": "absence",
+    "expected": {
+      "text": "Akpé",
+      "label": "ORGANISATION",
+      "start": 0,
+      "end": 4
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_african_020",
+    "kind": "label",
+    "expected": {
+      "text": "Maison des initiatives de Kpalimé",
+      "label": "ORGANISATION",
+      "start": 25,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Maison des initiatives de Kpalimé",
+      "label": "LIEU",
+      "start": 25,
+      "end": 58,
+      "source": "NER",
+      "score": 0.9353219270706177
+    }
+  },
+  {
+    "id": "org_other_001",
+    "kind": "boundary",
+    "expected": {
+      "text": "Vergers du Vercors",
+      "label": "ORGANISATION",
+      "start": 15,
+      "end": 33
+    },
+    "predicted": {
+      "text": "Vergers",
+      "label": "ORGANISATION",
+      "start": 15,
+      "end": 22,
+      "source": "NER",
+      "score": 0.8321470022201538
+    }
+  },
+  {
+    "id": "org_other_005",
+    "kind": "absence",
+    "expected": {
+      "text": "Novalie",
+      "label": "ORGANISATION",
+      "start": 13,
+      "end": 20
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_other_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Institut des métiers du Val de Loire",
+      "label": "ORGANISATION",
+      "start": 21,
+      "end": 57
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_other_010",
+    "kind": "label",
+    "expected": {
+      "text": "Mairie de Besançon",
+      "label": "ORGANISATION",
+      "start": 19,
+      "end": 37
+    },
+    "predicted": {
+      "text": "Mairie de Besançon",
+      "label": "LIEU",
+      "start": 19,
+      "end": 37,
+      "source": "NER",
+      "score": 0.9827978014945984
+    }
+  },
+  {
+    "id": "org_other_012",
+    "kind": "absence",
+    "expected": {
+      "text": "Orbe",
+      "label": "ORGANISATION",
+      "start": 13,
+      "end": 17
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_other_018",
+    "kind": "absence",
+    "expected": {
+      "text": "Atelier O'Bois",
+      "label": "ORGANISATION",
+      "start": 0,
+      "end": 14
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_other_019",
+    "kind": "label",
+    "expected": {
+      "text": "Bibliothèque nationale de France",
+      "label": "ORGANISATION",
+      "start": 14,
+      "end": 46
+    },
+    "predicted": {
+      "text": "Bibliothèque nationale de France",
+      "label": "LIEU",
+      "start": 14,
+      "end": 46,
+      "source": "NER",
+      "score": 0.9947801232337952
+    }
+  },
+  {
+    "id": "place_other_007",
+    "kind": "boundary",
+    "expected": {
+      "text": "France",
+      "label": "LIEU",
+      "start": 40,
+      "end": 46
+    },
+    "predicted": {
+      "text": "communes de France",
+      "label": "LIEU",
+      "start": 28,
+      "end": 46,
+      "source": "NER",
+      "score": 0.886883556842804
+    }
+  },
+  {
+    "id": "misc_positive_001",
+    "kind": "boundary",
+    "expected": {
+      "text": "Les Jardins de l'aube",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 30
+    },
+    "predicted": {
+      "text": "Les Jardins de l",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9964852333068848
+    }
+  },
+  {
+    "id": "misc_positive_012",
+    "kind": "boundary",
+    "expected": {
+      "text": "L'Étoile et le sentier",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 31
+    },
+    "predicted": {
+      "text": "Étoile et le sentier",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 31,
+      "source": "NER",
+      "score": 0.9938863515853882
+    }
+  },
+  {
+    "id": "misc_positive_016",
+    "kind": "boundary",
+    "expected": {
+      "text": "AUBE",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 14
+    },
+    "predicted": {
+      "text": "`AUBE`",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 15,
+      "source": "NER",
+      "score": 0.8043672442436218
+    }
+  },
+  {
+    "id": "misc_positive_017",
+    "kind": "boundary",
+    "expected": {
+      "text": "JSON",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 13
+    },
+    "predicted": {
+      "text": "`JSON",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 13,
+      "source": "NER",
+      "score": 0.9699252843856812
+    }
+  },
+  {
+    "id": "misc_positive_018",
+    "kind": "label",
+    "expected": {
+      "text": "Passerelle",
+      "label": "AUTRE",
+      "start": 24,
+      "end": 34
+    },
+    "predicted": {
+      "text": "Passerelle",
+      "label": "PERSONNE",
+      "start": 24,
+      "end": 34,
+      "source": "NER",
+      "score": 0.7086172103881836
+    }
+  },
+  {
+    "id": "ai_prompt_005",
+    "kind": "label",
+    "expected": {
+      "text": "Notsé",
+      "label": "LIEU",
+      "start": 29,
+      "end": 34
+    },
+    "predicted": {
+      "text": "Notsé",
+      "label": "PERSONNE",
+      "start": 29,
+      "end": 34,
+      "source": "NER",
+      "score": 0.801233172416687
+    }
+  },
+  {
+    "id": "ai_prompt_007",
+    "kind": "boundary",
+    "expected": {
+      "text": "Réseau des ateliers citoyens",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 55
+    },
+    "predicted": {
+      "text": "Réseau",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 33,
+      "source": "NER",
+      "score": 0.8619546294212341
+    }
+  },
+  {
+    "id": "technical_positive_007",
+    "kind": "label",
+    "expected": {
+      "text": "Élan Numérique",
+      "label": "ORGANISATION",
+      "start": 29,
+      "end": 43
+    },
+    "predicted": {
+      "text": "Élan Numérique",
+      "label": "AUTRE",
+      "start": 29,
+      "end": 43,
+      "source": "NER",
+      "score": 0.837657630443573
+    }
+  },
+  {
+    "id": "technical_positive_007",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "JSON",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 12,
+      "source": "NER",
+      "score": 0.9545729756355286
+    }
+  },
+  {
+    "id": "technical_positive_008",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Python",
+      "label": "AUTRE",
+      "start": 35,
+      "end": 41,
+      "source": "NER",
+      "score": 0.9964148998260498
+    }
+  },
+  {
+    "id": "technical_positive_009",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "PDF",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 13,
+      "source": "NER",
+      "score": 0.9907562136650085
+    }
+  },
+  {
+    "id": "hard_negative_technical_001",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "HTTP",
+      "label": "AUTRE",
+      "start": 30,
+      "end": 34,
+      "source": "NER",
+      "score": 0.9950000047683716
+    }
+  },
+  {
+    "id": "hard_negative_technical_002",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "JSON",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.9812946915626526
+    }
+  },
+  {
+    "id": "hard_negative_technical_003",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SMS",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 14,
+      "source": "NER",
+      "score": 0.9946165680885315
+    }
+  },
+  {
+    "id": "hard_negative_technical_004",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "adresse MAC",
+      "label": "AUTRE",
+      "start": 2,
+      "end": 13,
+      "source": "NER",
+      "score": 0.7219411134719849
+    }
+  },
+  {
+    "id": "hard_negative_technical_006",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "VPN",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 13,
+      "source": "NER",
+      "score": 0.8369598984718323
+    }
+  },
+  {
+    "id": "hard_negative_technical_007",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "BIC",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 14,
+      "source": "NER",
+      "score": 0.991738498210907
+    }
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SWIFT",
+      "label": "AUTRE",
+      "start": 20,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9951103329658508
+    }
+  },
+  {
+    "id": "hard_negative_technical_011",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "PDF",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 17,
+      "source": "NER",
+      "score": 0.9951992630958557
+    }
+  },
+  {
+    "id": "hard_negative_technical_012",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "REST",
+      "label": "AUTRE",
+      "start": 21,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9941719174385071
+    }
+  },
+  {
+    "id": "hard_negative_technical_013",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "JWT",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 12,
+      "source": "NER",
+      "score": 0.7992774844169617
+    }
+  },
+  {
+    "id": "hard_negative_technical_014",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Java",
+      "label": "AUTRE",
+      "start": 3,
+      "end": 7,
+      "source": "NER",
+      "score": 0.9966760873794556
+    }
+  },
+  {
+    "id": "hard_negative_technical_015",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Python",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 16,
+      "source": "NER",
+      "score": 0.9965221881866455
+    }
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Docker",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9923446774482727
+    }
+  },
+  {
+    "id": "hard_negative_technical_017",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Spring Boot",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 25,
+      "source": "NER",
+      "score": 0.995276689529419
+    }
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "React",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9963628649711609
+    }
+  },
+  {
+    "id": "hard_negative_technical_019",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "MySQL",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 16,
+      "source": "NER",
+      "score": 0.9962012767791748
+    }
+  },
+  {
+    "id": "hard_negative_technical_020",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "TLS",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 17,
+      "source": "NER",
+      "score": 0.8925296068191528
+    }
+  },
+  {
+    "id": "hard_negative_technical_021",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "YAML",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.9941009879112244
+    }
+  },
+  {
+    "id": "hard_negative_technical_024",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Content-Type",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 22,
+      "source": "NER",
+      "score": 0.996125340461731
+    }
+  },
+  {
+    "id": "hard_negative_technical_025",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SameSite",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9827560782432556
+    }
+  },
+  {
+    "id": "hard_negative_technical_026",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "VARCHAR",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 16,
+      "source": "NER",
+      "score": 0.7161781191825867
+    }
+  },
+  {
+    "id": "hard_negative_technical_027",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "OpenTelemetry",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 26,
+      "source": "NER",
+      "score": 0.9933104515075684
+    }
+  },
+  {
+    "id": "hard_negative_technical_028",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "AMQP",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9755733609199524
+    }
+  },
+  {
+    "id": "hard_negative_technical_029",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "WebP",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.9957983493804932
+    }
+  },
+  {
+    "id": "hard_negative_technical_030",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SHA-256",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 16,
+      "source": "NER",
+      "score": 0.9429960250854492
+    }
+  },
+  {
+    "id": "hard_negative_technical_031",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "XPath",
+      "label": "AUTRE",
+      "start": 17,
+      "end": 22,
+      "source": "NER",
+      "score": 0.9837056398391724
+    }
+  },
+  {
+    "id": "hard_negative_technical_032",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "TOML",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.9678931832313538
+    }
+  },
+  {
+    "id": "hard_negative_technical_033",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "OPTIONS",
+      "label": "AUTRE",
+      "start": 33,
+      "end": 40,
+      "source": "NER",
+      "score": 0.9863268136978149
+    }
+  },
+  {
+    "id": "hard_negative_technical_034",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Rust",
+      "label": "AUTRE",
+      "start": 15,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9843837022781372
+    }
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "UTF-8",
+      "label": "AUTRE",
+      "start": 43,
+      "end": 48,
+      "source": "NER",
+      "score": 0.9963042140007019
+    }
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "UTF-16",
+      "label": "AUTRE",
+      "start": 52,
+      "end": 58,
+      "source": "NER",
+      "score": 0.9963531494140625
+    }
+  },
+  {
+    "id": "hard_negative_technical_036",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Passeport",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9895555377006531
+    }
+  },
+  {
+    "id": "hard_negative_technical_039",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "CSV",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 14,
+      "source": "NER",
+      "score": 0.9946972131729126
+    }
+  },
+  {
+    "id": "hard_negative_technical_040",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Markdown",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9960088729858398
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_003",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Marine",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 6,
+      "source": "NER",
+      "score": 0.7844739556312561
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Clément",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 7,
+      "source": "NER",
+      "score": 0.9421225190162659
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_010",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Le roman",
+      "label": "AUTRE",
+      "start": 0,
+      "end": 8,
+      "source": "NER",
+      "score": 0.9380002021789551
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_011",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Le sage",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 7,
+      "source": "NER",
+      "score": 0.7744917869567871
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_013",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Le mobile",
+      "label": "AUTRE",
+      "start": 0,
+      "end": 9,
+      "source": "NER",
+      "score": 0.7117040157318115
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_015",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "La capitale",
+      "label": "LIEU",
+      "start": 0,
+      "end": 11,
+      "source": "NER",
+      "score": 0.9739145040512085
+    }
+  }
+]

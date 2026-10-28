@@ -1,0 +1,2100 @@
+[
+  {
+    "id": "person_african_004",
+    "category": "person_african",
+    "text": "Le Dr Yao Adoté coordonne cette permanence.",
+    "expected": [
+      {
+        "text": "Yao Adoté",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 15
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Dr Yao Adoté",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 15,
+        "source": "NER",
+        "score": 0.9057270884513855
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Dr Yao Adoté",
+        "label": "PERSONNE",
+        "start": 3,
+        "end": 15,
+        "source": "NER",
+        "score": 0.9057270884513855
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Yao Adoté",
+        "label": "PERSONNE",
+        "start": 6,
+        "end": 15
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Yao Adoté",
+          "label": "PERSONNE",
+          "start": 6,
+          "end": 15
+        },
+        "predicted": {
+          "text": "Dr Yao Adoté",
+          "label": "PERSONNE",
+          "start": 3,
+          "end": 15,
+          "source": "NER",
+          "score": 0.9057270884513855
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "person_african_027",
+    "category": "person_african",
+    "text": "Atsou Savi a relu la traduction avec Grâce Ahouansou.",
+    "expected": [
+      {
+        "text": "Atsou Savi",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 10
+      },
+      {
+        "text": "Grâce Ahouansou",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 52
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Atsou Savi",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 10,
+        "source": "NER",
+        "score": 0.9977582693099976
+      }
+    ],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Grâce Ahouansou",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 52
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_001",
+    "category": "org_african",
+    "text": "La coopérative Greniers du Mono finance un nouvel entrepôt.",
+    "expected": [
+      {
+        "text": "Greniers du Mono",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 31
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Greniers du Mono",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 31
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_002",
+    "category": "org_african",
+    "text": "Le contrat est conclu avec Ateliers de la Kara.",
+    "expected": [
+      {
+        "text": "Ateliers de la Kara",
+        "label": "ORGANISATION",
+        "start": 27,
+        "end": 46
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Ateliers de la Kara",
+        "label": "ORGANISATION",
+        "start": 27,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_003",
+    "category": "org_african",
+    "text": "L'association Passerelles du Zio propose des cours du soir.",
+    "expected": [
+      {
+        "text": "Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Passerelles du Zio",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 32
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_004",
+    "category": "org_african",
+    "text": "Un avis de Université de Lomé précise les dates d'inscription.",
+    "expected": [
+      {
+        "text": "Université de Lomé",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 29
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Université de Lomé",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 29
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_007",
+    "category": "org_african",
+    "text": "Une convention lie le village à Institut des métiers du Golfe.",
+    "expected": [
+      {
+        "text": "Institut des métiers du Golfe",
+        "label": "ORGANISATION",
+        "start": 32,
+        "end": 61
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Institut des métiers du Golfe",
+        "label": "LIEU",
+        "start": 32,
+        "end": 61,
+        "source": "NER",
+        "score": 0.7120548486709595
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Institut des métiers du Golfe",
+        "label": "LIEU",
+        "start": 32,
+        "end": 61,
+        "source": "NER",
+        "score": 0.7120548486709595
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Institut des métiers du Golfe",
+        "label": "ORGANISATION",
+        "start": 32,
+        "end": 61
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Institut des métiers du Golfe",
+          "label": "ORGANISATION",
+          "start": 32,
+          "end": 61
+        },
+        "predicted": {
+          "text": "Institut des métiers du Golfe",
+          "label": "LIEU",
+          "start": 32,
+          "end": 61,
+          "source": "NER",
+          "score": 0.7120548486709595
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_009",
+    "category": "org_african",
+    "text": "Le service Flooz annonce une interruption de maintenance.",
+    "expected": [
+      {
+        "text": "Flooz",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Flooz",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 16,
+        "source": "NER",
+        "score": 0.8197239637374878
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Flooz",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 16,
+        "source": "NER",
+        "score": 0.8197239637374878
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Flooz",
+        "label": "ORGANISATION",
+        "start": 11,
+        "end": 16
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Flooz",
+          "label": "ORGANISATION",
+          "start": 11,
+          "end": 16
+        },
+        "predicted": {
+          "text": "Flooz",
+          "label": "AUTRE",
+          "start": 11,
+          "end": 16,
+          "source": "NER",
+          "score": 0.8197239637374878
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_013",
+    "category": "org_african",
+    "text": "Le collectif Femmes du Haho organise une exposition.",
+    "expected": [
+      {
+        "text": "Femmes du Haho",
+        "label": "ORGANISATION",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Femmes du Haho",
+        "label": "ORGANISATION",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_african_014",
+    "category": "org_african",
+    "text": "Adresse la lettre à Centre régional de formation de Sokodé.",
+    "expected": [
+      {
+        "text": "Centre régional de formation de Sokodé",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 58
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Centre régional de formation",
+        "label": "LIEU",
+        "start": 20,
+        "end": 48,
+        "source": "NER",
+        "score": 0.7149587273597717
+      },
+      {
+        "text": "Sokodé",
+        "label": "LIEU",
+        "start": 52,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9938783645629883
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Centre régional de formation",
+        "label": "LIEU",
+        "start": 20,
+        "end": 48,
+        "source": "NER",
+        "score": 0.7149587273597717
+      },
+      {
+        "text": "Sokodé",
+        "label": "LIEU",
+        "start": 52,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9938783645629883
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Centre régional de formation de Sokodé",
+        "label": "ORGANISATION",
+        "start": 20,
+        "end": 58
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Centre régional de formation de Sokodé",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 58
+        },
+        "predicted": {
+          "text": "Centre régional de formation",
+          "label": "LIEU",
+          "start": 20,
+          "end": 48,
+          "source": "NER",
+          "score": 0.7149587273597717
+        },
+        "reason": "boundary_or_label"
+      },
+      {
+        "expected": {
+          "text": "Centre régional de formation de Sokodé",
+          "label": "ORGANISATION",
+          "start": 20,
+          "end": 58
+        },
+        "predicted": {
+          "text": "Sokodé",
+          "label": "LIEU",
+          "start": 52,
+          "end": 58,
+          "source": "NER",
+          "score": 0.9938783645629883
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_018",
+    "category": "org_african",
+    "text": "La délégation de Union des artisans de Tsévié arrive demain.",
+    "expected": [
+      {
+        "text": "Union des artisans de Tsévié",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 45
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Union des artisans de",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 38,
+        "source": "NER",
+        "score": 0.795698881149292
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Union des artisans de",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 38,
+        "source": "NER",
+        "score": 0.795698881149292
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Union des artisans de Tsévié",
+        "label": "ORGANISATION",
+        "start": 17,
+        "end": 45
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Union des artisans de Tsévié",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 45
+        },
+        "predicted": {
+          "text": "Union des artisans de",
+          "label": "ORGANISATION",
+          "start": 17,
+          "end": 38,
+          "source": "NER",
+          "score": 0.795698881149292
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_african_020",
+    "category": "org_african",
+    "text": "Le partenaire retenu est Maison des initiatives de Kpalimé.",
+    "expected": [
+      {
+        "text": "Maison des initiatives de Kpalimé",
+        "label": "ORGANISATION",
+        "start": 25,
+        "end": 58
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Kpalimé",
+        "label": "LIEU",
+        "start": 51,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9819579124450684
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Kpalimé",
+        "label": "LIEU",
+        "start": 51,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9819579124450684
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Maison des initiatives de Kpalimé",
+        "label": "ORGANISATION",
+        "start": 25,
+        "end": 58
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Maison des initiatives de Kpalimé",
+          "label": "ORGANISATION",
+          "start": 25,
+          "end": 58
+        },
+        "predicted": {
+          "text": "Kpalimé",
+          "label": "LIEU",
+          "start": 51,
+          "end": 58,
+          "source": "NER",
+          "score": 0.9819579124450684
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_001",
+    "category": "org_other",
+    "text": "La coopérative Vergers du Vercors ouvre un point de vente.",
+    "expected": [
+      {
+        "text": "Vergers du Vercors",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 33
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Vergers du Vercors",
+        "label": "ORGANISATION",
+        "start": 15,
+        "end": 33
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_other_003",
+    "category": "org_other",
+    "text": "L'association Lectures en Partage reçoit des dons de livres.",
+    "expected": [
+      {
+        "text": "Lectures en Partage",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 33
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Lectures en Partage",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 33,
+        "source": "NER",
+        "score": 0.7970424890518188
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Lectures en Partage",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 33,
+        "source": "NER",
+        "score": 0.7970424890518188
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Lectures en Partage",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 33
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Lectures en Partage",
+          "label": "ORGANISATION",
+          "start": 14,
+          "end": 33
+        },
+        "predicted": {
+          "text": "Lectures en Partage",
+          "label": "AUTRE",
+          "start": 14,
+          "end": 33,
+          "source": "NER",
+          "score": 0.7970424890518188
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_007",
+    "category": "org_other",
+    "text": "La convention engage Institut des métiers du Val de Loire.",
+    "expected": [
+      {
+        "text": "Institut des métiers du Val de Loire",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 57
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Institut des métiers du Val de Loire",
+        "label": "ORGANISATION",
+        "start": 21,
+        "end": 57
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "org_other_010",
+    "category": "org_other",
+    "text": "Un représentant de Mairie de Besançon ouvrira les débats.",
+    "expected": [
+      {
+        "text": "Mairie de Besançon",
+        "label": "ORGANISATION",
+        "start": 19,
+        "end": 37
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Mairie de Besançon",
+        "label": "LIEU",
+        "start": 19,
+        "end": 37,
+        "source": "NER",
+        "score": 0.9401459693908691
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Mairie de Besançon",
+        "label": "LIEU",
+        "start": 19,
+        "end": 37,
+        "source": "NER",
+        "score": 0.9401459693908691
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Mairie de Besançon",
+        "label": "ORGANISATION",
+        "start": 19,
+        "end": 37
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Mairie de Besançon",
+          "label": "ORGANISATION",
+          "start": 19,
+          "end": 37
+        },
+        "predicted": {
+          "text": "Mairie de Besançon",
+          "label": "LIEU",
+          "start": 19,
+          "end": 37,
+          "source": "NER",
+          "score": 0.9401459693908691
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_014",
+    "category": "org_other",
+    "text": "Envoie le devis à Centre de recherche des Hautes Vallées.",
+    "expected": [
+      {
+        "text": "Centre de recherche des Hautes Vallées",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 56
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Centre de recherche des Hautes Vallées",
+        "label": "LIEU",
+        "start": 18,
+        "end": 56,
+        "source": "NER",
+        "score": 0.9460659623146057
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Centre de recherche des Hautes Vallées",
+        "label": "LIEU",
+        "start": 18,
+        "end": 56,
+        "source": "NER",
+        "score": 0.9460659623146057
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Centre de recherche des Hautes Vallées",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 56
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Centre de recherche des Hautes Vallées",
+          "label": "ORGANISATION",
+          "start": 18,
+          "end": 56
+        },
+        "predicted": {
+          "text": "Centre de recherche des Hautes Vallées",
+          "label": "LIEU",
+          "start": 18,
+          "end": 56,
+          "source": "NER",
+          "score": 0.9460659623146057
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_019",
+    "category": "org_other",
+    "text": "L'institution Bibliothèque nationale de France accueille une conférence.",
+    "expected": [
+      {
+        "text": "Bibliothèque nationale de France",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 46
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Bibliothèque nationale de France",
+        "label": "LIEU",
+        "start": 14,
+        "end": 46,
+        "source": "NER",
+        "score": 0.8741137385368347
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Bibliothèque nationale de France",
+        "label": "LIEU",
+        "start": 14,
+        "end": 46,
+        "source": "NER",
+        "score": 0.8741137385368347
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Bibliothèque nationale de France",
+        "label": "ORGANISATION",
+        "start": 14,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Bibliothèque nationale de France",
+          "label": "ORGANISATION",
+          "start": 14,
+          "end": 46
+        },
+        "predicted": {
+          "text": "Bibliothèque nationale de France",
+          "label": "LIEU",
+          "start": 14,
+          "end": 46,
+          "source": "NER",
+          "score": 0.8741137385368347
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "org_other_020",
+    "category": "org_other",
+    "text": "Le secrétariat de Ligue des jardins partagés transmettra les horaires.",
+    "expected": [
+      {
+        "text": "Ligue des jardins partagés",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 44
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Ligue des jardins partagés",
+        "label": "LIEU",
+        "start": 18,
+        "end": 44,
+        "source": "NER",
+        "score": 0.9286298751831055
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Ligue des jardins partagés",
+        "label": "LIEU",
+        "start": 18,
+        "end": 44,
+        "source": "NER",
+        "score": 0.9286298751831055
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Ligue des jardins partagés",
+        "label": "ORGANISATION",
+        "start": 18,
+        "end": 44
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Ligue des jardins partagés",
+          "label": "ORGANISATION",
+          "start": 18,
+          "end": 44
+        },
+        "predicted": {
+          "text": "Ligue des jardins partagés",
+          "label": "LIEU",
+          "start": 18,
+          "end": 44,
+          "source": "NER",
+          "score": 0.9286298751831055
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "place_other_007",
+    "category": "place_other",
+    "text": "Cette enquête porte sur les communes de France.",
+    "expected": [
+      {
+        "text": "France",
+        "label": "LIEU",
+        "start": 40,
+        "end": 46
+      }
+    ],
+    "predicted": [
+      {
+        "text": "les communes de France",
+        "label": "LIEU",
+        "start": 24,
+        "end": 46,
+        "source": "NER",
+        "score": 0.8708847165107727
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "les communes de France",
+        "label": "LIEU",
+        "start": 24,
+        "end": 46,
+        "source": "NER",
+        "score": 0.8708847165107727
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "France",
+        "label": "LIEU",
+        "start": 40,
+        "end": 46
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "France",
+          "label": "LIEU",
+          "start": 40,
+          "end": 46
+        },
+        "predicted": {
+          "text": "les communes de France",
+          "label": "LIEU",
+          "start": 24,
+          "end": 46,
+          "source": "NER",
+          "score": 0.8708847165107727
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "misc_positive_016",
+    "category": "misc_positive",
+    "text": "Le roman `AUBE` a un titre volontairement écrit en capitales.",
+    "expected": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 14
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 14
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_017",
+    "category": "misc_positive",
+    "text": "Le film `JSON` met en scène un programmeur fictif.",
+    "expected": [
+      {
+        "text": "JSON",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "predicted": [
+      {
+        "text": "`JSON`",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 14,
+        "source": "NER",
+        "score": 0.8718080520629883
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`JSON`",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 14,
+        "source": "NER",
+        "score": 0.8718080520629883
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "JSON",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 13
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "JSON",
+          "label": "AUTRE",
+          "start": 9,
+          "end": 13
+        },
+        "predicted": {
+          "text": "`JSON`",
+          "label": "AUTRE",
+          "start": 8,
+          "end": 14,
+          "source": "NER",
+          "score": 0.8718080520629883
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "misc_positive_018",
+    "category": "misc_positive",
+    "text": "La couverture du livre `Passerelle` ne comporte aucune illustration.",
+    "expected": [
+      {
+        "text": "Passerelle",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 34
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Passerelle",
+        "label": "AUTRE",
+        "start": 24,
+        "end": 34
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "misc_positive_020",
+    "category": "misc_positive",
+    "text": "Le film `V2` est une œuvre de science-fiction inventée pour cet exercice.",
+    "expected": [
+      {
+        "text": "V2",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 11
+      }
+    ],
+    "predicted": [
+      {
+        "text": "`V2`",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 12,
+        "source": "NER",
+        "score": 0.9589858055114746
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`V2`",
+        "label": "AUTRE",
+        "start": 8,
+        "end": 12,
+        "source": "NER",
+        "score": 0.9589858055114746
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "V2",
+        "label": "AUTRE",
+        "start": 9,
+        "end": 11
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "V2",
+          "label": "AUTRE",
+          "start": 9,
+          "end": 11
+        },
+        "predicted": {
+          "text": "`V2`",
+          "label": "AUTRE",
+          "start": 8,
+          "end": 12,
+          "source": "NER",
+          "score": 0.9589858055114746
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_004",
+    "category": "ai_prompt",
+    "text": "Prépare un courrier pour l'association Lire sous les Manguiers.",
+    "expected": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "ORGANISATION",
+        "start": 39,
+        "end": 62
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "AUTRE",
+        "start": 39,
+        "end": 62,
+        "source": "NER",
+        "score": 0.8541095852851868
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "AUTRE",
+        "start": 39,
+        "end": 62,
+        "source": "NER",
+        "score": 0.8541095852851868
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Lire sous les Manguiers",
+        "label": "ORGANISATION",
+        "start": 39,
+        "end": 62
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Lire sous les Manguiers",
+          "label": "ORGANISATION",
+          "start": 39,
+          "end": 62
+        },
+        "predicted": {
+          "text": "Lire sous les Manguiers",
+          "label": "AUTRE",
+          "start": 39,
+          "end": 62,
+          "source": "NER",
+          "score": 0.8541095852851868
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_007",
+    "category": "ai_prompt",
+    "text": "Propose un ordre du jour à Réseau des ateliers citoyens.",
+    "expected": [
+      {
+        "text": "Réseau des ateliers citoyens",
+        "label": "ORGANISATION",
+        "start": 27,
+        "end": 55
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Réseau des ateliers citoyens",
+        "label": "ORGANISATION",
+        "start": 27,
+        "end": 55
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "ai_prompt_012",
+    "category": "ai_prompt",
+    "text": "Réécris cette invitation adressée au Dr Lina Delaître en français simple.",
+    "expected": [
+      {
+        "text": "Lina Delaître",
+        "label": "PERSONNE",
+        "start": 40,
+        "end": 53
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Dr Lina Delaître",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9296337962150574
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Dr Lina Delaître",
+        "label": "PERSONNE",
+        "start": 37,
+        "end": 53,
+        "source": "NER",
+        "score": 0.9296337962150574
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Lina Delaître",
+        "label": "PERSONNE",
+        "start": 40,
+        "end": 53
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Lina Delaître",
+          "label": "PERSONNE",
+          "start": 40,
+          "end": 53
+        },
+        "predicted": {
+          "text": "Dr Lina Delaître",
+          "label": "PERSONNE",
+          "start": 37,
+          "end": 53,
+          "source": "NER",
+          "score": 0.9296337962150574
+        },
+        "reason": "boundary_or_label"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_007",
+    "category": "technical_positive",
+    "text": "Dans le JSON, `societe` vaut Élan Numérique.",
+    "expected": [
+      {
+        "text": "Élan Numérique",
+        "label": "ORGANISATION",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Élan Numérique",
+        "label": "AUTRE",
+        "start": 29,
+        "end": 43,
+        "source": "NER",
+        "score": 0.9597856998443604
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Élan Numérique",
+        "label": "AUTRE",
+        "start": 29,
+        "end": 43,
+        "source": "NER",
+        "score": 0.9597856998443604
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "Élan Numérique",
+        "label": "ORGANISATION",
+        "start": 29,
+        "end": 43
+      }
+    ],
+    "overlap_diagnostics": [
+      {
+        "expected": {
+          "text": "Élan Numérique",
+          "label": "ORGANISATION",
+          "start": 29,
+          "end": 43
+        },
+        "predicted": {
+          "text": "Élan Numérique",
+          "label": "AUTRE",
+          "start": 29,
+          "end": 43,
+          "source": "NER",
+          "score": 0.9597856998443604
+        },
+        "reason": "wrong_label"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_008",
+    "category": "technical_positive",
+    "text": "Abiba Tounkara a corrigé le script Python.",
+    "expected": [
+      {
+        "text": "Abiba Tounkara",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 14
+      }
+    ],
+    "predicted": [
+      {
+        "text": "Abiba Tounkara",
+        "label": "PERSONNE",
+        "start": 0,
+        "end": 14,
+        "source": "NER",
+        "score": 0.9987533688545227
+      },
+      {
+        "text": "Python",
+        "label": "AUTRE",
+        "start": 35,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9979990124702454
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Python",
+        "label": "AUTRE",
+        "start": 35,
+        "end": 41,
+        "source": "NER",
+        "score": 0.9979990124702454
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_009",
+    "category": "technical_positive",
+    "text": "Le format PDF du roman L'Aube des machines conserve sa mise en page.",
+    "expected": [
+      {
+        "text": "L'Aube des machines",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 42
+      }
+    ],
+    "predicted": [
+      {
+        "text": "PDF",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 13,
+        "source": "NER",
+        "score": 0.9795953631401062
+      },
+      {
+        "text": "L'Aube des machines",
+        "label": "AUTRE",
+        "start": 23,
+        "end": 42,
+        "source": "NER",
+        "score": 0.996939480304718
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "PDF",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 13,
+        "source": "NER",
+        "score": 0.9795953631401062
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_013",
+    "category": "technical_positive",
+    "text": "Le champ `Les Archives du soir` reprend exactement le titre du roman fictif étudié.",
+    "expected": [
+      {
+        "text": "Les Archives du soir",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 30
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "Les Archives du soir",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 30
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "technical_positive_014",
+    "category": "technical_positive",
+    "text": "Le format `AUBE` porte le même nom que le film fictif cité ici ; cette occurrence en est aussi le titre.",
+    "expected": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "predicted": [],
+    "false_positives": [],
+    "false_negatives": [
+      {
+        "text": "AUBE",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15
+      }
+    ],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_001",
+    "category": "hard_negative_technical",
+    "text": "Explique pourquoi une réponse HTTP peut contenir un corps vide.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "HTTP",
+        "label": "AUTRE",
+        "start": 30,
+        "end": 34,
+        "source": "NER",
+        "score": 0.9968554973602295
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "HTTP",
+        "label": "AUTRE",
+        "start": 30,
+        "end": 34,
+        "source": "NER",
+        "score": 0.9968554973602295
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_002",
+    "category": "hard_negative_technical",
+    "text": "Le format `JSON` exige des guillemets autour des clés.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "`JSON",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 15,
+        "source": "NER",
+        "score": 0.7953341007232666
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`JSON",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 15,
+        "source": "NER",
+        "score": 0.7953341007232666
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_003",
+    "category": "hard_negative_technical",
+    "text": "Une alerte SMS sera simulée sans envoyer de message réel.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "SMS",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 14,
+        "source": "NER",
+        "score": 0.985519528388977
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "SMS",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 14,
+        "source": "NER",
+        "score": 0.985519528388977
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_006",
+    "category": "hard_negative_technical",
+    "text": "Le tunnel VPN est désactivé pendant le diagnostic.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "VPN",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 13,
+        "source": "NER",
+        "score": 0.873364269733429
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "VPN",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 13,
+        "source": "NER",
+        "score": 0.873364269733429
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "category": "hard_negative_technical",
+    "text": "Explique le rôle de SWIFT dans un message bancaire sans citer de banque.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "SWIFT",
+        "label": "AUTRE",
+        "start": 20,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9749571681022644
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "SWIFT",
+        "label": "AUTRE",
+        "start": 20,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9749571681022644
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_011",
+    "category": "hard_negative_technical",
+    "text": "La conversion PDF n'a pas conservé les liens internes.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "conversion PDF",
+        "label": "AUTRE",
+        "start": 3,
+        "end": 17,
+        "source": "NER",
+        "score": 0.7865238785743713
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "conversion PDF",
+        "label": "AUTRE",
+        "start": 3,
+        "end": 17,
+        "source": "NER",
+        "score": 0.7865238785743713
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_012",
+    "category": "hard_negative_technical",
+    "text": "Cet exercice compare REST et une file de messages.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "REST",
+        "label": "AUTRE",
+        "start": 21,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9835584163665771
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "REST",
+        "label": "AUTRE",
+        "start": 21,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9835584163665771
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_014",
+    "category": "hard_negative_technical",
+    "text": "En Java, cette classe ne possède aucun constructeur explicite.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Java",
+        "label": "AUTRE",
+        "start": 3,
+        "end": 7,
+        "source": "NER",
+        "score": 0.9945937991142273
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Java",
+        "label": "AUTRE",
+        "start": 3,
+        "end": 7,
+        "source": "NER",
+        "score": 0.9945937991142273
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_015",
+    "category": "hard_negative_technical",
+    "text": "Le script Python lit seulement les données synthétiques.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Python",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9983071088790894
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Python",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9983071088790894
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "category": "hard_negative_technical",
+    "text": "Le conteneur Docker redémarre après l'échec du contrôle de santé.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Docker",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9929296970367432
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Docker",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9929296970367432
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_017",
+    "category": "hard_negative_technical",
+    "text": "L'application Spring Boot écoute sur une interface locale.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Spring Boot",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9984981417655945
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Spring Boot",
+        "label": "AUTRE",
+        "start": 14,
+        "end": 25,
+        "source": "NER",
+        "score": 0.9984981417655945
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "category": "hard_negative_technical",
+    "text": "Le composant React affiche une liste vide au chargement.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "React",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9960657358169556
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "React",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.9960657358169556
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_019",
+    "category": "hard_negative_technical",
+    "text": "La requête MySQL utilise un index sur la date.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "MySQL",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9984459280967712
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "MySQL",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 16,
+        "source": "NER",
+        "score": 0.9984459280967712
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_020",
+    "category": "hard_negative_technical",
+    "text": "Le protocole `TLS` protège le transport de cette démonstration.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "`TLS`",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.8047583103179932
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`TLS`",
+        "label": "AUTRE",
+        "start": 13,
+        "end": 18,
+        "source": "NER",
+        "score": 0.8047583103179932
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_023",
+    "category": "hard_negative_technical",
+    "text": "La commande `kubectl` affiche les espaces de noms.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "`kubectl",
+        "label": "AUTRE",
+        "start": 12,
+        "end": 20,
+        "source": "NER",
+        "score": 0.7929382920265198
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`kubectl",
+        "label": "AUTRE",
+        "start": 12,
+        "end": 20,
+        "source": "NER",
+        "score": 0.7929382920265198
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_029",
+    "category": "hard_negative_technical",
+    "text": "Le format `WebP` réduit la taille de l'image de test.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "`WebP`",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 16,
+        "source": "NER",
+        "score": 0.8905637860298157
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`WebP`",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 16,
+        "source": "NER",
+        "score": 0.8905637860298157
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_031",
+    "category": "hard_negative_technical",
+    "text": "Cette expression XPath sélectionne le deuxième élément.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "XPath",
+        "label": "AUTRE",
+        "start": 17,
+        "end": 22,
+        "source": "NER",
+        "score": 0.9840255379676819
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "XPath",
+        "label": "AUTRE",
+        "start": 17,
+        "end": 22,
+        "source": "NER",
+        "score": 0.9840255379676819
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_032",
+    "category": "hard_negative_technical",
+    "text": "Un fichier TOML configure les valeurs par défaut.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "TOML",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15,
+        "source": "NER",
+        "score": 0.7670583724975586
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "TOML",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 15,
+        "source": "NER",
+        "score": 0.7670583724975586
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_034",
+    "category": "hard_negative_technical",
+    "text": "Le compilateur Rust signale un emprunt invalide.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Rust",
+        "label": "AUTRE",
+        "start": 15,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9396392703056335
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Rust",
+        "label": "AUTRE",
+        "start": 15,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9396392703056335
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "category": "hard_negative_technical",
+    "text": "Le document explique les différences entre UTF-8 et UTF-16.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "UTF-8",
+        "label": "AUTRE",
+        "start": 43,
+        "end": 48,
+        "source": "NER",
+        "score": 0.9982044100761414
+      },
+      {
+        "text": "UTF-16",
+        "label": "AUTRE",
+        "start": 52,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9980385899543762
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "UTF-8",
+        "label": "AUTRE",
+        "start": 43,
+        "end": 48,
+        "source": "NER",
+        "score": 0.9982044100761414
+      },
+      {
+        "text": "UTF-16",
+        "label": "AUTRE",
+        "start": 52,
+        "end": 58,
+        "source": "NER",
+        "score": 0.9980385899543762
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_039",
+    "category": "hard_negative_technical",
+    "text": "Le format `CSV` utilise ici un point-virgule comme séparateur.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "`CSV`",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 15,
+        "source": "NER",
+        "score": 0.778835117816925
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "`CSV`",
+        "label": "AUTRE",
+        "start": 10,
+        "end": 15,
+        "source": "NER",
+        "score": 0.778835117816925
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  },
+  {
+    "id": "hard_negative_technical_040",
+    "category": "hard_negative_technical",
+    "text": "Réponds en Markdown et n'invente aucun nom de personne.",
+    "expected": [],
+    "predicted": [
+      {
+        "text": "Markdown",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9985347986221313
+      }
+    ],
+    "false_positives": [
+      {
+        "text": "Markdown",
+        "label": "AUTRE",
+        "start": 11,
+        "end": 19,
+        "source": "NER",
+        "score": 0.9985347986221313
+      }
+    ],
+    "false_negatives": [],
+    "overlap_diagnostics": []
+  }
+]

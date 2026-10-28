@@ -1,0 +1,705 @@
+{
+  "audited_at": "2026-09-25T06:36:55.947588+00:00",
+  "verdict": "NOT_READY_FOR_FINE_TUNING",
+  "checks": {
+    "size_2000_to_3000": true,
+    "at_least_300_templates": true,
+    "at_most_6_variants": true,
+    "valid_spans_bio_and_unique_texts": true,
+    "all_labels_100_and_4_percent": true,
+    "person_not_dominant": true,
+    "org_coverage_20_percent": true,
+    "negatives_15_to_35_percent": true,
+    "all_splits_labels_negatives_contexts": true,
+    "no_cross_split_similarity": true,
+    "no_historical_leak_detected": true,
+    "group_size_below_10_percent": true,
+    "split_ratios_in_range": true,
+    "entity_frequency_caps": true,
+    "unseen_name_mentions_at_least_half": true,
+    "reproducible": true,
+    "provenance_known": true,
+    "editorial_review_without_blocker": false
+  },
+  "validation": {
+    "canonical_scenarios": 2400,
+    "span_validation": "passed",
+    "bio_roundtrip": "passed",
+    "split_partition": "passed",
+    "reproduction": "passed"
+  },
+  "global": {
+    "scenarios": 2400,
+    "entities": 3978,
+    "labels": {
+      "PERSONNE": 1410,
+      "ORGANISATION": 1608,
+      "LIEU": 588,
+      "AUTRE": 372
+    },
+    "tokens": 62297,
+    "token_length_mean": 25.957083333333333,
+    "token_length_median": 24.0,
+    "token_length_min": 5,
+    "token_length_max": 89,
+    "token_length_p95": 39,
+    "character_length_mean": 142.09166666666667,
+    "multi_entity_scenarios": 1584,
+    "negative_scenarios": 420,
+    "categories": {
+      "administrative": 210,
+      "professional": 210,
+      "conversation": 210,
+      "ai_prompt": 210,
+      "finance": 210,
+      "mobile_money": 210,
+      "technical": 210,
+      "cultural": 210,
+      "hard_negative_technical": 210,
+      "hard_negative_ordinary": 210,
+      "short_notes": 180,
+      "long_documents": 120
+    },
+    "sources": {
+      "synthetic_template": 2400
+    },
+    "editorial_contexts": {
+      "african_context": 1200,
+      "other_context": 1200
+    },
+    "country_contexts": {
+      "Togo": 150,
+      "Bénin": 150,
+      "Côte d'Ivoire": 150,
+      "France": 240,
+      "Belgique": 240,
+      "Suisse": 240,
+      "Sénégal": 150,
+      "Burkina Faso": 150,
+      "Mali": 150,
+      "Canada": 240,
+      "Luxembourg": 240,
+      "Guinée": 150,
+      "Niger": 150
+    },
+    "labels_by_editorial_context": {
+      "african_context": {
+        "PERSONNE": 705,
+        "ORGANISATION": 804,
+        "LIEU": 294,
+        "AUTRE": 186
+      },
+      "other_context": {
+        "PERSONNE": 705,
+        "ORGANISATION": 804,
+        "LIEU": 294,
+        "AUTRE": 186
+      }
+    },
+    "word_tokens": 54734,
+    "word_types": 2766,
+    "type_token_ratio": 0.05053531625680564,
+    "unique_templates": 400,
+    "unique_skeletons": 780,
+    "max_variants_per_template": 6
+  },
+  "by_split": {
+    "train": {
+      "scenarios": 1704,
+      "entities": 2802,
+      "labels": {
+        "PERSONNE": 1032,
+        "ORGANISATION": 1116,
+        "LIEU": 402,
+        "AUTRE": 252
+      },
+      "tokens": 44124,
+      "token_length_mean": 25.8943661971831,
+      "token_length_median": 24.0,
+      "token_length_min": 5,
+      "token_length_max": 89,
+      "token_length_p95": 35,
+      "character_length_mean": 141.74295774647888,
+      "multi_entity_scenarios": 1110,
+      "negative_scenarios": 300,
+      "categories": {
+        "administrative": 150,
+        "ai_prompt": 150,
+        "conversation": 150,
+        "cultural": 150,
+        "finance": 150,
+        "hard_negative_ordinary": 150,
+        "hard_negative_technical": 150,
+        "long_documents": 84,
+        "mobile_money": 150,
+        "professional": 144,
+        "short_notes": 126,
+        "technical": 150
+      },
+      "sources": {
+        "synthetic_template": 1704
+      },
+      "editorial_contexts": {
+        "african_context": 852,
+        "other_context": 852
+      },
+      "country_contexts": {
+        "Togo": 98,
+        "Bénin": 98,
+        "Côte d'Ivoire": 102,
+        "France": 174,
+        "Belgique": 168,
+        "Suisse": 168,
+        "Sénégal": 113,
+        "Burkina Faso": 114,
+        "Mali": 113,
+        "Canada": 172,
+        "Luxembourg": 170,
+        "Guinée": 109,
+        "Niger": 105
+      },
+      "labels_by_editorial_context": {
+        "african_context": {
+          "PERSONNE": 516,
+          "ORGANISATION": 558,
+          "LIEU": 201,
+          "AUTRE": 126
+        },
+        "other_context": {
+          "PERSONNE": 516,
+          "ORGANISATION": 558,
+          "LIEU": 201,
+          "AUTRE": 126
+        }
+      },
+      "word_tokens": 38753,
+      "word_types": 2280,
+      "type_token_ratio": 0.05883415477511419,
+      "unique_templates": 284,
+      "unique_skeletons": 559,
+      "max_variants_per_template": 6
+    },
+    "validation": {
+      "scenarios": 348,
+      "entities": 588,
+      "labels": {
+        "ORGANISATION": 234,
+        "LIEU": 102,
+        "PERSONNE": 198,
+        "AUTRE": 54
+      },
+      "tokens": 9032,
+      "token_length_mean": 25.95402298850575,
+      "token_length_median": 24.0,
+      "token_length_min": 5,
+      "token_length_max": 88,
+      "token_length_p95": 32,
+      "character_length_mean": 141.04022988505747,
+      "multi_entity_scenarios": 234,
+      "negative_scenarios": 60,
+      "categories": {
+        "administrative": 30,
+        "ai_prompt": 30,
+        "conversation": 30,
+        "cultural": 30,
+        "finance": 30,
+        "hard_negative_ordinary": 30,
+        "hard_negative_technical": 30,
+        "long_documents": 18,
+        "mobile_money": 30,
+        "professional": 30,
+        "short_notes": 30,
+        "technical": 30
+      },
+      "sources": {
+        "synthetic_template": 348
+      },
+      "editorial_contexts": {
+        "african_context": 174,
+        "other_context": 174
+      },
+      "country_contexts": {
+        "Togo": 27,
+        "Bénin": 30,
+        "Côte d'Ivoire": 23,
+        "Luxembourg": 37,
+        "France": 29,
+        "Belgique": 36,
+        "Sénégal": 16,
+        "Suisse": 37,
+        "Canada": 35,
+        "Niger": 26,
+        "Burkina Faso": 14,
+        "Mali": 18,
+        "Guinée": 20
+      },
+      "labels_by_editorial_context": {
+        "african_context": {
+          "ORGANISATION": 117,
+          "LIEU": 51,
+          "PERSONNE": 99,
+          "AUTRE": 27
+        },
+        "other_context": {
+          "ORGANISATION": 117,
+          "LIEU": 51,
+          "PERSONNE": 99,
+          "AUTRE": 27
+        }
+      },
+      "word_tokens": 7957,
+      "word_types": 914,
+      "type_token_ratio": 0.11486741234133467,
+      "unique_templates": 58,
+      "unique_skeletons": 108,
+      "max_variants_per_template": 6
+    },
+    "test_internal": {
+      "scenarios": 348,
+      "entities": 588,
+      "labels": {
+        "ORGANISATION": 258,
+        "PERSONNE": 180,
+        "LIEU": 84,
+        "AUTRE": 66
+      },
+      "tokens": 9141,
+      "token_length_mean": 26.267241379310345,
+      "token_length_median": 24.0,
+      "token_length_min": 6,
+      "token_length_max": 85,
+      "token_length_p95": 35,
+      "character_length_mean": 144.8505747126437,
+      "multi_entity_scenarios": 240,
+      "negative_scenarios": 60,
+      "categories": {
+        "administrative": 30,
+        "ai_prompt": 30,
+        "conversation": 30,
+        "cultural": 30,
+        "finance": 30,
+        "hard_negative_ordinary": 30,
+        "hard_negative_technical": 30,
+        "long_documents": 18,
+        "mobile_money": 30,
+        "professional": 36,
+        "short_notes": 24,
+        "technical": 30
+      },
+      "sources": {
+        "synthetic_template": 348
+      },
+      "editorial_contexts": {
+        "african_context": 174,
+        "other_context": 174
+      },
+      "country_contexts": {
+        "Côte d'Ivoire": 25,
+        "Sénégal": 21,
+        "Burkina Faso": 22,
+        "Canada": 33,
+        "Luxembourg": 33,
+        "France": 37,
+        "Mali": 19,
+        "Guinée": 21,
+        "Niger": 19,
+        "Belgique": 36,
+        "Suisse": 35,
+        "Togo": 25,
+        "Bénin": 22
+      },
+      "labels_by_editorial_context": {
+        "african_context": {
+          "ORGANISATION": 129,
+          "PERSONNE": 90,
+          "LIEU": 42,
+          "AUTRE": 33
+        },
+        "other_context": {
+          "ORGANISATION": 129,
+          "PERSONNE": 90,
+          "LIEU": 42,
+          "AUTRE": 33
+        }
+      },
+      "word_tokens": 8024,
+      "word_types": 951,
+      "type_token_ratio": 0.11851944167497508,
+      "unique_templates": 58,
+      "unique_skeletons": 113,
+      "max_variants_per_template": 6
+    }
+  },
+  "splits": {
+    "train": 0.71,
+    "validation": 0.145,
+    "test_internal": 0.145
+  },
+  "groups": 400,
+  "max_group_size": 6,
+  "entity_max_frequency": {
+    "PERSONNE": 2,
+    "ORGANISATION": 2,
+    "LIEU": 13,
+    "AUTRE": 4
+  },
+  "lexical_generalization": {
+    "validation": {
+      "PERSONNE": {
+        "mentions": 198,
+        "unique_surfaces": 198,
+        "unseen_surfaces": 198,
+        "shared_surfaces": [],
+        "unseen_mention_rate": 1.0
+      },
+      "ORGANISATION": {
+        "mentions": 234,
+        "unique_surfaces": 234,
+        "unseen_surfaces": 214,
+        "shared_surfaces": [
+          "agence des liens clairs",
+          "association des jardins clairs",
+          "association des échos clairs",
+          "atelier des partages clairs",
+          "atelier des sentiers clairs",
+          "banque des rivages clairs",
+          "banque des ruisseaux clairs",
+          "coopérative des vergers clairs",
+          "direction publique des piliers clairs",
+          "docker",
+          "gitlab",
+          "grafana",
+          "institut des savoirs clairs",
+          "mattermost",
+          "office régional des carnets clairs",
+          "postman",
+          "redis",
+          "union des ponts clairs",
+          "université des horizons clairs",
+          "université des échanges clairs"
+        ],
+        "unseen_mention_rate": 0.9145299145299145
+      },
+      "LIEU": {
+        "mentions": 102,
+        "unique_surfaces": 69,
+        "unseen_surfaces": 2,
+        "shared_surfaces": [
+          "akpakpa",
+          "aného",
+          "arlon",
+          "avignon",
+          "aïr",
+          "badalabougou",
+          "bamako",
+          "belgique",
+          "brest",
+          "bretagne",
+          "bruxelles",
+          "burkina faso",
+          "cotonou",
+          "côte d'ivoire",
+          "dapaong",
+          "dapoya",
+          "diekirch",
+          "dosso",
+          "dudelange",
+          "dédougou",
+          "echternach",
+          "esch-sur-alzette",
+          "ettelbruck",
+          "france",
+          "fribourg",
+          "gatineau",
+          "genève",
+          "kaloum",
+          "kankan",
+          "kaolack",
+          "kara",
+          "kirchberg",
+          "korhogo",
+          "labé",
+          "limoges",
+          "liège",
+          "lomé",
+          "louga",
+          "luxembourg",
+          "mamou",
+          "montreux",
+          "montréal",
+          "neuchâtel",
+          "niamey",
+          "nzérékoré",
+          "oesling",
+          "orléans",
+          "ouagadougou",
+          "parakou",
+          "plainpalais",
+          "porto-novo",
+          "québec",
+          "rimouski",
+          "saint-roch",
+          "sherbrooke",
+          "sikasso",
+          "sion",
+          "ségou",
+          "sénégal",
+          "tahoua",
+          "tillabéri",
+          "tokoin",
+          "tournai",
+          "trois-rivières",
+          "troyes",
+          "yamoussoukro",
+          "yantala"
+        ],
+        "unseen_mention_rate": 0.0196078431372549
+      },
+      "AUTRE": {
+        "mentions": 54,
+        "unique_surfaces": 53,
+        "unseen_surfaces": 52,
+        "shared_surfaces": [
+          "v2"
+        ],
+        "unseen_mention_rate": 0.9629629629629629
+      }
+    },
+    "test_internal": {
+      "PERSONNE": {
+        "mentions": 180,
+        "unique_surfaces": 180,
+        "unseen_surfaces": 180,
+        "shared_surfaces": [],
+        "unseen_mention_rate": 1.0
+      },
+      "ORGANISATION": {
+        "mentions": 258,
+        "unique_surfaces": 258,
+        "unseen_surfaces": 246,
+        "shared_surfaces": [
+          "agence des espaces clairs",
+          "agence des lacs clairs",
+          "association des parcours clairs",
+          "banque des cercles clairs",
+          "centre esch-sur-alzette des détours clairs",
+          "coopérative des grands champs clairs",
+          "coopérative des rythmes clairs",
+          "institut des jalons clairs",
+          "institut des sommets clairs",
+          "services financiers des chantiers clairs",
+          "union des quartiers clairs",
+          "union des réseaux clairs"
+        ],
+        "unseen_mention_rate": 0.9534883720930233
+      },
+      "LIEU": {
+        "mentions": 84,
+        "unique_surfaces": 61,
+        "unseen_surfaces": 8,
+        "shared_surfaces": [
+          "akpakpa",
+          "avignon",
+          "bamako",
+          "brest",
+          "bretagne",
+          "bruxelles",
+          "canada",
+          "colmar",
+          "daloa",
+          "dapaong",
+          "diekirch",
+          "drummondville",
+          "dédougou",
+          "echternach",
+          "esch-sur-alzette",
+          "ettelbruck",
+          "fouta-djalon",
+          "france",
+          "fribourg",
+          "gatineau",
+          "guinée",
+          "kaolack",
+          "korhogo",
+          "liège",
+          "lomé",
+          "louga",
+          "luxembourg",
+          "mali",
+          "mamou",
+          "marolles",
+          "mbour",
+          "mons",
+          "nyon",
+          "oesling",
+          "orléans",
+          "parakou",
+          "plainpalais",
+          "porto-novo",
+          "québec",
+          "rimouski",
+          "saguenay",
+          "sahel",
+          "saint-roch",
+          "ségou",
+          "tahoua",
+          "tenkodogo",
+          "tokoin",
+          "tournai",
+          "trois-rivières",
+          "wallonie",
+          "wiltz",
+          "yamoussoukro",
+          "yantala"
+        ],
+        "unseen_mention_rate": 0.15476190476190477
+      },
+      "AUTRE": {
+        "mentions": 66,
+        "unique_surfaces": 65,
+        "unseen_surfaces": 61,
+        "shared_surfaces": [
+          "aube",
+          "json",
+          "nova",
+          "v2"
+        ],
+        "unseen_mention_rate": 0.9242424242424242
+      }
+    }
+  },
+  "duplication": {
+    "exact": 0,
+    "normalized": 0,
+    "exact_duplicate_rate": 0,
+    "high_similarity_pairs": 6000,
+    "pair_rate": 0.0020842017507294707,
+    "scenarios_in_near_pairs": 2400,
+    "cross_split_pairs": 0
+  },
+  "historical_high_similarity_pairs": 0,
+  "historical_exact_pairs": 0,
+  "protected_corpora_sha256": {
+    "benchmark/data/benchmark_v1.jsonl": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+    "benchmark/holdout/holdout_v1.jsonl": "955eb2574ad9ee563019dca65ff845b5a0902b337bb5b17c0c4bc845d54c1086",
+    "benchmark/ner_dev/ner_dev_v1.jsonl": "23d9cfa26433c0c739d3c6dc2296bc177597541c34602ad9d397c857bb15ba13"
+  },
+  "editorial_review": {
+    "reviewed_scenarios": 72,
+    "selection": "seed 20260925, deux scenarios par categorie et par split",
+    "reviewer": "Codex, meme auteur que les ressources ; aucune double annotation humaine",
+    "sample_ids": [
+      "anv1_administrative_019_00",
+      "anv1_administrative_006_03",
+      "anv1_ai_prompt_031_04",
+      "anv1_ai_prompt_007_00",
+      "anv1_conversation_025_02",
+      "anv1_conversation_035_00",
+      "anv1_cultural_017_00",
+      "anv1_cultural_035_01",
+      "anv1_finance_030_04",
+      "anv1_finance_026_04",
+      "anv1_hard_negative_ordinary_008_03",
+      "anv1_hard_negative_ordinary_032_00",
+      "anv1_hard_negative_technical_016_01",
+      "anv1_hard_negative_technical_001_02",
+      "anv1_long_documents_011_01",
+      "anv1_long_documents_001_01",
+      "anv1_mobile_money_019_03",
+      "anv1_mobile_money_014_00",
+      "anv1_professional_016_03",
+      "anv1_professional_029_03",
+      "anv1_short_notes_018_02",
+      "anv1_short_notes_025_00",
+      "anv1_technical_002_01",
+      "anv1_technical_010_04",
+      "anv1_administrative_033_03",
+      "anv1_administrative_020_00",
+      "anv1_ai_prompt_028_04",
+      "anv1_ai_prompt_021_02",
+      "anv1_conversation_032_00",
+      "anv1_conversation_026_00",
+      "anv1_cultural_019_01",
+      "anv1_cultural_006_04",
+      "anv1_finance_010_00",
+      "anv1_finance_024_05",
+      "anv1_hard_negative_ordinary_004_01",
+      "anv1_hard_negative_ordinary_033_02",
+      "anv1_hard_negative_technical_019_01",
+      "anv1_hard_negative_technical_025_04",
+      "anv1_long_documents_016_01",
+      "anv1_long_documents_016_03",
+      "anv1_mobile_money_035_04",
+      "anv1_mobile_money_031_02",
+      "anv1_professional_009_00",
+      "anv1_professional_009_02",
+      "anv1_short_notes_030_05",
+      "anv1_short_notes_010_02",
+      "anv1_technical_023_01",
+      "anv1_technical_006_03",
+      "anv1_administrative_010_02",
+      "anv1_administrative_007_04",
+      "anv1_ai_prompt_019_03",
+      "anv1_ai_prompt_018_05",
+      "anv1_conversation_027_03",
+      "anv1_conversation_019_02",
+      "anv1_cultural_012_01",
+      "anv1_cultural_010_05",
+      "anv1_finance_005_04",
+      "anv1_finance_032_03",
+      "anv1_hard_negative_ordinary_031_04",
+      "anv1_hard_negative_ordinary_019_01",
+      "anv1_hard_negative_technical_026_02",
+      "anv1_hard_negative_technical_024_05",
+      "anv1_long_documents_009_00",
+      "anv1_long_documents_005_05",
+      "anv1_mobile_money_026_04",
+      "anv1_mobile_money_020_03",
+      "anv1_professional_032_04",
+      "anv1_professional_001_03",
+      "anv1_short_notes_001_01",
+      "anv1_short_notes_017_04",
+      "anv1_technical_015_01",
+      "anv1_technical_026_03"
+    ],
+    "annotation_check": "Spans/BIO conformes automatiquement ; revue semantique des 72 exemples avec noms imbriques, titres, lieux et negatifs. Certaines mentions elliptiques restent a arbitrer.",
+    "blocking_findings": [
+      {
+        "id": "LINGUISTIC_NATURALNESS",
+        "examples": [
+          "anv1_ai_prompt_007_00",
+          "anv1_administrative_033_03",
+          "anv1_technical_015_01"
+        ],
+        "finding": "Elisions/articles non adaptes lors de substitutions : de Ibrahim, au nom de Association, environnement de Institut. La validite des spans ne suffit pas a rendre ces formulations naturelles.",
+        "v2_action": "Assembler des syntagmes avec elision et determinants explicites hors span, puis nouvelle revue linguistique."
+      },
+      {
+        "id": "NEGATIVE_SHORTCUT_CUES",
+        "examples": [
+          "anv1_hard_negative_ordinary_008_03",
+          "anv1_hard_negative_ordinary_032_00",
+          "anv1_hard_negative_technical_024_05"
+        ],
+        "finding": "De nombreux negatifs expliquent eux-memes pourquoi ils ne contiennent pas de nom cible ; plusieurs variantes ne changent que le code EX. Risque de raccourci lexical artificiel pour apprendre O.",
+        "v2_action": "Remplacer ces familles dans une v2 par des messages naturels ; varier le contenu plutot que seulement un code, puis auditer la correlation des marqueurs avec les labels."
+      }
+    ],
+    "observations": {
+      "negative_scenarios": 420,
+      "negative_variants_with_only_code_substitution": 360,
+      "negative_scenarios_with_code_slot": 366,
+      "positive_scenarios_with_code_slot": 12,
+      "negative_scenarios_matching_explicit_absence_cue": 96,
+      "cue_regex": "(?:aucun|sans|pas|ne).{0,65}(?:personne|organisation|entit|identit|nom propre)"
+    },
+    "limitations": [
+      "400 structures, six variantes chacune : le volume ne represente pas 2400 redactions independantes.",
+      "Corpus uniquement synthetique et auteur unique.",
+      "Accords de genre et contraintes semantiques des noms organisations non garantis par le generateur.",
+      "Certains titres elliptiques demandent une adjudication ; exemple cultural_035.",
+      "Contextes nationaux parfois portes par les metadonnees seulement."
+    ],
+    "data_modified_after_review": false
+  }
+}

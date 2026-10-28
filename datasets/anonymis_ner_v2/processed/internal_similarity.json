@@ -1,0 +1,6450 @@
+[
+  {
+    "left": "v2_negative_mobile_money_001_00",
+    "right": "v2_positive_mobile_money_005_00",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6862745098039216
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7
+      }
+    }
+  },
+  {
+    "left": "v2_negative_mobile_money_001_00",
+    "right": "v2_positive_mobile_money_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6862745098039216
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7
+      }
+    }
+  },
+  {
+    "left": "v2_negative_mobile_money_001_01",
+    "right": "v2_positive_mobile_money_005_01",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.6938775510204082
+      }
+    }
+  },
+  {
+    "left": "v2_negative_mobile_money_001_01",
+    "right": "v2_positive_mobile_money_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.6938775510204082
+      }
+    }
+  },
+  {
+    "left": "v2_negative_mobile_money_001_02",
+    "right": "v2_positive_mobile_money_005_02",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.673469387755102
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.6875
+      }
+    }
+  },
+  {
+    "left": "v2_negative_mobile_money_001_03",
+    "right": "v2_positive_mobile_money_005_03",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.673469387755102
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.6875
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_001_00",
+    "right": "v2_positive_administrative_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_001_01",
+    "right": "v2_positive_administrative_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.7916666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_002_00",
+    "right": "v2_positive_administrative_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_002_01",
+    "right": "v2_positive_administrative_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_003_00",
+    "right": "v2_positive_administrative_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.6956521739130435
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_003_01",
+    "right": "v2_positive_administrative_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.6888888888888889
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_004_00",
+    "right": "v2_positive_administrative_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_004_01",
+    "right": "v2_positive_administrative_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_005_00",
+    "right": "v2_positive_administrative_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_005_01",
+    "right": "v2_positive_administrative_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_006_00",
+    "right": "v2_positive_administrative_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_006_01",
+    "right": "v2_positive_administrative_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_007_00",
+    "right": "v2_positive_administrative_007_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_007_01",
+    "right": "v2_positive_administrative_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.7083333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_008_00",
+    "right": "v2_positive_administrative_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_008_01",
+    "right": "v2_positive_administrative_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_009_00",
+    "right": "v2_positive_administrative_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_009_01",
+    "right": "v2_positive_administrative_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_010_00",
+    "right": "v2_positive_administrative_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.8163265306122449
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.8913043478260869
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_010_01",
+    "right": "v2_positive_administrative_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9347826086956522,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.9111111111111111
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_011_00",
+    "right": "v2_positive_administrative_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_011_01",
+    "right": "v2_positive_administrative_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_012_00",
+    "right": "v2_positive_administrative_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.6595744680851063
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_012_01",
+    "right": "v2_positive_administrative_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_013_00",
+    "right": "v2_positive_administrative_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_013_01",
+    "right": "v2_positive_administrative_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_014_00",
+    "right": "v2_positive_administrative_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.8571428571428571
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_014_01",
+    "right": "v2_positive_administrative_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.8571428571428571
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_015_00",
+    "right": "v2_positive_administrative_015_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_015_01",
+    "right": "v2_positive_administrative_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_016_00",
+    "right": "v2_positive_administrative_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_016_01",
+    "right": "v2_positive_administrative_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7111111111111111
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_017_00",
+    "right": "v2_positive_administrative_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.6862745098039216
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_017_01",
+    "right": "v2_positive_administrative_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_018_00",
+    "right": "v2_positive_administrative_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_018_01",
+    "right": "v2_positive_administrative_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_019_00",
+    "right": "v2_positive_administrative_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.7674418604651163
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_019_01",
+    "right": "v2_positive_administrative_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_020_00",
+    "right": "v2_positive_administrative_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9607843137254902,
+        "trigram_jaccard": 0.8490566037735849
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_administrative_020_01",
+    "right": "v2_positive_administrative_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9306930693069307,
+        "trigram_jaccard": 0.7962962962962963
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9696969696969697,
+        "trigram_jaccard": 0.8627450980392157
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_001_00",
+    "right": "v2_positive_ai_prompt_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_001_01",
+    "right": "v2_positive_ai_prompt_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_002_00",
+    "right": "v2_positive_ai_prompt_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7446808510638298
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_002_01",
+    "right": "v2_positive_ai_prompt_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_003_00",
+    "right": "v2_positive_ai_prompt_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.673469387755102
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_003_01",
+    "right": "v2_positive_ai_prompt_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_004_00",
+    "right": "v2_positive_ai_prompt_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_004_01",
+    "right": "v2_positive_ai_prompt_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_005_00",
+    "right": "v2_positive_ai_prompt_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_005_01",
+    "right": "v2_positive_ai_prompt_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9318181818181818,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_006_00",
+    "right": "v2_positive_ai_prompt_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_006_01",
+    "right": "v2_positive_ai_prompt_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_007_00",
+    "right": "v2_positive_ai_prompt_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.6818181818181818
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_007_01",
+    "right": "v2_positive_ai_prompt_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.6956521739130435
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_008_00",
+    "right": "v2_positive_ai_prompt_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_008_01",
+    "right": "v2_positive_ai_prompt_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9767441860465116,
+        "trigram_jaccard": 0.8636363636363636
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_009_00",
+    "right": "v2_positive_ai_prompt_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_009_01",
+    "right": "v2_positive_ai_prompt_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_010_00",
+    "right": "v2_positive_ai_prompt_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_010_01",
+    "right": "v2_positive_ai_prompt_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_011_00",
+    "right": "v2_positive_ai_prompt_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_011_01",
+    "right": "v2_positive_ai_prompt_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_012_00",
+    "right": "v2_positive_ai_prompt_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.6888888888888889
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_012_01",
+    "right": "v2_positive_ai_prompt_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_013_00",
+    "right": "v2_positive_ai_prompt_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_013_01",
+    "right": "v2_positive_ai_prompt_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_014_00",
+    "right": "v2_positive_ai_prompt_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_014_01",
+    "right": "v2_positive_ai_prompt_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_015_00",
+    "right": "v2_positive_ai_prompt_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_015_01",
+    "right": "v2_positive_ai_prompt_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_016_00",
+    "right": "v2_positive_ai_prompt_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_016_01",
+    "right": "v2_positive_ai_prompt_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_017_00",
+    "right": "v2_positive_ai_prompt_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.673469387755102
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_017_01",
+    "right": "v2_positive_ai_prompt_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_018_00",
+    "right": "v2_positive_ai_prompt_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_018_01",
+    "right": "v2_positive_ai_prompt_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_019_00",
+    "right": "v2_positive_ai_prompt_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.7674418604651163
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_019_01",
+    "right": "v2_positive_ai_prompt_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_020_00",
+    "right": "v2_positive_ai_prompt_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ai_prompt_020_01",
+    "right": "v2_positive_ai_prompt_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_001_00",
+    "right": "v2_positive_conversation_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_001_01",
+    "right": "v2_positive_conversation_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_002_00",
+    "right": "v2_positive_conversation_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_002_01",
+    "right": "v2_positive_conversation_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.8085106382978723
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8863636363636364
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_003_00",
+    "right": "v2_positive_conversation_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_003_01",
+    "right": "v2_positive_conversation_003_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_004_00",
+    "right": "v2_positive_conversation_004_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_004_01",
+    "right": "v2_positive_conversation_004_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_005_00",
+    "right": "v2_positive_conversation_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_005_01",
+    "right": "v2_positive_conversation_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9782608695652174,
+        "trigram_jaccard": 0.8723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_006_00",
+    "right": "v2_positive_conversation_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9428571428571428,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_006_01",
+    "right": "v2_positive_conversation_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9459459459459459,
+        "trigram_jaccard": 0.8421052631578947
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_007_00",
+    "right": "v2_positive_conversation_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_007_01",
+    "right": "v2_positive_conversation_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_008_00",
+    "right": "v2_positive_conversation_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9166666666666666,
+        "trigram_jaccard": 0.7435897435897436
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_008_01",
+    "right": "v2_positive_conversation_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9459459459459459,
+        "trigram_jaccard": 0.7948717948717948
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_009_00",
+    "right": "v2_positive_conversation_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_009_01",
+    "right": "v2_positive_conversation_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_010_00",
+    "right": "v2_positive_conversation_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.918918918918919,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_010_01",
+    "right": "v2_positive_conversation_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7619047619047619
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_011_00",
+    "right": "v2_positive_conversation_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_011_01",
+    "right": "v2_positive_conversation_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9782608695652174,
+        "trigram_jaccard": 0.8723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_012_00",
+    "right": "v2_positive_conversation_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_012_01",
+    "right": "v2_positive_conversation_012_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_013_00",
+    "right": "v2_positive_conversation_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_013_01",
+    "right": "v2_positive_conversation_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_014_00",
+    "right": "v2_positive_conversation_014_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_014_01",
+    "right": "v2_positive_conversation_014_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_015_00",
+    "right": "v2_positive_conversation_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_015_01",
+    "right": "v2_positive_conversation_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_016_00",
+    "right": "v2_positive_conversation_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_016_01",
+    "right": "v2_positive_conversation_016_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_017_00",
+    "right": "v2_positive_conversation_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_017_01",
+    "right": "v2_positive_conversation_017_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_018_00",
+    "right": "v2_positive_conversation_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_018_01",
+    "right": "v2_positive_conversation_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_019_00",
+    "right": "v2_positive_conversation_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_019_01",
+    "right": "v2_positive_conversation_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_020_00",
+    "right": "v2_positive_conversation_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.6862745098039216
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_conversation_020_01",
+    "right": "v2_positive_conversation_020_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_001_00",
+    "right": "v2_positive_cultural_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_001_01",
+    "right": "v2_positive_cultural_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_002_00",
+    "right": "v2_positive_cultural_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_002_01",
+    "right": "v2_positive_cultural_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_003_00",
+    "right": "v2_positive_cultural_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9285714285714286,
+        "trigram_jaccard": 0.7021276595744681
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_003_01",
+    "right": "v2_positive_cultural_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.7083333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_004_00",
+    "right": "v2_positive_cultural_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9782608695652174,
+        "trigram_jaccard": 0.8723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_004_01",
+    "right": "v2_positive_cultural_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9583333333333334,
+        "trigram_jaccard": 0.84
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_005_00",
+    "right": "v2_positive_cultural_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_005_01",
+    "right": "v2_positive_cultural_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_006_00",
+    "right": "v2_positive_cultural_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_006_01",
+    "right": "v2_positive_cultural_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_007_00",
+    "right": "v2_positive_cultural_007_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_007_01",
+    "right": "v2_positive_cultural_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.6666666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_008_00",
+    "right": "v2_positive_cultural_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_008_01",
+    "right": "v2_positive_cultural_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_009_00",
+    "right": "v2_positive_cultural_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9591836734693877,
+        "trigram_jaccard": 0.8431372549019608
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_009_01",
+    "right": "v2_positive_cultural_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9306930693069307,
+        "trigram_jaccard": 0.7962962962962963
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9696969696969697,
+        "trigram_jaccard": 0.8627450980392157
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_010_00",
+    "right": "v2_positive_cultural_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_010_01",
+    "right": "v2_positive_cultural_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_011_00",
+    "right": "v2_positive_cultural_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_011_01",
+    "right": "v2_positive_cultural_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_012_00",
+    "right": "v2_positive_cultural_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.6666666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_012_01",
+    "right": "v2_positive_cultural_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_013_00",
+    "right": "v2_positive_cultural_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_013_01",
+    "right": "v2_positive_cultural_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_014_00",
+    "right": "v2_positive_cultural_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_014_01",
+    "right": "v2_positive_cultural_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_015_00",
+    "right": "v2_positive_cultural_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_015_01",
+    "right": "v2_positive_cultural_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_016_00",
+    "right": "v2_positive_cultural_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7083333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_016_01",
+    "right": "v2_positive_cultural_016_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.72
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_017_00",
+    "right": "v2_positive_cultural_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.6862745098039216
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_017_01",
+    "right": "v2_positive_cultural_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_018_00",
+    "right": "v2_positive_cultural_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_018_01",
+    "right": "v2_positive_cultural_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_019_00",
+    "right": "v2_positive_cultural_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_019_01",
+    "right": "v2_positive_cultural_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.7446808510638298
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_020_00",
+    "right": "v2_positive_cultural_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9278350515463918,
+        "trigram_jaccard": 0.7222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_cultural_020_01",
+    "right": "v2_positive_cultural_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.6964285714285714
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_001_00",
+    "right": "v2_positive_development_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_001_01",
+    "right": "v2_positive_development_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.782608695652174
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_002_00",
+    "right": "v2_positive_development_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_002_01",
+    "right": "v2_positive_development_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_003_00",
+    "right": "v2_positive_development_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.6888888888888889
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_003_01",
+    "right": "v2_positive_development_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_004_00",
+    "right": "v2_positive_development_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_004_01",
+    "right": "v2_positive_development_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_005_00",
+    "right": "v2_positive_development_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_005_01",
+    "right": "v2_positive_development_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_006_00",
+    "right": "v2_positive_development_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_006_01",
+    "right": "v2_positive_development_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_007_00",
+    "right": "v2_positive_development_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.6956521739130435
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_007_01",
+    "right": "v2_positive_development_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7209302325581395
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_008_00",
+    "right": "v2_positive_development_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9032258064516129,
+        "trigram_jaccard": 0.7115384615384616
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_008_01",
+    "right": "v2_positive_development_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9010989010989011,
+        "trigram_jaccard": 0.7058823529411765
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_009_00",
+    "right": "v2_positive_development_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_009_01",
+    "right": "v2_positive_development_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_010_00",
+    "right": "v2_positive_development_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_010_01",
+    "right": "v2_positive_development_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_011_00",
+    "right": "v2_positive_development_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_011_01",
+    "right": "v2_positive_development_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_012_00",
+    "right": "v2_positive_development_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7083333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_012_01",
+    "right": "v2_positive_development_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_013_00",
+    "right": "v2_positive_development_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9696969696969697,
+        "trigram_jaccard": 0.8627450980392157
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_013_01",
+    "right": "v2_positive_development_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9791666666666666,
+        "trigram_jaccard": 0.8775510204081632
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_014_00",
+    "right": "v2_positive_development_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.7551020408163265
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_014_01",
+    "right": "v2_positive_development_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_015_00",
+    "right": "v2_positive_development_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_015_01",
+    "right": "v2_positive_development_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_016_00",
+    "right": "v2_positive_development_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_016_01",
+    "right": "v2_positive_development_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7111111111111111
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_017_00",
+    "right": "v2_positive_development_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6923076923076923
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_017_01",
+    "right": "v2_positive_development_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_018_00",
+    "right": "v2_positive_development_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9285714285714286,
+        "trigram_jaccard": 0.7021276595744681
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_018_01",
+    "right": "v2_positive_development_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9382716049382716,
+        "trigram_jaccard": 0.7111111111111111
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_019_00",
+    "right": "v2_positive_development_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_019_01",
+    "right": "v2_positive_development_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_020_00",
+    "right": "v2_positive_development_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9574468085106383,
+        "trigram_jaccard": 0.8367346938775511
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_development_020_01",
+    "right": "v2_positive_development_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_001_00",
+    "right": "v2_positive_documentation_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_001_01",
+    "right": "v2_positive_documentation_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_002_00",
+    "right": "v2_positive_documentation_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_002_01",
+    "right": "v2_positive_documentation_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_003_00",
+    "right": "v2_positive_documentation_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.6888888888888889
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_003_01",
+    "right": "v2_positive_documentation_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.958904109589041,
+        "trigram_jaccard": 0.8157894736842105
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_004_00",
+    "right": "v2_positive_documentation_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9767441860465116,
+        "trigram_jaccard": 0.8636363636363636
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_004_01",
+    "right": "v2_positive_documentation_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_005_00",
+    "right": "v2_positive_documentation_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.78
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.851063829787234
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_005_01",
+    "right": "v2_positive_documentation_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_006_00",
+    "right": "v2_positive_documentation_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_006_01",
+    "right": "v2_positive_documentation_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_007_00",
+    "right": "v2_positive_documentation_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_007_01",
+    "right": "v2_positive_documentation_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9736842105263158,
+        "trigram_jaccard": 0.8461538461538461
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_008_00",
+    "right": "v2_positive_documentation_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_008_01",
+    "right": "v2_positive_documentation_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_009_00",
+    "right": "v2_positive_documentation_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_009_01",
+    "right": "v2_positive_documentation_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9066666666666666,
+        "trigram_jaccard": 0.7317073170731707
+      },
+      "skeleton": {
+        "sequence_ratio": 0.958904109589041,
+        "trigram_jaccard": 0.8157894736842105
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_010_00",
+    "right": "v2_positive_documentation_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.782608695652174
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_010_01",
+    "right": "v2_positive_documentation_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_011_00",
+    "right": "v2_positive_documentation_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_011_01",
+    "right": "v2_positive_documentation_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_012_00",
+    "right": "v2_positive_documentation_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_012_01",
+    "right": "v2_positive_documentation_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_013_00",
+    "right": "v2_positive_documentation_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_013_01",
+    "right": "v2_positive_documentation_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9772727272727273,
+        "trigram_jaccard": 0.8666666666666667
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_014_00",
+    "right": "v2_positive_documentation_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_014_01",
+    "right": "v2_positive_documentation_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_015_00",
+    "right": "v2_positive_documentation_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_015_01",
+    "right": "v2_positive_documentation_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_016_00",
+    "right": "v2_positive_documentation_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8636363636363636
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_016_01",
+    "right": "v2_positive_documentation_016_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.8571428571428571
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_017_00",
+    "right": "v2_positive_documentation_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6923076923076923
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_017_01",
+    "right": "v2_positive_documentation_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_018_00",
+    "right": "v2_positive_documentation_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_018_01",
+    "right": "v2_positive_documentation_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9736842105263158,
+        "trigram_jaccard": 0.8461538461538461
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_019_00",
+    "right": "v2_positive_documentation_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_019_01",
+    "right": "v2_positive_documentation_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9459459459459459,
+        "trigram_jaccard": 0.7948717948717948
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_020_00",
+    "right": "v2_positive_documentation_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_documentation_020_01",
+    "right": "v2_positive_documentation_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_001_00",
+    "right": "v2_positive_finance_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_001_01",
+    "right": "v2_positive_finance_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_002_00",
+    "right": "v2_positive_finance_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_002_01",
+    "right": "v2_positive_finance_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_003_00",
+    "right": "v2_positive_finance_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_003_01",
+    "right": "v2_positive_finance_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9347826086956522,
+        "trigram_jaccard": 0.7254901960784313
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_004_00",
+    "right": "v2_positive_finance_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_004_01",
+    "right": "v2_positive_finance_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9583333333333334,
+        "trigram_jaccard": 0.84
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_005_00",
+    "right": "v2_positive_finance_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7619047619047619
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_005_01",
+    "right": "v2_positive_finance_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_006_00",
+    "right": "v2_positive_finance_006_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_006_01",
+    "right": "v2_positive_finance_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_007_00",
+    "right": "v2_positive_finance_007_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_007_01",
+    "right": "v2_positive_finance_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_008_00",
+    "right": "v2_positive_finance_008_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_008_01",
+    "right": "v2_positive_finance_008_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_009_00",
+    "right": "v2_positive_finance_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_009_01",
+    "right": "v2_positive_finance_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_010_00",
+    "right": "v2_positive_finance_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_010_01",
+    "right": "v2_positive_finance_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_011_00",
+    "right": "v2_positive_finance_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_011_01",
+    "right": "v2_positive_finance_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_012_00",
+    "right": "v2_positive_finance_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.6595744680851063
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_012_01",
+    "right": "v2_positive_finance_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_013_00",
+    "right": "v2_positive_finance_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.851063829787234
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_013_01",
+    "right": "v2_positive_finance_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9795918367346939,
+        "trigram_jaccard": 0.88
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_014_00",
+    "right": "v2_positive_finance_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_014_01",
+    "right": "v2_positive_finance_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9263157894736842,
+        "trigram_jaccard": 0.7843137254901961
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967741935483871,
+        "trigram_jaccard": 0.8541666666666666
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_015_00",
+    "right": "v2_positive_finance_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_015_01",
+    "right": "v2_positive_finance_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_016_00",
+    "right": "v2_positive_finance_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.673469387755102
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_016_01",
+    "right": "v2_positive_finance_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_017_00",
+    "right": "v2_positive_finance_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_017_01",
+    "right": "v2_positive_finance_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_018_00",
+    "right": "v2_positive_finance_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_018_01",
+    "right": "v2_positive_finance_018_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9767441860465116,
+        "trigram_jaccard": 0.8636363636363636
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_019_00",
+    "right": "v2_positive_finance_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_019_01",
+    "right": "v2_positive_finance_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9375,
+        "trigram_jaccard": 0.803921568627451
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_020_00",
+    "right": "v2_positive_finance_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_finance_020_01",
+    "right": "v2_positive_finance_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_001_00",
+    "right": "v2_positive_mobile_money_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_001_01",
+    "right": "v2_positive_mobile_money_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_002_00",
+    "right": "v2_positive_mobile_money_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_002_01",
+    "right": "v2_positive_mobile_money_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_003_00",
+    "right": "v2_positive_mobile_money_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7142857142857143
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_003_01",
+    "right": "v2_positive_mobile_money_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_004_00",
+    "right": "v2_positive_mobile_money_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9807692307692307,
+        "trigram_jaccard": 0.8867924528301887
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_004_01",
+    "right": "v2_positive_mobile_money_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8461538461538461
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_005_00",
+    "right": "v2_positive_mobile_money_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9583333333333334,
+        "trigram_jaccard": 0.8367346938775511
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_005_01",
+    "right": "v2_positive_mobile_money_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_006_00",
+    "right": "v2_positive_mobile_money_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.7708333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_006_01",
+    "right": "v2_positive_mobile_money_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_007_00",
+    "right": "v2_positive_mobile_money_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.7446808510638298
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_007_01",
+    "right": "v2_positive_mobile_money_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_008_00",
+    "right": "v2_positive_mobile_money_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9795918367346939,
+        "trigram_jaccard": 0.88
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_008_01",
+    "right": "v2_positive_mobile_money_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9787234042553191,
+        "trigram_jaccard": 0.875
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_009_00",
+    "right": "v2_positive_mobile_money_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9574468085106383,
+        "trigram_jaccard": 0.8367346938775511
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_009_01",
+    "right": "v2_positive_mobile_money_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9213483146067416,
+        "trigram_jaccard": 0.8085106382978723
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8863636363636364
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_010_00",
+    "right": "v2_positive_mobile_money_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9166666666666666,
+        "trigram_jaccard": 0.7843137254901961
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9574468085106383,
+        "trigram_jaccard": 0.8541666666666666
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_010_01",
+    "right": "v2_positive_mobile_money_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_011_00",
+    "right": "v2_positive_mobile_money_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_011_01",
+    "right": "v2_positive_mobile_money_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_012_00",
+    "right": "v2_positive_mobile_money_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9318181818181818,
+        "trigram_jaccard": 0.7142857142857143
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_012_01",
+    "right": "v2_positive_mobile_money_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_013_00",
+    "right": "v2_positive_mobile_money_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9032258064516129,
+        "trigram_jaccard": 0.7450980392156863
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_013_01",
+    "right": "v2_positive_mobile_money_013_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_014_00",
+    "right": "v2_positive_mobile_money_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_014_01",
+    "right": "v2_positive_mobile_money_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_015_00",
+    "right": "v2_positive_mobile_money_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_015_01",
+    "right": "v2_positive_mobile_money_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_016_00",
+    "right": "v2_positive_mobile_money_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_016_01",
+    "right": "v2_positive_mobile_money_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_017_00",
+    "right": "v2_positive_mobile_money_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9245283018867925,
+        "trigram_jaccard": 0.7241379310344828
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_017_01",
+    "right": "v2_positive_mobile_money_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_018_00",
+    "right": "v2_positive_mobile_money_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.6938775510204082
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_018_01",
+    "right": "v2_positive_mobile_money_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_019_00",
+    "right": "v2_positive_mobile_money_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_019_01",
+    "right": "v2_positive_mobile_money_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_020_00",
+    "right": "v2_positive_mobile_money_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_mobile_money_020_01",
+    "right": "v2_positive_mobile_money_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_001_00",
+    "right": "v2_positive_notes_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.7916666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_001_01",
+    "right": "v2_positive_notes_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_002_00",
+    "right": "v2_positive_notes_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7777777777777778
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.8571428571428571
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_002_01",
+    "right": "v2_positive_notes_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.7906976744186046
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.875
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_003_00",
+    "right": "v2_positive_notes_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.68
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_003_01",
+    "right": "v2_positive_notes_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_004_00",
+    "right": "v2_positive_notes_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_004_01",
+    "right": "v2_positive_notes_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9767441860465116,
+        "trigram_jaccard": 0.8636363636363636
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_005_00",
+    "right": "v2_positive_notes_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_005_01",
+    "right": "v2_positive_notes_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_006_00",
+    "right": "v2_positive_notes_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.782608695652174
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8604651162790697
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_006_01",
+    "right": "v2_positive_notes_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7954545454545454
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8780487804878049
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_007_00",
+    "right": "v2_positive_notes_007_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_007_01",
+    "right": "v2_positive_notes_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.918918918918919,
+        "trigram_jaccard": 0.7073170731707317
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_008_00",
+    "right": "v2_positive_notes_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_008_01",
+    "right": "v2_positive_notes_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_009_00",
+    "right": "v2_positive_notes_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_009_01",
+    "right": "v2_positive_notes_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.7906976744186046
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.875
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_010_00",
+    "right": "v2_positive_notes_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8809523809523809
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_010_01",
+    "right": "v2_positive_notes_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_011_00",
+    "right": "v2_positive_notes_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_011_01",
+    "right": "v2_positive_notes_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_012_00",
+    "right": "v2_positive_notes_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.6888888888888889
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_012_01",
+    "right": "v2_positive_notes_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_013_00",
+    "right": "v2_positive_notes_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9565217391304348,
+        "trigram_jaccard": 0.8333333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_013_01",
+    "right": "v2_positive_notes_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_014_00",
+    "right": "v2_positive_notes_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_014_01",
+    "right": "v2_positive_notes_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.7674418604651163
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_015_00",
+    "right": "v2_positive_notes_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.782608695652174
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8604651162790697
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_015_01",
+    "right": "v2_positive_notes_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7954545454545454
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8780487804878049
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_016_00",
+    "right": "v2_positive_notes_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.6888888888888889
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_016_01",
+    "right": "v2_positive_notes_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_017_00",
+    "right": "v2_positive_notes_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9148936170212766,
+        "trigram_jaccard": 0.6981132075471698
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_017_01",
+    "right": "v2_positive_notes_017_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9010989010989011,
+        "trigram_jaccard": 0.6730769230769231
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_018_00",
+    "right": "v2_positive_notes_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9135802469135802,
+        "trigram_jaccard": 0.7111111111111111
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_018_01",
+    "right": "v2_positive_notes_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_019_00",
+    "right": "v2_positive_notes_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_019_01",
+    "right": "v2_positive_notes_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_020_00",
+    "right": "v2_positive_notes_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_notes_020_01",
+    "right": "v2_positive_notes_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_001_00",
+    "right": "v2_positive_ordinary_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_001_01",
+    "right": "v2_positive_ordinary_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9230769230769231,
+        "trigram_jaccard": 0.7755102040816326
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_002_00",
+    "right": "v2_positive_ordinary_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.7551020408163265
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_002_01",
+    "right": "v2_positive_ordinary_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9263157894736842,
+        "trigram_jaccard": 0.7843137254901961
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967741935483871,
+        "trigram_jaccard": 0.8541666666666666
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_003_00",
+    "right": "v2_positive_ordinary_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7083333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_003_01",
+    "right": "v2_positive_ordinary_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_004_00",
+    "right": "v2_positive_ordinary_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9787234042553191,
+        "trigram_jaccard": 0.875
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_004_01",
+    "right": "v2_positive_ordinary_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8461538461538461
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_005_00",
+    "right": "v2_positive_ordinary_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9069767441860465,
+        "trigram_jaccard": 0.7446808510638298
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_005_01",
+    "right": "v2_positive_ordinary_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.7916666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_006_00",
+    "right": "v2_positive_ordinary_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.7551020408163265
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_006_01",
+    "right": "v2_positive_ordinary_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9263157894736842,
+        "trigram_jaccard": 0.7843137254901961
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967741935483871,
+        "trigram_jaccard": 0.8541666666666666
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_007_00",
+    "right": "v2_positive_ordinary_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7142857142857143
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_007_01",
+    "right": "v2_positive_ordinary_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9148936170212766,
+        "trigram_jaccard": 0.7307692307692307
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_008_00",
+    "right": "v2_positive_ordinary_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9787234042553191,
+        "trigram_jaccard": 0.875
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_008_01",
+    "right": "v2_positive_ordinary_008_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.98,
+        "trigram_jaccard": 0.8823529411764706
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_009_00",
+    "right": "v2_positive_ordinary_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_009_01",
+    "right": "v2_positive_ordinary_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.78
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.851063829787234
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_010_00",
+    "right": "v2_positive_ordinary_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7333333333333333
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_010_01",
+    "right": "v2_positive_ordinary_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_011_00",
+    "right": "v2_positive_ordinary_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_011_01",
+    "right": "v2_positive_ordinary_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9285714285714286,
+        "trigram_jaccard": 0.7777777777777778
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_012_00",
+    "right": "v2_positive_ordinary_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.7083333333333334
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_012_01",
+    "right": "v2_positive_ordinary_012_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9010989010989011,
+        "trigram_jaccard": 0.6730769230769231
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_013_00",
+    "right": "v2_positive_ordinary_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.7450980392156863
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_013_01",
+    "right": "v2_positive_ordinary_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9292929292929293,
+        "trigram_jaccard": 0.7592592592592593
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_014_00",
+    "right": "v2_positive_ordinary_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8095238095238095
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_014_01",
+    "right": "v2_positive_ordinary_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_015_00",
+    "right": "v2_positive_ordinary_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_015_01",
+    "right": "v2_positive_ordinary_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_016_00",
+    "right": "v2_positive_ordinary_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_016_01",
+    "right": "v2_positive_ordinary_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.968421052631579,
+        "trigram_jaccard": 0.8571428571428571
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_017_00",
+    "right": "v2_positive_ordinary_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6923076923076923
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_017_01",
+    "right": "v2_positive_ordinary_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8636363636363636
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_018_00",
+    "right": "v2_positive_ordinary_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_018_01",
+    "right": "v2_positive_ordinary_018_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9010989010989011,
+        "trigram_jaccard": 0.7058823529411765
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9662921348314607,
+        "trigram_jaccard": 0.8478260869565217
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_019_00",
+    "right": "v2_positive_ordinary_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_019_01",
+    "right": "v2_positive_ordinary_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.78
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.851063829787234
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_020_00",
+    "right": "v2_positive_ordinary_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_ordinary_020_01",
+    "right": "v2_positive_ordinary_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9247311827956989,
+        "trigram_jaccard": 0.8163265306122449
+      },
+      "skeleton": {
+        "sequence_ratio": 0.967032967032967,
+        "trigram_jaccard": 0.8913043478260869
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_001_00",
+    "right": "v2_positive_professional_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9473684210526315,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_001_01",
+    "right": "v2_positive_professional_001_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7380952380952381
+      },
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_002_00",
+    "right": "v2_positive_professional_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_002_01",
+    "right": "v2_positive_professional_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_003_00",
+    "right": "v2_positive_professional_003_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9459459459459459,
+        "trigram_jaccard": 0.7948717948717948
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_003_01",
+    "right": "v2_positive_professional_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.96,
+        "trigram_jaccard": 0.8205128205128205
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_004_00",
+    "right": "v2_positive_professional_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_004_01",
+    "right": "v2_positive_professional_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_005_00",
+    "right": "v2_positive_professional_005_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_005_01",
+    "right": "v2_positive_professional_005_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_006_00",
+    "right": "v2_positive_professional_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9066666666666666,
+        "trigram_jaccard": 0.775
+      },
+      "skeleton": {
+        "sequence_ratio": 0.958904109589041,
+        "trigram_jaccard": 0.8648648648648649
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_006_01",
+    "right": "v2_positive_professional_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9210526315789473,
+        "trigram_jaccard": 0.8
+      },
+      "skeleton": {
+        "sequence_ratio": 0.972972972972973,
+        "trigram_jaccard": 0.8918918918918919
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_007_00",
+    "right": "v2_positive_professional_007_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_007_01",
+    "right": "v2_positive_professional_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.918918918918919,
+        "trigram_jaccard": 0.6666666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_008_00",
+    "right": "v2_positive_professional_008_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_008_01",
+    "right": "v2_positive_professional_008_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_009_00",
+    "right": "v2_positive_professional_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_009_01",
+    "right": "v2_positive_professional_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_010_00",
+    "right": "v2_positive_professional_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_010_01",
+    "right": "v2_positive_professional_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_011_00",
+    "right": "v2_positive_professional_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.925,
+        "trigram_jaccard": 0.7272727272727273
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_011_01",
+    "right": "v2_positive_professional_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_012_00",
+    "right": "v2_positive_professional_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.6956521739130435
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_012_01",
+    "right": "v2_positive_professional_012_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_013_00",
+    "right": "v2_positive_professional_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9655172413793104,
+        "trigram_jaccard": 0.8444444444444444
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_013_01",
+    "right": "v2_positive_professional_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9772727272727273,
+        "trigram_jaccard": 0.8666666666666667
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_014_00",
+    "right": "v2_positive_professional_014_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_014_01",
+    "right": "v2_positive_professional_014_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.7916666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_015_00",
+    "right": "v2_positive_professional_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9024390243902439,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 0.95,
+        "trigram_jaccard": 0.8536585365853658
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_015_01",
+    "right": "v2_positive_professional_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7954545454545454
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8780487804878049
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_016_00",
+    "right": "v2_positive_professional_016_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_016_01",
+    "right": "v2_positive_professional_016_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_017_00",
+    "right": "v2_positive_professional_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.6666666666666666
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_017_01",
+    "right": "v2_positive_professional_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.958904109589041,
+        "trigram_jaccard": 0.8157894736842105
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_018_00",
+    "right": "v2_positive_professional_018_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_018_01",
+    "right": "v2_positive_professional_018_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_019_00",
+    "right": "v2_positive_professional_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_019_01",
+    "right": "v2_positive_professional_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_020_00",
+    "right": "v2_positive_professional_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_professional_020_01",
+    "right": "v2_positive_professional_020_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_001_00",
+    "right": "v2_positive_support_001_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.723404255319149
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_001_01",
+    "right": "v2_positive_support_001_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_002_00",
+    "right": "v2_positive_support_002_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.75
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_002_01",
+    "right": "v2_positive_support_002_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9156626506024096,
+        "trigram_jaccard": 0.7555555555555555
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_003_00",
+    "right": "v2_positive_support_003_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9090909090909091,
+        "trigram_jaccard": 0.7142857142857143
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_003_01",
+    "right": "v2_positive_support_003_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9620253164556962,
+        "trigram_jaccard": 0.8292682926829268
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_004_00",
+    "right": "v2_positive_support_004_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9787234042553191,
+        "trigram_jaccard": 0.875
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_004_01",
+    "right": "v2_positive_support_004_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_005_00",
+    "right": "v2_positive_support_005_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9523809523809523,
+        "trigram_jaccard": 0.8181818181818182
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_005_01",
+    "right": "v2_positive_support_005_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_006_00",
+    "right": "v2_positive_support_006_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_006_01",
+    "right": "v2_positive_support_006_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_007_00",
+    "right": "v2_positive_support_007_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9574468085106383,
+        "trigram_jaccard": 0.8367346938775511
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_007_01",
+    "right": "v2_positive_support_007_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9347826086956522,
+        "trigram_jaccard": 0.7959183673469388
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_008_00",
+    "right": "v2_positive_support_008_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9111111111111111,
+        "trigram_jaccard": 0.72
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_008_01",
+    "right": "v2_positive_support_008_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.9629629629629629,
+        "trigram_jaccard": 0.8333333333333334
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_009_00",
+    "right": "v2_positive_support_009_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9787234042553191,
+        "trigram_jaccard": 0.875
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_009_01",
+    "right": "v2_positive_support_009_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9777777777777777,
+        "trigram_jaccard": 0.8695652173913043
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_010_00",
+    "right": "v2_positive_support_010_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9195402298850575,
+        "trigram_jaccard": 0.7659574468085106
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9647058823529412,
+        "trigram_jaccard": 0.8409090909090909
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_010_01",
+    "right": "v2_positive_support_010_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 0.975,
+        "trigram_jaccard": 0.8536585365853658
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_011_00",
+    "right": "v2_positive_support_011_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_011_01",
+    "right": "v2_positive_support_011_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9487179487179487,
+        "trigram_jaccard": 0.8048780487804879
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_012_00",
+    "right": "v2_positive_support_012_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_012_01",
+    "right": "v2_positive_support_012_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9176470588235294,
+        "trigram_jaccard": 0.7608695652173914
+      },
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_013_00",
+    "right": "v2_positive_support_013_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.975609756097561,
+        "trigram_jaccard": 0.8571428571428571
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_013_01",
+    "right": "v2_positive_support_013_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.926829268292683,
+        "trigram_jaccard": 0.7727272727272727
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_014_00",
+    "right": "v2_positive_support_014_04",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_014_01",
+    "right": "v2_positive_support_014_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_015_00",
+    "right": "v2_positive_support_015_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_015_01",
+    "right": "v2_positive_support_015_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_016_00",
+    "right": "v2_positive_support_016_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9545454545454546,
+        "trigram_jaccard": 0.8260869565217391
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_016_01",
+    "right": "v2_positive_support_016_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9302325581395349,
+        "trigram_jaccard": 0.782608695652174
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_017_00",
+    "right": "v2_positive_support_017_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9333333333333333,
+        "trigram_jaccard": 0.72
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_017_01",
+    "right": "v2_positive_support_017_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_018_00",
+    "right": "v2_positive_support_018_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9555555555555556,
+        "trigram_jaccard": 0.8297872340425532
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_018_01",
+    "right": "v2_positive_support_018_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9534883720930233,
+        "trigram_jaccard": 0.8222222222222222
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_019_00",
+    "right": "v2_positive_support_019_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9047619047619048,
+        "trigram_jaccard": 0.7391304347826086
+      },
+      "skeleton": {
+        "sequence_ratio": 0.9512195121951219,
+        "trigram_jaccard": 0.813953488372093
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_019_01",
+    "right": "v2_positive_support_019_05",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9113924050632911,
+        "trigram_jaccard": 0.7441860465116279
+      },
+      "skeleton": {
+        "sequence_ratio": 0.961038961038961,
+        "trigram_jaccard": 0.825
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_020_00",
+    "right": "v2_positive_support_020_04",
+    "evidence": {
+      "text": {
+        "sequence_ratio": 0.9130434782608695,
+        "trigram_jaccard": 0.6923076923076923
+      },
+      "skeleton": {
+        "sequence_ratio": 1.0,
+        "trigram_jaccard": 1.0
+      }
+    }
+  },
+  {
+    "left": "v2_positive_support_020_01",
+    "right": "v2_positive_support_020_05",
+    "evidence": {
+      "skeleton": {
+        "sequence_ratio": 0.963855421686747,
+        "trigram_jaccard": 0.8372093023255814
+      }
+    }
+  }
+]

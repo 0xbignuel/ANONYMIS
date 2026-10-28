@@ -1,0 +1,301 @@
+[
+  {
+    "key": "distilcamembert",
+    "repo": "cmarkea/distilcamembert-base-ner",
+    "revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+    "license": "mit",
+    "language_scope": "français",
+    "family": "CamemBERT distillé",
+    "training": "WikiNER français",
+    "mapping": {
+      "PER": "PERSONNE",
+      "ORG": "ORGANISATION",
+      "LOC": "LIEU",
+      "MISC": "AUTRE"
+    },
+    "reason": "Référence actuelle, légère, quatre labels cibles.",
+    "retrieved_at": "2026-09-24T23:14:34.074362+00:00",
+    "source": "https://huggingface.co/cmarkea/distilcamembert-base-ner/tree/e539d952f70088b450c300c28ba455da87f2dc4b",
+    "snapshot": "C:\\Users\\ahiab\\.cache\\huggingface\\hub\\models--cmarkea--distilcamembert-base-ner\\snapshots\\e539d952f70088b450c300c28ba455da87f2dc4b",
+    "weight_bytes": 270048404,
+    "files_sha256": {
+      "config.json": "103f36a11079994f128a20c46cb388912dc9d481fded4ce12fbfe2d9f63d2662",
+      "model.safetensors": "3e05cfc8538eda6bf0aa6932533c0533cbf063ddc245705ccb421ebb9a8da97c",
+      "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+      "tokenizer_config.json": "85528b0a8dec00f735876ea46a9502e84d890b2e214ee31e118c278d15f0422f"
+    },
+    "config": {
+      "_name_or_path": "cmarkea/distilcamembert-base-ner",
+      "architectures": [
+        "CamembertForTokenClassification"
+      ],
+      "attention_probs_dropout_prob": 0.1,
+      "bos_token_id": 0,
+      "classifier_dropout": null,
+      "eos_token_id": 2,
+      "gradient_checkpointing": false,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.1,
+      "hidden_size": 768,
+      "id2label": {
+        "0": "O",
+        "1": "I-LOC",
+        "2": "I-PER",
+        "3": "I-MISC",
+        "4": "I-ORG"
+      },
+      "initializer_range": 0.02,
+      "intermediate_size": 3072,
+      "label2id": {
+        "0": 0,
+        "I-LOC": 1,
+        "I-PER": 2,
+        "I-MISC": 3,
+        "I-ORG": 4
+      },
+      "layer_norm_eps": 1e-05,
+      "max_position_embeddings": 514,
+      "model_type": "camembert",
+      "num_attention_heads": 12,
+      "num_hidden_layers": 6,
+      "pad_token_id": 1,
+      "position_embedding_type": "absolute",
+      "torch_dtype": "float32",
+      "transformers_version": "4.14.1",
+      "type_vocab_size": 1,
+      "use_cache": true,
+      "vocab_size": 32005
+    },
+    "declared_license": "mit"
+  },
+  {
+    "key": "camembert",
+    "repo": "Jean-Baptiste/camembert-ner",
+    "revision": "ef35fe7767c1dad71f5c853838cdd80d0b3441ed",
+    "license": "mit",
+    "language_scope": "français",
+    "family": "CamemBERT base",
+    "training": "WikiNER français",
+    "mapping": {
+      "PER": "PERSONNE",
+      "ORG": "ORGANISATION",
+      "LOC": "LIEU",
+      "MISC": "AUTRE"
+    },
+    "reason": "Comparaison française avec une architecture non distillée et le même inventaire de labels.",
+    "retrieved_at": "2026-09-24T23:15:55.024165+00:00",
+    "source": "https://huggingface.co/Jean-Baptiste/camembert-ner/tree/ef35fe7767c1dad71f5c853838cdd80d0b3441ed",
+    "snapshot": "C:\\Users\\ahiab\\OneDrive\\Bureau\\IA\\anonymis\\.cache\\ner_model_benchmark_v1\\models--Jean-Baptiste--camembert-ner\\snapshots\\ef35fe7767c1dad71f5c853838cdd80d0b3441ed",
+    "weight_bytes": 440168896,
+    "files_sha256": {
+      "README.md": "9a8534bb36c563edd94646c7c55a735d6656bf3d1f30ea13e8758e0028a5dc7b",
+      "config.json": "17ec2dd3a642bfc839f3f94bd5ba2e996700aa69b06b3937b0e80b458b962207",
+      "model.safetensors": "decc811bc764b0e94f1adc16b37a127300201eb8b5e4b733a89185d68b9d81c9",
+      "sentencepiece.bpe.model": "988bc5a00281c6d210a5d34bd143d0363741a432fefe741bf71e61b1869d4314",
+      "special_tokens_map.json": "645708b160268d79dbc31bc05bc93f77fda8dfd45dc806b5c3a86e17cfcc5a7a",
+      "tokenizer_config.json": "a47e711439fb76c78b60929e8baa3a487a36b476c01886934d5dd2ec5d0c8f8f",
+      "vocab.txt": "fe776a3f25b8ef97e838d8a264dfb6fb0c1355d92dfa71b66ceeff18b3e268f5"
+    },
+    "config": {
+      "_name_or_path": "camembert-base",
+      "architectures": [
+        "CamembertForTokenClassification"
+      ],
+      "attention_probs_dropout_prob": 0.1,
+      "bos_token_id": 5,
+      "eos_token_id": 6,
+      "gradient_checkpointing": false,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.1,
+      "hidden_size": 768,
+      "id2label": {
+        "0": "O",
+        "1": "I-LOC",
+        "2": "I-PER",
+        "3": "I-MISC",
+        "4": "I-ORG"
+      },
+      "initializer_range": 0.02,
+      "intermediate_size": 3072,
+      "label2id": {
+        "I-LOC": 1,
+        "I-MISC": 3,
+        "O": 0,
+        "I-ORG": 4,
+        "I-PER": 2
+      },
+      "layer_norm_eps": 1e-05,
+      "max_position_embeddings": 514,
+      "model_type": "camembert",
+      "num_attention_heads": 12,
+      "num_hidden_layers": 12,
+      "output_past": true,
+      "pad_token_id": 1,
+      "position_embedding_type": "absolute",
+      "transformers_version": "4.3.2",
+      "type_vocab_size": 1,
+      "use_cache": true,
+      "vocab_size": 32005
+    },
+    "declared_license": "mit"
+  },
+  {
+    "key": "mbert",
+    "repo": "Davlan/bert-base-multilingual-cased-ner-hrl",
+    "revision": "e756de7f7b8f64fea0c3d7c3872f1322fab747b1",
+    "license": "afl-3.0",
+    "language_scope": "10 langues dont français",
+    "family": "BERT multilingue cased",
+    "training": "Agrégation NER de 10 langues ; partie française Europeana Newspapers",
+    "mapping": {
+      "PER": "PERSONNE",
+      "ORG": "ORGANISATION",
+      "LOC": "LIEU"
+    },
+    "reason": "Architecture multilingue WordPiece, labels BIO ; AUTRE non pris en charge.",
+    "retrieved_at": "2026-09-24T23:18:01.434324+00:00",
+    "source": "https://huggingface.co/Davlan/bert-base-multilingual-cased-ner-hrl/tree/e756de7f7b8f64fea0c3d7c3872f1322fab747b1",
+    "snapshot": "C:\\Users\\ahiab\\OneDrive\\Bureau\\IA\\anonymis\\.cache\\ner_model_benchmark_v1\\models--Davlan--bert-base-multilingual-cased-ner-hrl\\snapshots\\e756de7f7b8f64fea0c3d7c3872f1322fab747b1",
+    "weight_bytes": 709106620,
+    "files_sha256": {
+      "README.md": "b66541651cbd58862affa9bf5ad70ee2dde8a1a1a736d24332f7556a065ed9e3",
+      "config.json": "ef78f60dc875b5e0f753fa3e2af22149fd2507c7b189d48a72b467e343e6ce07",
+      "model.safetensors": "5cff81bec8c8efca8549b3d843f9b94a404e2a747c71c7343261dcfe9b2ba86c",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer_config.json": "91ac1b72b75113bf4d6ea69cf70932484fc4bc28394a6be4069f10f123293398",
+      "vocab.txt": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c"
+    },
+    "config": {
+      "_name_or_path": "bert-base-multilingual-cased",
+      "architectures": [
+        "BertForTokenClassification"
+      ],
+      "attention_probs_dropout_prob": 0.1,
+      "directionality": "bidi",
+      "gradient_checkpointing": false,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.1,
+      "hidden_size": 768,
+      "id2label": {
+        "0": "O",
+        "1": "B-DATE",
+        "2": "I-DATE",
+        "3": "B-PER",
+        "4": "I-PER",
+        "5": "B-ORG",
+        "6": "I-ORG",
+        "7": "B-LOC",
+        "8": "I-LOC"
+      },
+      "initializer_range": 0.02,
+      "intermediate_size": 3072,
+      "label2id": {
+        "B-DATE": 1,
+        "B-LOC": 7,
+        "B-ORG": 5,
+        "B-PER": 3,
+        "I-DATE": 2,
+        "I-LOC": 8,
+        "I-ORG": 6,
+        "I-PER": 4,
+        "O": 0
+      },
+      "layer_norm_eps": 1e-12,
+      "max_position_embeddings": 512,
+      "model_type": "bert",
+      "num_attention_heads": 12,
+      "num_hidden_layers": 12,
+      "pad_token_id": 0,
+      "pooler_fc_size": 768,
+      "pooler_num_attention_heads": 12,
+      "pooler_num_fc_layers": 3,
+      "pooler_size_per_head": 128,
+      "pooler_type": "first_token_transform",
+      "position_embedding_type": "absolute",
+      "type_vocab_size": 2,
+      "vocab_size": 119547
+    },
+    "declared_license": "afl-3.0",
+    "excluded_native_labels": [
+      "DATE"
+    ]
+  },
+  {
+    "key": "xlmr",
+    "repo": "Davlan/xlm-roberta-base-ner-hrl",
+    "revision": "253f557bd8249b8515114cfd7f71974fe5fa4d2f",
+    "license": "afl-3.0",
+    "language_scope": "10 langues dont français",
+    "family": "XLM-RoBERTa base",
+    "training": "Agrégation NER de 10 langues ; partie française Europeana Newspapers",
+    "mapping": {
+      "PER": "PERSONNE",
+      "ORG": "ORGANISATION",
+      "LOC": "LIEU"
+    },
+    "reason": "Seconde architecture multilingue, SentencePiece et labels BIO ; AUTRE non pris en charge.",
+    "retrieved_at": "2026-09-24T23:21:19.479302+00:00",
+    "source": "https://huggingface.co/Davlan/xlm-roberta-base-ner-hrl/tree/253f557bd8249b8515114cfd7f71974fe5fa4d2f",
+    "snapshot": "C:\\Users\\ahiab\\OneDrive\\Bureau\\IA\\anonymis\\.cache\\ner_model_benchmark_v1\\models--Davlan--xlm-roberta-base-ner-hrl\\snapshots\\253f557bd8249b8515114cfd7f71974fe5fa4d2f",
+    "weight_bytes": 1109868164,
+    "files_sha256": {
+      "README.md": "ded5d21f50ad65d500946602b18a0007b431971056f5542bdb7be6e6d3d03bf4",
+      "config.json": "b39f5cdaa31793288077859feb3d4e742b2d5a1226fe3374e97fc0220c02222f",
+      "model.safetensors": "49530ba99295b5992caafa1f361a658206094d26c74bbe5248cd64a0c4270061",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "7638f5bbbe86ef6d604ef28ad3647dc690d6d117c81c0d63e885416be8da1150",
+      "tokenizer_config.json": "25784ba43a0c3aa2afaa08cd4e89795117a2c82e56f4fff50fb0b8dcff27b29f"
+    },
+    "config": {
+      "_name_or_path": "xlm-roberta-base",
+      "architectures": [
+        "XLMRobertaForTokenClassification"
+      ],
+      "attention_probs_dropout_prob": 0.1,
+      "bos_token_id": 0,
+      "eos_token_id": 2,
+      "gradient_checkpointing": false,
+      "hidden_act": "gelu",
+      "hidden_dropout_prob": 0.1,
+      "hidden_size": 768,
+      "id2label": {
+        "0": "O",
+        "1": "B-DATE",
+        "2": "I-DATE",
+        "3": "B-PER",
+        "4": "I-PER",
+        "5": "B-ORG",
+        "6": "I-ORG",
+        "7": "B-LOC",
+        "8": "I-LOC"
+      },
+      "initializer_range": 0.02,
+      "intermediate_size": 3072,
+      "label2id": {
+        "B-DATE": 1,
+        "B-LOC": 7,
+        "B-ORG": 5,
+        "B-PER": 3,
+        "I-DATE": 2,
+        "I-LOC": 8,
+        "I-ORG": 6,
+        "I-PER": 4,
+        "O": 0
+      },
+      "layer_norm_eps": 1e-05,
+      "max_position_embeddings": 514,
+      "model_type": "xlm-roberta",
+      "num_attention_heads": 12,
+      "num_hidden_layers": 12,
+      "output_past": true,
+      "pad_token_id": 1,
+      "position_embedding_type": "absolute",
+      "type_vocab_size": 1,
+      "vocab_size": 250002
+    },
+    "declared_license": "afl-3.0",
+    "excluded_native_labels": [
+      "DATE"
+    ]
+  }
+]

@@ -1,0 +1,2693 @@
+{
+  "reviewer": "Même assistant auteur et relecteur ; pas de double annotation indépendante.",
+  "coverage_pass": true,
+  "coverage_strata": [
+    {
+      "split": "test_internal",
+      "category": "administrative",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "administrative",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "conversation",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "conversation",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "cultural",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "cultural",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "development",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "development",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "test_internal",
+      "category": "documentation",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "test_internal",
+      "category": "documentation",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "finance",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "finance",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "mobile_money",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "mobile_money",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "notes",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "notes",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "ordinary",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "ordinary",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "professional",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "professional",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "support",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "test_internal",
+      "category": "support",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "administrative",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "administrative",
+      "positive": true,
+      "count": 6
+    },
+    {
+      "split": "train",
+      "category": "ai_prompt",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "ai_prompt",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "conversation",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "conversation",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "cultural",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "cultural",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "development",
+      "positive": false,
+      "count": 4
+    },
+    {
+      "split": "train",
+      "category": "development",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "documentation",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "documentation",
+      "positive": true,
+      "count": 4
+    },
+    {
+      "split": "train",
+      "category": "finance",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "finance",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "mobile_money",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "mobile_money",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "notes",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "notes",
+      "positive": true,
+      "count": 4
+    },
+    {
+      "split": "train",
+      "category": "ordinary",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "train",
+      "category": "ordinary",
+      "positive": true,
+      "count": 4
+    },
+    {
+      "split": "train",
+      "category": "professional",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "professional",
+      "positive": true,
+      "count": 5
+    },
+    {
+      "split": "train",
+      "category": "support",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "train",
+      "category": "support",
+      "positive": true,
+      "count": 5
+    },
+    {
+      "split": "validation",
+      "category": "administrative",
+      "positive": false,
+      "count": 3
+    },
+    {
+      "split": "validation",
+      "category": "administrative",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "validation",
+      "category": "ai_prompt",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "ai_prompt",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "conversation",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "conversation",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "cultural",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "cultural",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "development",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "development",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "validation",
+      "category": "documentation",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "documentation",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "finance",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "finance",
+      "positive": true,
+      "count": 3
+    },
+    {
+      "split": "validation",
+      "category": "mobile_money",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "mobile_money",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "notes",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "notes",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "ordinary",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "ordinary",
+      "positive": true,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "professional",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "professional",
+      "positive": true,
+      "count": 4
+    },
+    {
+      "split": "validation",
+      "category": "support",
+      "positive": false,
+      "count": 2
+    },
+    {
+      "split": "validation",
+      "category": "support",
+      "positive": true,
+      "count": 2
+    }
+  ],
+  "blocking_findings": [
+    {
+      "code": "Y_CONSONANT_ELISION",
+      "sample_ids": [
+        "v2_positive_finance_014_00",
+        "v2_positive_professional_014_02"
+      ]
+    },
+    {
+      "code": "AUTRE_QUOTE_SHORTCUT",
+      "sample_ids": [
+        "v2_positive_development_004_03",
+        "v2_positive_development_004_04",
+        "v2_positive_professional_004_03",
+        "v2_positive_professional_004_05",
+        "v2_positive_administrative_008_03",
+        "v2_positive_administrative_013_02",
+        "v2_positive_ai_prompt_004_02",
+        "v2_positive_cultural_020_03",
+        "v2_positive_development_013_00",
+        "v2_positive_documentation_013_05",
+        "v2_positive_documentation_017_02",
+        "v2_positive_mobile_money_013_01",
+        "v2_positive_notes_004_00",
+        "v2_positive_support_018_04",
+        "v2_positive_administrative_004_00",
+        "v2_positive_administrative_004_04",
+        "v2_positive_cultural_004_03",
+        "v2_positive_cultural_004_05",
+        "v2_positive_mobile_money_008_03",
+        "v2_positive_ordinary_017_02",
+        "v2_positive_ordinary_017_05"
+      ]
+    }
+  ],
+  "shortcut_blockers": [
+    "AUTRE_QUOTE_SHORTCUT"
+  ],
+  "summary": [
+    "Revue effective en quatre lots de 45 textes : 180 lectures avec texte complet et spans, couvrant chaque catégorie × split × signe et les labels × contextes dans chaque split. Aucune seconde personne indépendante disponible.",
+    "BLOCAGE LINGUISTIQUE RÉSIDUEL : deux items de la revue contiennent « d’Yasmina » au lieu de « de Yasmina ». L’inférence par première lettre assimile à tort tous les Y à une voyelle. Le diagnostic complémentaire retrouve 22 occurrences avec Yasmina, Yaovi, Yawa ou Yérim. Le contrôle initial de+voyelle ne détecte pas cette sur-élision. Aucune correction après gel.",
+    "BLOCAGE SHORTCUT POSITIF : 294/294 mentions AUTRE sont exactement les contenus des 294 segments entre guillemets ; 0 segment cité reste O. Les guillemets deviennent un prédicteur parfait dans ce corpus, sans contre-exemples de citations ordinaires ou de commandes entre guillemets. Cette conclusion porte sur un artefact de construction observable, pas sur un modèle entraîné.",
+    "Les anciens raccords de Ibrahim / de Institut / au nom de Association sont traités explicitement. Les spans des 180 items sont cohérents avec l’ontologie, y compris dans les phrases grammaticalement défectueuses ; aucune omission repérée dans cet échantillon seulement.",
+    "Plusieurs suites partagées changent brusquement de sujet ou répètent la première phrase. Ces réserves sont consignées par ID. La diversité lexicale des négatifs progresse, mais la composition répétitive et certaines notices aux titres littéraires restent peu naturelles.",
+    "Les pays indiquent un contexte éditorial, souvent non explicité dans le texte. Les noms et lieux effectivement cités concordent avec les annotations ; aucune origine réelle n’est attribuée aux personnes. Le statut phonétique du H dans Habib reste à expliciter, sans le compter ici comme erreur certaine."
+  ],
+  "shortcut_observations": [
+    "Le raccourci CODE → scénario négatif de v1 est remplacé par des marqueurs dans les deux signes ; il faut lire leurs taux mesurés, pas conclure que tout shortcut a disparu.",
+    "BLOCAGE SHORTCUT POSITIF : 294/294 mentions AUTRE sont exactement les contenus des 294 segments entre guillemets ; 0 segment cité reste O. Les guillemets deviennent un prédicteur parfait dans ce corpus, sans contre-exemples de citations ordinaires ou de commandes entre guillemets. Cette conclusion porte sur un artefact de construction observable, pas sur un modèle entraîné.",
+    "Les 48 suites sont partagées entre les trois splits et entre les signes : chacune appartient à plusieurs bases, sans constituer à elle seule une paraphrase complète. Cette réutilisation est autorisée et exposée par le protocole, mais limite fortement l’indépendance éditoriale. Détail par suite dans processed/review_diagnostics.json.",
+    "Les 8 têtes d’organisations et les titres composés restreignent les formes apprises. Les mots comme « lecture » liés à AUTRE sont des associations naturelles ; leur suppression systématique ne serait pas justifiée. Le problème bloquant est ici l’équivalence parfaite guillemets/AUTRE, imposée par toutes les bases positives correspondantes.",
+    "Les motifs je m’appelle et travaille chez ne sont pas employés. Les probabilités des motifs par chaque label, et non seulement par signe, figurent dans processed/review_diagnostics.json. Ce diagnostic complémentaire est post-gel et descriptif : aucun seuil du protocole n’a été modifié."
+  ],
+  "items": [
+    {
+      "id": "v2_negative_administrative_011_02",
+      "split": "test_internal",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Redondance copie/original entre les deux phrases ; compréhensible, aucun nom propre omis."
+    },
+    {
+      "id": "v2_negative_administrative_012_00",
+      "split": "test_internal",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_009_00",
+      "split": "test_internal",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_009_05",
+      "split": "test_internal",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_016_05",
+      "split": "test_internal",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_011_00",
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_011_03",
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_ai_prompt_002_01",
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_ai_prompt_005_05",
+      "split": "test_internal",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_005_01",
+      "split": "test_internal",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_005_02",
+      "split": "test_internal",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_006_05",
+      "split": "test_internal",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_012_04",
+      "split": "test_internal",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_cultural_003_02",
+      "split": "test_internal",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_cultural_003_03",
+      "split": "test_internal",
+      "category": "cultural",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Transition peu motivée du catalogue à la prochaine rencontre ; annotation O correcte."
+    },
+    {
+      "id": "v2_positive_cultural_007_00",
+      "split": "test_internal",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_cultural_014_03",
+      "split": "test_internal",
+      "category": "cultural",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_001_03",
+      "split": "test_internal",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_010_00",
+      "split": "test_internal",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_004_03",
+      "split": "test_internal",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_development_004_04",
+      "split": "test_internal",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_development_012_01",
+      "split": "test_internal",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_004_03",
+      "split": "test_internal",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_011_00",
+      "split": "test_internal",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_011_01",
+      "split": "test_internal",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_005_00",
+      "split": "test_internal",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_010_04",
+      "split": "test_internal",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_007_00",
+      "split": "test_internal",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_008_03",
+      "split": "test_internal",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_019_02",
+      "split": "test_internal",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_019_04",
+      "split": "test_internal",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_mobile_money_004_00",
+      "split": "test_internal",
+      "category": "mobile_money",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_mobile_money_010_00",
+      "split": "test_internal",
+      "category": "mobile_money",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Le reçu pâle et la consigne de nouvelle tentative sont faiblement reliés ; suite générique."
+    },
+    {
+      "id": "v2_positive_mobile_money_002_05",
+      "split": "test_internal",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_mobile_money_018_04",
+      "split": "test_internal",
+      "category": "mobile_money",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_notes_005_00",
+      "split": "test_internal",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_notes_005_01",
+      "split": "test_internal",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_006_04",
+      "split": "test_internal",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_007_02",
+      "split": "test_internal",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ordinary_011_01",
+      "split": "test_internal",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Passage abrupt de la porte à la chaleur ; les deux phrases restent ordinaires et sans entité."
+    },
+    {
+      "id": "v2_negative_ordinary_011_02",
+      "split": "test_internal",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "La conclusion sur la préparation ne découle pas clairement du tapis sous la porte."
+    },
+    {
+      "id": "v2_positive_ordinary_001_01",
+      "split": "test_internal",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "H initial de Habib : statut phonétique non déclaré par le lexique ; à revoir explicitement, sans compter ce cas comme erreur certaine."
+    },
+    {
+      "id": "v2_positive_ordinary_009_02",
+      "split": "test_internal",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_professional_010_00",
+      "split": "test_internal",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_professional_010_02",
+      "split": "test_internal",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_004_03",
+      "split": "test_internal",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Titre identifié, guillemets hors span ; changement de sujet vers le délai, suite peu spécifique. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_professional_004_05",
+      "split": "test_internal",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_negative_support_008_03",
+      "split": "test_internal",
+      "category": "support",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_support_009_01",
+      "split": "test_internal",
+      "category": "support",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_015_04",
+      "split": "test_internal",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_016_00",
+      "split": "test_internal",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_003_02",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_007_02",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_010_01",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_002_02",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_003_00",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_008_03",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_administrative_013_02",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Titre très littéraire pour une notice administrative ; contexte éditorial peu plausible, frontières néanmoins correctes. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_administrative_020_04",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "« L’accusé » est une ellipse ambiguë pour accusé de réception ; préférer le terme complet dans une future version."
+    },
+    {
+      "id": "v2_positive_administrative_020_05",
+      "split": "train",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Même ellipse « L’accusé » ; de l’Association et frontières corrects."
+    },
+    {
+      "id": "v2_negative_ai_prompt_003_02",
+      "split": "train",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_007_00",
+      "split": "train",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_009_01",
+      "split": "train",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Répétition de la demande de poser des questions, mais prompt plausible et annotation O correcte."
+    },
+    {
+      "id": "v2_positive_ai_prompt_004_02",
+      "split": "train",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_ai_prompt_018_00",
+      "split": "train",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_002_02",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_006_01",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_012_00",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Fermer une fenêtre puis proposer une discussion après repas : raccord artificiel de deux intentions indépendantes."
+    },
+    {
+      "id": "v2_positive_conversation_002_04",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_003_03",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_014_05",
+      "split": "train",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_cultural_005_00",
+      "split": "train",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "La lecture HTTP et la discussion publique sont juxtaposées sans lien explicité."
+    },
+    {
+      "id": "v2_negative_cultural_011_00",
+      "split": "train",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Réparation de livres puis discussion publique : continuité faible due à la suite partagée."
+    },
+    {
+      "id": "v2_positive_cultural_009_04",
+      "split": "train",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_cultural_015_02",
+      "split": "train",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Aménagement de salle puis règle de prêt : changement de sujet, sans erreur de span."
+    },
+    {
+      "id": "v2_positive_cultural_020_03",
+      "split": "train",
+      "category": "cultural",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_negative_development_004_00",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_011_01",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_012_00",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_012_03",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_009_02",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_013_00",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_development_014_02",
+      "split": "train",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_009_00",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_009_01",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_003_01",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_013_05",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Titre d’ouvrage puis position des options de fenêtre : suite peu raccordée au sujet. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_documentation_017_02",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_documentation_020_05",
+      "split": "train",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_001_01",
+      "split": "train",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_009_01",
+      "split": "train",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_011_01",
+      "split": "train",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_014_00",
+      "split": "train",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "BLOCKER",
+      "annotation": "PASS",
+      "note": "Élision erronée : « d’Yasmina Dago » ; Yasmina commence ici par la consonne /j/. Attendu « de Yasmina Dago ». Span exact malgré la mauvaise phrase."
+    },
+    {
+      "id": "v2_negative_mobile_money_001_01",
+      "split": "train",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_mobile_money_006_03",
+      "split": "train",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_mobile_money_005_04",
+      "split": "train",
+      "category": "mobile_money",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_mobile_money_013_01",
+      "split": "train",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_mobile_money_015_01",
+      "split": "train",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_notes_004_03",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Requête SQL puis météo du trajet : juxtaposition acceptable dans des notes, peu naturelle comme exemple continu."
+    },
+    {
+      "id": "v2_negative_notes_011_00",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_notes_011_01",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_004_00",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_notes_005_04",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_009_00",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_018_03",
+      "split": "train",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ordinary_002_02",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ordinary_004_00",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "HTTP puis rangement des chaises : changement de sujet sans transition ; suffixe générique."
+    },
+    {
+      "id": "v2_negative_ordinary_004_03",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Détails HTTP puis sonnette : continuité faible, annotation O néanmoins cohérente."
+    },
+    {
+      "id": "v2_positive_ordinary_003_00",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_ordinary_007_03",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "PERSONNE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Deux arrivées évoquées sans lien précis ; nom composé et lieu correctement délimités."
+    },
+    {
+      "id": "v2_positive_ordinary_011_01",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_ordinary_016_01",
+      "split": "train",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_professional_002_03",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_professional_007_03",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_005_05",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION",
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_009_01",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_012_03",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_014_02",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "BLOCKER",
+      "annotation": "PASS",
+      "note": "Élision erronée : « d’Yasmina Sarr » au lieu de « de Yasmina Sarr ». Les offsets et le label restent corrects."
+    },
+    {
+      "id": "v2_positive_professional_018_02",
+      "split": "train",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_support_005_00",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_support_011_02",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_007_04",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_013_00",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_018_04",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_support_019_01",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_019_05",
+      "split": "train",
+      "category": "support",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_008_00",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_008_01",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_administrative_008_03",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_administrative_004_00",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_administrative_004_04",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_administrative_014_01",
+      "split": "validation",
+      "category": "administrative",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_005_02",
+      "split": "validation",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ai_prompt_005_03",
+      "split": "validation",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "La demande de choisir une option est peu adaptée à une simple explication de JWT ; aucun nom propre."
+    },
+    {
+      "id": "v2_positive_ai_prompt_006_04",
+      "split": "validation",
+      "category": "ai_prompt",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_ai_prompt_020_05",
+      "split": "validation",
+      "category": "ai_prompt",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_conversation_011_01",
+      "split": "validation",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Assiettes puis batterie : raccord faible, mais échange informel possible ; O correct."
+    },
+    {
+      "id": "v2_negative_conversation_011_03",
+      "split": "validation",
+      "category": "conversation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_007_00",
+      "split": "validation",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_conversation_016_04",
+      "split": "validation",
+      "category": "conversation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_cultural_001_02",
+      "split": "validation",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Notice audio puis règles de prêt : continuité insuffisamment explicitée."
+    },
+    {
+      "id": "v2_negative_cultural_002_02",
+      "split": "validation",
+      "category": "cultural",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Affiche et programme puis règles de prêt : suffixe générique peu motivé."
+    },
+    {
+      "id": "v2_positive_cultural_004_03",
+      "split": "validation",
+      "category": "cultural",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_cultural_004_05",
+      "split": "validation",
+      "category": "cultural",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_negative_development_008_01",
+      "split": "validation",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_development_008_02",
+      "split": "validation",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_018_02",
+      "split": "validation",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_018_05",
+      "split": "validation",
+      "category": "development",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_development_019_04",
+      "split": "validation",
+      "category": "development",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_003_00",
+      "split": "validation",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_documentation_003_03",
+      "split": "validation",
+      "category": "documentation",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_009_02",
+      "split": "validation",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_documentation_018_04",
+      "split": "validation",
+      "category": "documentation",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_002_00",
+      "split": "validation",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_finance_010_03",
+      "split": "validation",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_006_02",
+      "split": "validation",
+      "category": "finance",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_009_01",
+      "split": "validation",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_finance_020_05",
+      "split": "validation",
+      "category": "finance",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_mobile_money_012_00",
+      "split": "validation",
+      "category": "mobile_money",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Manque de liquidités puis risque de doublon réseau : deux problèmes distincts juxtaposés."
+    },
+    {
+      "id": "v2_negative_mobile_money_012_01",
+      "split": "validation",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Manque de liquidités puis suivi réseau : continuité faible, sans omission NER."
+    },
+    {
+      "id": "v2_positive_mobile_money_006_03",
+      "split": "validation",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_mobile_money_008_03",
+      "split": "validation",
+      "category": "mobile_money",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_negative_notes_007_00",
+      "split": "validation",
+      "category": "notes",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_notes_007_01",
+      "split": "validation",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_notes_001_01",
+      "split": "validation",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Deux « Ne pas oublier » successifs : répétition issue de la composition, frontière PERSONNE correcte."
+    },
+    {
+      "id": "v2_positive_notes_015_05",
+      "split": "validation",
+      "category": "notes",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ordinary_001_01",
+      "split": "validation",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_ordinary_009_03",
+      "split": "validation",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Nappe humide puis sonnette : changement de sujet sans transition, observation mineure."
+    },
+    {
+      "id": "v2_positive_ordinary_017_02",
+      "split": "validation",
+      "category": "ordinary",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "AUTRE",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_positive_ordinary_017_05",
+      "split": "validation",
+      "category": "ordinary",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "AUTRE",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée. Titre correctement annoté, mais contribue au raccourci global guillemets → AUTRE."
+    },
+    {
+      "id": "v2_negative_professional_006_02",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "« Deuxième page » d’un fichier XML suppose une représentation non précisée ; formulation technique imprécise."
+    },
+    {
+      "id": "v2_negative_professional_012_02",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_002_05",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_015_00",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_professional_015_05",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "RESERVE",
+      "annotation": "PASS",
+      "note": "Deux remerciements rapprochés ; redondance de la suite partagée."
+    },
+    {
+      "id": "v2_positive_professional_016_03",
+      "split": "validation",
+      "category": "professional",
+      "editorial_context": "other_context",
+      "positive": true,
+      "labels": [
+        "PERSONNE"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_support_012_01",
+      "split": "validation",
+      "category": "support",
+      "editorial_context": "other_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_negative_support_012_02",
+      "split": "validation",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": false,
+      "labels": [],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : texte sans nom propre référentiel ; termes techniques/rubriques génériques en O, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_012_04",
+      "split": "validation",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    },
+    {
+      "id": "v2_positive_support_017_04",
+      "split": "validation",
+      "category": "support",
+      "editorial_context": "african_context",
+      "positive": true,
+      "labels": [
+        "LIEU",
+        "ORGANISATION"
+      ],
+      "language_context": "PASS",
+      "annotation": "PASS",
+      "note": "Lecture : français et contexte utilisables ; noms/spans exacts, déterminants externes exclus, aucune omission repérée."
+    }
+  ]
+}

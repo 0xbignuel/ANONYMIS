@@ -1,0 +1,8 @@
+{
+  "command": ".venv\\Scripts\\python.exe -m pytest -q",
+  "exit_code": 0,
+  "summary": "334 passed in 7.54s",
+  "old_tests": 302,
+  "v2_tests": 32,
+  "scope": "backend/tests and benchmark/tests; all tests run after data freeze"
+}

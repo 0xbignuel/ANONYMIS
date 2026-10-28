@@ -1,0 +1,11 @@
+{
+  "O": 50217,
+  "B-PERSONNE": 1410,
+  "I-PERSONNE": 1762,
+  "B-ORGANISATION": 1608,
+  "I-ORGANISATION": 4691,
+  "B-LIEU": 588,
+  "I-LIEU": 118,
+  "B-AUTRE": 372,
+  "I-AUTRE": 1531
+}

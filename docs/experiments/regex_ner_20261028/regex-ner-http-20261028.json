@@ -1,0 +1,103 @@
+{
+  "context": {
+    "enabled": false,
+    "model": "qwen3.5:4b",
+    "last_result": "disabled"
+  },
+  "results": [
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 0,
+      "seconds": 0.0756455000000642,
+      "entities": 3
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 1,
+      "seconds": 0.03794590000052267,
+      "entities": 3
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 2,
+      "seconds": 0.04119600000012724,
+      "entities": 3
+    },
+    {
+      "case": "short",
+      "characters": 74,
+      "repeat": 3,
+      "seconds": 0.03964880000057747,
+      "entities": 3
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 0,
+      "seconds": 0.30247899999994843,
+      "entities": 42
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 1,
+      "seconds": 0.28774539999994886,
+      "entities": 42
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 2,
+      "seconds": 0.29864480000014737,
+      "entities": 42
+    },
+    {
+      "case": "medium",
+      "characters": 1036,
+      "repeat": 3,
+      "seconds": 0.2742214999998396,
+      "entities": 42
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 0,
+      "seconds": 1.6544472000005044,
+      "entities": 210
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 1,
+      "seconds": 1.6995576999997866,
+      "entities": 210
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 2,
+      "seconds": 1.5058469000005061,
+      "entities": 210
+    },
+    {
+      "case": "long",
+      "characters": 5180,
+      "repeat": 3,
+      "seconds": 1.5046623999996882,
+      "entities": 210
+    }
+  ],
+  "median_http_seconds": {
+    "short": 0.03964880000057747,
+    "medium": 0.28774539999994886,
+    "long": 1.5058469000005061
+  },
+  "session_seconds": 0.044441200000619574,
+  "public_and_private_masked": true,
+  "exact_rehydration": true,
+  "session_closed": true,
+  "limits": "Sequential synthetic repeated text; first HTTP pass excluded from medians; three measured repeats per size; no browser UI timing."
+}

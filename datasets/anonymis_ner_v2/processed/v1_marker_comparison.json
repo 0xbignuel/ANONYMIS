@@ -1,0 +1,292 @@
+{
+  "v1": {
+    "JSON": {
+      "count_positive": 5,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0025252525252525255,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01176046176046176
+    },
+    "HTTP": {
+      "count_positive": 1,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.000505050505050505,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01378066378066378
+    },
+    "JWT": {
+      "count_positive": 1,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.000505050505050505,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01378066378066378
+    },
+    "UUID": {
+      "count_positive": 1,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.000505050505050505,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01378066378066378
+    },
+    "SQL": {
+      "count_positive": 3,
+      "count_negative": 0,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0015151515151515152,
+      "P(marker|negative)": 0.0,
+      "absolute_gap": 0.0015151515151515152
+    },
+    "CSV": {
+      "count_positive": 0,
+      "count_negative": 0,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0,
+      "P(marker|negative)": 0.0,
+      "absolute_gap": 0.0
+    },
+    "XML": {
+      "count_positive": 0,
+      "count_negative": 0,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0,
+      "P(marker|negative)": 0.0,
+      "absolute_gap": 0.0
+    },
+    "YAML": {
+      "count_positive": 1,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.000505050505050505,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01378066378066378
+    },
+    "API": {
+      "count_positive": 7,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0035353535353535356,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01075036075036075
+    },
+    "UTF-8": {
+      "count_positive": 1,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.000505050505050505,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.01378066378066378
+    },
+    "CLI": {
+      "count_positive": 0,
+      "count_negative": 0,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0,
+      "P(marker|negative)": 0.0,
+      "absolute_gap": 0.0
+    },
+    "codes": {
+      "count_positive": 0,
+      "count_negative": 6,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0,
+      "P(marker|negative)": 0.014285714285714285,
+      "absolute_gap": 0.014285714285714285
+    },
+    "versions": {
+      "count_positive": 0,
+      "count_negative": 0,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.0,
+      "P(marker|negative)": 0.0,
+      "absolute_gap": 0.0
+    },
+    "technical_acronyms": {
+      "count_positive": 20,
+      "count_negative": 50,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.010101010101010102,
+      "P(marker|negative)": 0.11904761904761904,
+      "absolute_gap": 0.10894660894660894
+    },
+    "any_technical": {
+      "count_positive": 20,
+      "count_negative": 50,
+      "positive_denominator": 1980,
+      "negative_denominator": 420,
+      "P(marker|positive)": 0.010101010101010102,
+      "P(marker|negative)": 0.11904761904761904,
+      "absolute_gap": 0.10894660894660894
+    }
+  },
+  "v2": {
+    "JSON": {
+      "count_positive": 60,
+      "count_negative": 40,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.041666666666666664,
+      "P(marker|negative)": 0.06944444444444445,
+      "absolute_gap": 0.027777777777777783
+    },
+    "HTTP": {
+      "count_positive": 54,
+      "count_negative": 36,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.0375,
+      "P(marker|negative)": 0.0625,
+      "absolute_gap": 0.025
+    },
+    "JWT": {
+      "count_positive": 24,
+      "count_negative": 20,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.016666666666666666,
+      "P(marker|negative)": 0.034722222222222224,
+      "absolute_gap": 0.018055555555555557
+    },
+    "UUID": {
+      "count_positive": 24,
+      "count_negative": 20,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.016666666666666666,
+      "P(marker|negative)": 0.034722222222222224,
+      "absolute_gap": 0.018055555555555557
+    },
+    "SQL": {
+      "count_positive": 42,
+      "count_negative": 16,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.029166666666666667,
+      "P(marker|negative)": 0.027777777777777776,
+      "absolute_gap": 0.001388888888888891
+    },
+    "CSV": {
+      "count_positive": 84,
+      "count_negative": 40,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.058333333333333334,
+      "P(marker|negative)": 0.06944444444444445,
+      "absolute_gap": 0.011111111111111113
+    },
+    "XML": {
+      "count_positive": 42,
+      "count_negative": 24,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.029166666666666667,
+      "P(marker|negative)": 0.041666666666666664,
+      "absolute_gap": 0.012499999999999997
+    },
+    "YAML": {
+      "count_positive": 6,
+      "count_negative": 12,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.004166666666666667,
+      "P(marker|negative)": 0.020833333333333332,
+      "absolute_gap": 0.016666666666666666
+    },
+    "API": {
+      "count_positive": 42,
+      "count_negative": 12,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.029166666666666667,
+      "P(marker|negative)": 0.020833333333333332,
+      "absolute_gap": 0.008333333333333335
+    },
+    "UTF-8": {
+      "count_positive": 6,
+      "count_negative": 12,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.004166666666666667,
+      "P(marker|negative)": 0.020833333333333332,
+      "absolute_gap": 0.016666666666666666
+    },
+    "CLI": {
+      "count_positive": 12,
+      "count_negative": 12,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.008333333333333333,
+      "P(marker|negative)": 0.020833333333333332,
+      "absolute_gap": 0.012499999999999999
+    },
+    "codes": {
+      "count_positive": 90,
+      "count_negative": 48,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.0625,
+      "P(marker|negative)": 0.08333333333333333,
+      "absolute_gap": 0.02083333333333333
+    },
+    "versions": {
+      "count_positive": 18,
+      "count_negative": 40,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.0125,
+      "P(marker|negative)": 0.06944444444444445,
+      "absolute_gap": 0.05694444444444445
+    },
+    "technical_acronyms": {
+      "count_positive": 420,
+      "count_negative": 260,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.2916666666666667,
+      "P(marker|negative)": 0.4513888888888889,
+      "absolute_gap": 0.1597222222222222
+    },
+    "any_technical": {
+      "count_positive": 522,
+      "count_negative": 348,
+      "positive_denominator": 1440,
+      "negative_denominator": 576,
+      "P(marker|positive)": 0.3625,
+      "P(marker|negative)": 0.6041666666666666,
+      "absolute_gap": 0.24166666666666664
+    }
+  },
+  "same_patterns": {
+    "JSON": "\\bJSON\\b",
+    "HTTP": "\\bHTTP\\b",
+    "JWT": "\\bJWT\\b",
+    "UUID": "\\bUUID\\b",
+    "SQL": "\\bSQL\\b",
+    "CSV": "\\bCSV\\b",
+    "XML": "\\bXML\\b",
+    "YAML": "\\bYAML\\b",
+    "API": "\\bAPI\\b",
+    "UTF-8": "\\bUTF\\-8\\b",
+    "CLI": "\\bCLI\\b",
+    "codes": "\\b[A-Z]{2,5}-\\d{3,}\\b",
+    "versions": "\\bv\\d+\\.\\d+\\b",
+    "technical_acronyms": "\\b(?:JSON|HTTP|JWT|UUID|SQL|CSV|XML|YAML|API|UTF-8|CLI|USSD|SMS|PDF|TVA)\\b"
+  }
+}

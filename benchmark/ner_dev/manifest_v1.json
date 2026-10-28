@@ -1,0 +1,37 @@
+{
+  "name": "NER_DEV_V1",
+  "frozen_at": "2026-09-24T22:48:55.864925+00:00",
+  "samples": 265,
+  "annotations": 221,
+  "categories": {
+    "person_african": 35,
+    "person_other": 35,
+    "org_african": 20,
+    "org_other": 20,
+    "place_african": 20,
+    "place_other": 20,
+    "misc_positive": 25,
+    "ai_prompt": 15,
+    "technical_positive": 15,
+    "hard_negative_technical": 40,
+    "hard_negative_ordinary": 20
+  },
+  "labels": {
+    "PERSONNE": 91,
+    "ORGANISATION": 48,
+    "LIEU": 52,
+    "AUTRE": 30
+  },
+  "hard_negative_samples": 60,
+  "protected_corpora": {
+    "benchmark/data/benchmark_v1.jsonl": "1b06f9a757293e439a52b29d4f5e51a3efd2fae027c54dbf7b5e99be6e252dc1",
+    "benchmark/holdout/holdout_v1.jsonl": "955eb2574ad9ee563019dca65ff845b5a0902b337bb5b17c0c4bc845d54c1086"
+  },
+  "files": {
+    "ner_dev_v1.jsonl": "23d9cfa26433c0c739d3c6dc2296bc177597541c34602ad9d397c857bb15ba13",
+    "scenarios.txt": "acc0e2e1c847d0b37b675d7e2c8717e7244ffc0b822b089a36959758a16a25c4",
+    "PROTOCOL_V1.md": "6eefea03c9f6f337b7fd46af9c29f400da30a93b13167ba49fa37b9a00b935ac",
+    "manage.py": "084ce1b18a3c9b1902f6ec8a0b9947b8b3db2f2128d11b32e93fa1d3fa889430",
+    "overlap_audit.json": "023333f8559c8f0a99044cdcdb863801a74fbf4f9a4e82683d6f1a992add92da"
+  }
+}

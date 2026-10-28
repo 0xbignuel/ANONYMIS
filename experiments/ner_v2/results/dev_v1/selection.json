@@ -1,0 +1,104 @@
+{
+  "selected": null,
+  "checks": {
+    "A_first": {
+      "person_recall_maintained": false,
+      "org_recall_improved": false,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": false,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": false
+    },
+    "A_average": {
+      "person_recall_maintained": false,
+      "org_recall_improved": false,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": false,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": false
+    },
+    "A_max": {
+      "person_recall_maintained": false,
+      "org_recall_improved": false,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": false,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": false
+    },
+    "B_global_0.50": {
+      "person_recall_maintained": true,
+      "org_recall_improved": true,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": false
+    },
+    "B_global_0.60": {
+      "person_recall_maintained": true,
+      "org_recall_improved": true,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": false
+    },
+    "B_global_0.70": {
+      "person_recall_maintained": true,
+      "org_recall_improved": false,
+      "fp_reduced": false,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": true,
+      "micro_f1_preserved": true
+    },
+    "B_global_0.80": {
+      "person_recall_maintained": false,
+      "org_recall_improved": false,
+      "fp_reduced": true,
+      "boundaries_reduced": true,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": true,
+      "micro_f1_preserved": true
+    },
+    "B_global_0.90": {
+      "person_recall_maintained": false,
+      "org_recall_improved": false,
+      "fp_reduced": true,
+      "boundaries_reduced": true,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": true,
+      "micro_f1_preserved": true
+    },
+    "B_per_label": {
+      "person_recall_maintained": true,
+      "org_recall_improved": true,
+      "fp_reduced": true,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": true,
+      "person_org_precision_preserved": false,
+      "micro_f1_preserved": true
+    },
+    "C_context": {
+      "person_recall_maintained": true,
+      "org_recall_improved": false,
+      "fp_reduced": true,
+      "boundaries_reduced": false,
+      "other_recalls_preserved": false,
+      "person_org_precision_preserved": true,
+      "micro_f1_preserved": true
+    }
+  },
+  "combination_factors": {
+    "B": "B_per_label"
+  },
+  "per_label_thresholds": {
+    "PERSONNE": 0.7,
+    "ORGANISATION": 0.6,
+    "LIEU": 0.8,
+    "AUTRE": 0.9
+  }
+}

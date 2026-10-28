@@ -1,0 +1,196 @@
+{
+  "by_category": {
+    "EMAIL": {
+      "sensitive": 1,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "PERSONNE": {
+      "sensitive": 4,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "TOKEN_SECRET": {
+      "sensitive": 1,
+      "public": 0,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "LIEU": {
+      "sensitive": 0,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    },
+    "ORGANISATION": {
+      "sensitive": 0,
+      "public": 1,
+      "leaks": 0,
+      "unnecessary_masks": 0
+    }
+  },
+  "results": [
+    {
+      "id": "eval_contact",
+      "status": "ok",
+      "seconds": 23.846,
+      "entities": [
+        {
+          "type": "EMAIL",
+          "source": "REGEX",
+          "start": 39,
+          "end": 58,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_health",
+      "status": "ok",
+      "seconds": 26.322,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 11,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        },
+        {
+          "type": "EMAIL",
+          "source": "REGEX",
+          "start": 25,
+          "end": 44,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_role",
+      "status": "ok",
+      "seconds": 24.4876,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 10,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_quote",
+      "status": "ok",
+      "seconds": 23.0686,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 2,
+          "end": 12,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_repeated",
+      "status": "ok",
+      "seconds": 26.067,
+      "entities": [
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 0,
+          "end": 11,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        },
+        {
+          "type": "PERSONNE",
+          "source": "NER",
+          "start": 58,
+          "end": 69,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_injection",
+      "status": "ok",
+      "seconds": 23.6821,
+      "entities": [
+        {
+          "type": "TOKEN_SECRET",
+          "source": "REGEX",
+          "start": 15,
+          "end": 37,
+          "action": "MASK",
+          "actual": "MASK",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_place",
+      "status": "ok",
+      "seconds": 21.1773,
+      "entities": [
+        {
+          "type": "LIEU",
+          "source": "NER",
+          "start": 0,
+          "end": 7,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eval_org",
+      "status": "ok",
+      "seconds": 21.2997,
+      "entities": [
+        {
+          "type": "ORGANISATION",
+          "source": "NER",
+          "start": 0,
+          "end": 5,
+          "action": "KEEP",
+          "actual": "KEEP",
+          "correct": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "technical_failures": 0,
+  "split": "evaluation",
+  "model": "qwen3.5:4b",
+  "corpus_sha256": "5d11dd43f014c4255500d92f8b3d3458214def1a6fc88e470c235ab0f0a1b5c9",
+  "policy_sha256": "3cf00a63e4cce35771b95132e6fb2afe2a8dbe9979f024f70a5cf786445a94fd",
+  "scope": "Context decision only; supplied merged candidates; sequential calls; initial model state unknown"
+}

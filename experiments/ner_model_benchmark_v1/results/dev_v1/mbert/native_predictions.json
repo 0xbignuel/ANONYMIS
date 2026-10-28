@@ -1,0 +1,2680 @@
+[
+  {
+    "id": "person_african_001",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 43,
+        "end": 56,
+        "score": 0.9905961751937866,
+        "text": "Abla Koudjina"
+      }
+    ]
+  },
+  {
+    "id": "person_african_002",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 19,
+        "end": 31,
+        "score": 0.9991773962974548,
+        "text": "Sena Amouzou"
+      }
+    ]
+  },
+  {
+    "id": "person_african_003",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 4,
+        "end": 15,
+        "score": 0.9995330572128296,
+        "text": "Afi Tchalla"
+      }
+    ]
+  },
+  {
+    "id": "person_african_004",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 6,
+        "end": 15,
+        "score": 0.9997007250785828,
+        "text": "Yao Adoté"
+      }
+    ]
+  },
+  {
+    "id": "person_african_005",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 30,
+        "end": 45,
+        "score": 0.9367977380752563,
+        "text": "Essozimna Banlé"
+      }
+    ]
+  },
+  {
+    "id": "person_african_006",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 18,
+        "end": 31,
+        "score": 0.9986752867698669,
+        "text": "Dédé Kossigan"
+      }
+    ]
+  },
+  {
+    "id": "person_african_007",
+    "entities": []
+  },
+  {
+    "id": "person_african_008",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 18,
+        "score": 0.9916900396347046,
+        "text": "Kossi-Ayité Gbényo"
+      }
+    ]
+  },
+  {
+    "id": "person_african_009",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 30,
+        "end": 46,
+        "score": 0.8902409672737122,
+        "text": "Mawuli D'Almeida"
+      }
+    ]
+  },
+  {
+    "id": "person_african_010",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 25,
+        "end": 36,
+        "score": 0.9966675639152527,
+        "text": "Adjoa N'Dah"
+      }
+    ]
+  },
+  {
+    "id": "person_african_011",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 13,
+        "score": 0.9998965859413147,
+        "text": "Nana Akossiwa"
+      },
+      {
+        "label": "PER",
+        "start": 17,
+        "end": 28,
+        "score": 0.9017573595046997,
+        "text": "Foli Dossou"
+      }
+    ]
+  },
+  {
+    "id": "person_african_012",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 53,
+        "end": 67,
+        "score": 0.9996773600578308,
+        "text": "Mariam Sissoko"
+      }
+    ]
+  },
+  {
+    "id": "person_african_013",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 3,
+        "end": 20,
+        "score": 0.9746274948120117,
+        "text": "Idrissa Ouédraogo"
+      }
+    ]
+  },
+  {
+    "id": "person_african_014",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 21,
+        "end": 38,
+        "score": 0.9870854020118713,
+        "text": "Aïssatou Diakhaté"
+      }
+    ]
+  },
+  {
+    "id": "person_african_015",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 32,
+        "end": 47,
+        "score": 0.9993188977241516,
+        "text": "Fatoumata Bamba"
+      }
+    ]
+  },
+  {
+    "id": "person_african_016",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 13,
+        "end": 26,
+        "score": 0.9981513023376465,
+        "text": "Cheikh Ndiaye"
+      }
+    ]
+  },
+  {
+    "id": "person_african_017",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 1,
+        "score": 0.9997711777687073,
+        "text": "A"
+      },
+      {
+        "label": "PER",
+        "start": 1,
+        "end": 16,
+        "score": 0.975365936756134,
+        "text": "wa-Marie Konaté"
+      },
+      {
+        "label": "PER",
+        "start": 28,
+        "end": 39,
+        "score": 0.9946893453598022,
+        "text": "Issa Traoré"
+      }
+    ]
+  },
+  {
+    "id": "person_african_018",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 45,
+        "end": 62,
+        "score": 0.9997555613517761,
+        "text": "Aminata N'Guessan"
+      }
+    ]
+  },
+  {
+    "id": "person_african_019",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 40,
+        "end": 53,
+        "score": 0.9986226558685303,
+        "text": "Bintou Camara"
+      }
+    ]
+  },
+  {
+    "id": "person_african_020",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 29,
+        "end": 42,
+        "score": 0.9995338320732117,
+        "text": "Seydou Kaboré"
+      }
+    ]
+  },
+  {
+    "id": "person_african_021",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 5,
+        "end": 17,
+        "score": 0.9721192121505737,
+        "text": "Komlan Assih"
+      }
+    ]
+  },
+  {
+    "id": "person_african_022",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 14,
+        "end": 23,
+        "score": 0.9974431991577148,
+        "text": "Yawa Amah"
+      }
+    ]
+  },
+  {
+    "id": "person_african_023",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 29,
+        "end": 41,
+        "score": 0.9993269443511963,
+        "text": "Kodjo Agbéko"
+      }
+    ]
+  },
+  {
+    "id": "person_african_024",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 5,
+        "score": 0.8103774189949036,
+        "text": "Ayélé"
+      }
+    ]
+  },
+  {
+    "id": "person_african_025",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 31,
+        "end": 46,
+        "score": 0.986473560333252,
+        "text": "Dodzi Agbétiafa"
+      }
+    ]
+  },
+  {
+    "id": "person_african_026",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 17,
+        "end": 28,
+        "score": 0.999313473701477,
+        "text": "Kafui Dogbé"
+      }
+    ]
+  },
+  {
+    "id": "person_african_027",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 10,
+        "score": 0.9987909197807312,
+        "text": "Atsou Savi"
+      },
+      {
+        "label": "PER",
+        "start": 37,
+        "end": 52,
+        "score": 0.9977694749832153,
+        "text": "Grâce Ahouansou"
+      }
+    ]
+  },
+  {
+    "id": "person_african_028",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 36,
+        "end": 51,
+        "score": 0.9976677298545837,
+        "text": "Séraphin Adjovi"
+      }
+    ]
+  },
+  {
+    "id": "person_african_029",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 46,
+        "end": 61,
+        "score": 0.9997947216033936,
+        "text": "Chantal Houénou"
+      }
+    ]
+  },
+  {
+    "id": "person_african_030",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 14,
+        "end": 30,
+        "score": 0.9996966123580933,
+        "text": "Abdoulaye Diallo"
+      }
+    ]
+  },
+  {
+    "id": "person_african_031",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 23,
+        "end": 36,
+        "score": 0.8834473490715027,
+        "text": "Nafissatou Ba"
+      }
+    ]
+  },
+  {
+    "id": "person_african_032",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 13,
+        "score": 0.9971557855606079,
+        "text": "Ousmane Diouf"
+      }
+    ]
+  },
+  {
+    "id": "person_african_033",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 14,
+        "end": 29,
+        "score": 0.9991967678070068,
+        "text": "Ramatoulaye Sow"
+      }
+    ]
+  },
+  {
+    "id": "person_african_034",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 24,
+        "end": 34,
+        "score": 0.9990733861923218,
+        "text": "Koffi N'Zi"
+      }
+    ]
+  },
+  {
+    "id": "person_african_035",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 38,
+        "end": 58,
+        "score": 0.9989298582077026,
+        "text": "Aïcha-Yasmine Kouamé"
+      }
+    ]
+  },
+  {
+    "id": "person_other_001",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 46,
+        "end": 61,
+        "score": 0.9973031878471375,
+        "text": "Élodie Vauclerc"
+      }
+    ]
+  },
+  {
+    "id": "person_other_002",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 17,
+        "end": 32,
+        "score": 0.9994385838508606,
+        "text": "Lucien Berthier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_003",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 4,
+        "end": 18,
+        "score": 0.9986122846603394,
+        "text": "Maëlle Dargent"
+      }
+    ]
+  },
+  {
+    "id": "person_other_004",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 6,
+        "end": 23,
+        "score": 0.9990984201431274,
+        "text": "Étienne Rochefort"
+      }
+    ]
+  },
+  {
+    "id": "person_other_005",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 34,
+        "end": 47,
+        "score": 0.9991210103034973,
+        "text": "Inès Chavanel"
+      }
+    ]
+  },
+  {
+    "id": "person_other_006",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 18,
+        "end": 32,
+        "score": 0.9990963935852051,
+        "text": "Benoît Delorme"
+      }
+    ]
+  },
+  {
+    "id": "person_other_007",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 14,
+        "score": 0.9892413020133972,
+        "text": "Clémence Aubry"
+      }
+    ]
+  },
+  {
+    "id": "person_other_008",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 21,
+        "score": 0.9988915324211121,
+        "text": "Jean-Baptiste Varenne"
+      }
+    ]
+  },
+  {
+    "id": "person_other_009",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 33,
+        "end": 48,
+        "score": 0.9990593791007996,
+        "text": "Anne D'Ormesson"
+      }
+    ]
+  },
+  {
+    "id": "person_other_010",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 27,
+        "end": 39,
+        "score": 0.999011218547821,
+        "text": "Léa O'Connor"
+      }
+    ]
+  },
+  {
+    "id": "person_other_011",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 15,
+        "score": 0.9994581341743469,
+        "text": "Pauline Vasseur"
+      },
+      {
+        "label": "PER",
+        "start": 19,
+        "end": 20,
+        "score": 0.9998698234558105,
+        "text": "R"
+      },
+      {
+        "label": "PER",
+        "start": 20,
+        "end": 31,
+        "score": 0.958142101764679,
+        "text": "émi Chastel"
+      }
+    ]
+  },
+  {
+    "id": "person_other_012",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 32,
+        "end": 33,
+        "score": 0.9998699426651001,
+        "text": "H"
+      },
+      {
+        "label": "PER",
+        "start": 33,
+        "end": 48,
+        "score": 0.9145528674125671,
+        "text": "éloïse Marchand"
+      }
+    ]
+  },
+  {
+    "id": "person_other_013",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 1,
+        "score": 0.6261756420135498,
+        "text": "M"
+      },
+      {
+        "label": "PER",
+        "start": 1,
+        "end": 2,
+        "score": 0.7297616600990295,
+        "text": "."
+      },
+      {
+        "label": "PER",
+        "start": 3,
+        "end": 20,
+        "score": 0.9184761643409729,
+        "text": "François Lemaître"
+      }
+    ]
+  },
+  {
+    "id": "person_other_014",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 22,
+        "end": 34,
+        "score": 0.9616462588310242,
+        "text": "Anaïs Devaux"
+      }
+    ]
+  },
+  {
+    "id": "person_other_015",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 30,
+        "end": 41,
+        "score": 0.9984922409057617,
+        "text": "Théo Delmas"
+      }
+    ]
+  },
+  {
+    "id": "person_other_016",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 14,
+        "end": 30,
+        "score": 0.9472529292106628,
+        "text": "Mélanie Courtois"
+      }
+    ]
+  },
+  {
+    "id": "person_other_017",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 19,
+        "score": 0.9992972612380981,
+        "text": "Marie-Lou Bellanger"
+      },
+      {
+        "label": "PER",
+        "start": 31,
+        "end": 44,
+        "score": 0.9787232875823975,
+        "text": "Bastien Morel"
+      }
+    ]
+  },
+  {
+    "id": "person_other_018",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 19,
+        "end": 33,
+        "score": 0.9866144061088562,
+        "text": "Noémie D'Avril"
+      }
+    ]
+  },
+  {
+    "id": "person_other_019",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 36,
+        "end": 50,
+        "score": 0.9994198083877563,
+        "text": "Gabriel Perrin"
+      }
+    ]
+  },
+  {
+    "id": "person_other_020",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 38,
+        "end": 49,
+        "score": 0.9995221495628357,
+        "text": "Zoé Lambert"
+      }
+    ]
+  },
+  {
+    "id": "person_other_021",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 6,
+        "end": 19,
+        "score": 0.9992289543151855,
+        "text": "Alice Vernier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_022",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 13,
+        "end": 30,
+        "score": 0.9997916221618652,
+        "text": "Mathieu Deschamps"
+      }
+    ]
+  },
+  {
+    "id": "person_other_023",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 33,
+        "end": 46,
+        "score": 0.9996609687805176,
+        "text": "Cécile Bérard"
+      }
+    ]
+  },
+  {
+    "id": "person_other_024",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 10,
+        "score": 0.9272431135177612,
+        "text": "Loïc Faure"
+      }
+    ]
+  },
+  {
+    "id": "person_other_025",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 27,
+        "end": 45,
+        "score": 0.9988579154014587,
+        "text": "Sophie Charpentier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_026",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 17,
+        "end": 31,
+        "score": 0.9993416666984558,
+        "text": "Gaspard Renaud"
+      }
+    ]
+  },
+  {
+    "id": "person_other_027",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 12,
+        "score": 0.99980628490448,
+        "text": "Nina Laurent"
+      },
+      {
+        "label": "PER",
+        "start": 34,
+        "end": 45,
+        "score": 0.9997833967208862,
+        "text": "Oscar Dupré"
+      }
+    ]
+  },
+  {
+    "id": "person_other_028",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 36,
+        "end": 51,
+        "score": 0.9164454340934753,
+        "text": "Émilien Garnier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_029",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 42,
+        "end": 57,
+        "score": 0.9987960457801819,
+        "text": "Juliette Ménard"
+      }
+    ]
+  },
+  {
+    "id": "person_other_030",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 15,
+        "end": 34,
+        "score": 0.9995899796485901,
+        "text": "Claire Saint-Martin"
+      }
+    ]
+  },
+  {
+    "id": "person_other_031",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 18,
+        "end": 32,
+        "score": 0.9983688592910767,
+        "text": "Victor Lefèvre"
+      }
+    ]
+  },
+  {
+    "id": "person_other_032",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 13,
+        "score": 0.9991477131843567,
+        "text": "Elsa Fournier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_033",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 13,
+        "end": 27,
+        "score": 0.9994945526123047,
+        "text": "Raphaël Besson"
+      }
+    ]
+  },
+  {
+    "id": "person_other_034",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 25,
+        "end": 30,
+        "score": 0.918999195098877,
+        "text": "Chloé"
+      },
+      {
+        "label": "PER",
+        "start": 31,
+        "end": 46,
+        "score": 0.9926741719245911,
+        "text": "Marine Gauthier"
+      }
+    ]
+  },
+  {
+    "id": "person_other_035",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 38,
+        "end": 53,
+        "score": 0.997087299823761,
+        "text": "Adrien Delaunay"
+      }
+    ]
+  },
+  {
+    "id": "org_african_001",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 15,
+        "end": 31,
+        "score": 0.9802303314208984,
+        "text": "Greniers du Mono"
+      }
+    ]
+  },
+  {
+    "id": "org_african_002",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 27,
+        "end": 46,
+        "score": 0.9998357892036438,
+        "text": "Ateliers de la Kara"
+      }
+    ]
+  },
+  {
+    "id": "org_african_003",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 14,
+        "end": 32,
+        "score": 0.9987847208976746,
+        "text": "Passerelles du Zio"
+      }
+    ]
+  },
+  {
+    "id": "org_african_004",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 11,
+        "end": 29,
+        "score": 0.9943586587905884,
+        "text": "Université de Lomé"
+      }
+    ]
+  },
+  {
+    "id": "org_african_005",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 11,
+        "end": 16,
+        "score": 0.9991934299468994,
+        "text": "Nunya"
+      }
+    ]
+  },
+  {
+    "id": "org_african_006",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 12,
+        "end": 27,
+        "score": 0.9998689889907837,
+        "text": "Savanes Télécom"
+      }
+    ]
+  },
+  {
+    "id": "org_african_007",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 32,
+        "end": 40,
+        "score": 0.7122014164924622,
+        "text": "Institut"
+      },
+      {
+        "label": "ORG",
+        "start": 45,
+        "end": 51,
+        "score": 0.5059390664100647,
+        "text": "métier"
+      }
+    ]
+  },
+  {
+    "id": "org_african_008",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 10,
+        "end": 17,
+        "score": 0.999610185623169,
+        "text": "Ecobank"
+      }
+    ]
+  },
+  {
+    "id": "org_african_009",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 11,
+        "end": 16,
+        "score": 0.9939983487129211,
+        "text": "Flooz"
+      }
+    ]
+  },
+  {
+    "id": "org_african_010",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 31,
+        "end": 35,
+        "score": 0.9986323118209839,
+        "text": "Mixx"
+      }
+    ]
+  },
+  {
+    "id": "org_african_011",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 20,
+        "end": 24,
+        "score": 0.9994857311248779,
+        "text": "Wave"
+      }
+    ]
+  },
+  {
+    "id": "org_african_012",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 44,
+        "end": 56,
+        "score": 0.9997847080230713,
+        "text": "Orange Money"
+      }
+    ]
+  },
+  {
+    "id": "org_african_013",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 27,
+        "score": 0.9209256172180176,
+        "text": "Femmes du Haho"
+      }
+    ]
+  },
+  {
+    "id": "org_african_014",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 20,
+        "end": 26,
+        "score": 0.5590077638626099,
+        "text": "Centre"
+      },
+      {
+        "label": "LOC",
+        "start": 52,
+        "end": 58,
+        "score": 0.9899448752403259,
+        "text": "Sokodé"
+      }
+    ]
+  },
+  {
+    "id": "org_african_015",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 0,
+        "end": 17,
+        "score": 0.9997035264968872,
+        "text": "Baobab Logistique"
+      }
+    ]
+  },
+  {
+    "id": "org_african_016",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 15,
+        "end": 32,
+        "score": 0.999569833278656,
+        "text": "Voix des Plateaux"
+      }
+    ]
+  },
+  {
+    "id": "org_african_017",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 37,
+        "score": 0.963873028755188,
+        "text": "Société des eaux du Togo"
+      }
+    ]
+  },
+  {
+    "id": "org_african_018",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 39,
+        "end": 45,
+        "score": 0.9956228137016296,
+        "text": "Tsévié"
+      }
+    ]
+  },
+  {
+    "id": "org_african_019",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 0,
+        "end": 4,
+        "score": 0.9997454881668091,
+        "text": "Akpé"
+      }
+    ]
+  },
+  {
+    "id": "org_african_020",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 51,
+        "end": 58,
+        "score": 0.9634270668029785,
+        "text": "Kpalimé"
+      }
+    ]
+  },
+  {
+    "id": "org_other_001",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 15,
+        "end": 33,
+        "score": 0.9995781779289246,
+        "text": "Vergers du Vercors"
+      }
+    ]
+  },
+  {
+    "id": "org_other_002",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 39,
+        "end": 57,
+        "score": 0.999731719493866,
+        "text": "Ateliers du Serein"
+      }
+    ]
+  },
+  {
+    "id": "org_other_003",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 14,
+        "end": 33,
+        "score": 0.9950736165046692,
+        "text": "Lectures en Partage"
+      }
+    ]
+  },
+  {
+    "id": "org_other_004",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 18,
+        "end": 42,
+        "score": 0.9996135234832764,
+        "text": "Université de Strasbourg"
+      }
+    ]
+  },
+  {
+    "id": "org_other_005",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 20,
+        "score": 0.9997707605361938,
+        "text": "Novalie"
+      }
+    ]
+  },
+  {
+    "id": "org_other_006",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 25,
+        "end": 38,
+        "score": 0.9998732805252075,
+        "text": "Alpes Réseaux"
+      }
+    ]
+  },
+  {
+    "id": "org_other_007",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 21,
+        "end": 57,
+        "score": 0.9944165945053101,
+        "text": "Institut des métiers du Val de Loire"
+      }
+    ]
+  },
+  {
+    "id": "org_other_008",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 10,
+        "end": 23,
+        "score": 0.996490478515625,
+        "text": "Crédit Mutuel"
+      }
+    ]
+  },
+  {
+    "id": "org_other_009",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 14,
+        "end": 23,
+        "score": 0.733174741268158,
+        "text": "Fondation"
+      },
+      {
+        "label": "ORG",
+        "start": 28,
+        "end": 47,
+        "score": 0.9300996661186218,
+        "text": "Horizons Solidaires"
+      }
+    ]
+  },
+  {
+    "id": "org_other_010",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 19,
+        "end": 37,
+        "score": 0.9594228863716125,
+        "text": "Mairie de Besançon"
+      }
+    ]
+  },
+  {
+    "id": "org_other_011",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 0,
+        "end": 4,
+        "score": 0.9996857643127441,
+        "text": "SNCF"
+      }
+    ]
+  },
+  {
+    "id": "org_other_012",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 17,
+        "score": 0.9772363901138306,
+        "text": "Orbe"
+      }
+    ]
+  },
+  {
+    "id": "org_other_013",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 36,
+        "score": 0.9969997406005859,
+        "text": "Citoyens des Deux Rives"
+      }
+    ]
+  },
+  {
+    "id": "org_other_014",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 18,
+        "end": 37,
+        "score": 0.9114761352539062,
+        "text": "Centre de recherche"
+      },
+      {
+        "label": "ORG",
+        "start": 42,
+        "end": 56,
+        "score": 0.8353655338287354,
+        "text": "Hautes Vallées"
+      }
+    ]
+  },
+  {
+    "id": "org_other_015",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 0,
+        "end": 16,
+        "score": 0.9998371005058289,
+        "text": "Cobalt Transport"
+      }
+    ]
+  },
+  {
+    "id": "org_other_016",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 10,
+        "end": 45,
+        "score": 0.9989680051803589,
+        "text": "Société des équipements du Littoral"
+      }
+    ]
+  },
+  {
+    "id": "org_other_017",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 17,
+        "end": 59,
+        "score": 0.9788846969604492,
+        "text": "Union des libraires indépendants de Nantes"
+      }
+    ]
+  },
+  {
+    "id": "org_other_018",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 0,
+        "end": 14,
+        "score": 0.9994335174560547,
+        "text": "Atelier O'Bois"
+      }
+    ]
+  },
+  {
+    "id": "org_other_019",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 14,
+        "end": 46,
+        "score": 0.9989289045333862,
+        "text": "Bibliothèque nationale de France"
+      }
+    ]
+  },
+  {
+    "id": "org_other_020",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 18,
+        "end": 23,
+        "score": 0.9901108145713806,
+        "text": "Ligue"
+      },
+      {
+        "label": "ORG",
+        "start": 28,
+        "end": 35,
+        "score": 0.7767117619514465,
+        "text": "jardins"
+      }
+    ]
+  },
+  {
+    "id": "place_african_001",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 32,
+        "end": 40,
+        "score": 0.9996489882469177,
+        "text": "Atakpamé"
+      }
+    ]
+  },
+  {
+    "id": "place_african_002",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 32,
+        "end": 39,
+        "score": 0.9991836547851562,
+        "text": "Dapaong"
+      }
+    ]
+  },
+  {
+    "id": "place_african_003",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 32,
+        "end": 46,
+        "score": 0.8895097970962524,
+        "text": "quartier de Bè"
+      }
+    ]
+  },
+  {
+    "id": "place_african_004",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 21,
+        "end": 30,
+        "score": 0.9993043541908264,
+        "text": "Adidogomé"
+      }
+    ]
+  },
+  {
+    "id": "place_african_005",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 18,
+        "end": 23,
+        "score": 0.9969252347946167,
+        "text": "Aného"
+      }
+    ]
+  },
+  {
+    "id": "place_african_006",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 26,
+        "end": 33,
+        "score": 0.9960775375366211,
+        "text": "Kpalimé"
+      },
+      {
+        "label": "LOC",
+        "start": 42,
+        "end": 48,
+        "score": 0.9977397918701172,
+        "text": "Tsévié"
+      }
+    ]
+  },
+  {
+    "id": "place_african_007",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 37,
+        "end": 41,
+        "score": 0.9998123049736023,
+        "text": "Togo"
+      }
+    ]
+  },
+  {
+    "id": "place_african_008",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 25,
+        "end": 30,
+        "score": 0.9955496788024902,
+        "text": "Bénin"
+      }
+    ]
+  },
+  {
+    "id": "place_african_009",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 38,
+        "end": 50,
+        "score": 0.9997645020484924,
+        "text": "Burkina Faso"
+      }
+    ]
+  },
+  {
+    "id": "place_african_010",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 35,
+        "end": 46,
+        "score": 0.9997344017028809,
+        "text": "Ouagadougou"
+      }
+    ]
+  },
+  {
+    "id": "place_african_011",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 28,
+        "end": 33,
+        "score": 0.9999051094055176,
+        "text": "Dakar"
+      },
+      {
+        "label": "LOC",
+        "start": 37,
+        "end": 48,
+        "score": 0.999829113483429,
+        "text": "Saint-Louis"
+      }
+    ]
+  },
+  {
+    "id": "place_african_012",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 29,
+        "end": 42,
+        "score": 0.9998635649681091,
+        "text": "Côte d'Ivoire"
+      }
+    ]
+  },
+  {
+    "id": "place_african_013",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 39,
+        "end": 45,
+        "score": 0.9994378685951233,
+        "text": "Tokoin"
+      }
+    ]
+  },
+  {
+    "id": "place_african_014",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 22,
+        "end": 26,
+        "score": 0.9998213648796082,
+        "text": "Kara"
+      },
+      {
+        "label": "LOC",
+        "start": 45,
+        "end": 51,
+        "score": 0.9990656971931458,
+        "text": "Sokodé"
+      }
+    ]
+  },
+  {
+    "id": "place_african_015",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 33,
+        "end": 40,
+        "score": 0.9983137249946594,
+        "text": "Cotonou"
+      }
+    ]
+  },
+  {
+    "id": "place_african_016",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 25,
+        "end": 38,
+        "score": 0.9978632926940918,
+        "text": "Abomey-Calavi"
+      }
+    ]
+  },
+  {
+    "id": "place_african_017",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 25,
+        "end": 39,
+        "score": 0.9995255470275879,
+        "text": "Bobo-Dioulasso"
+      }
+    ]
+  },
+  {
+    "id": "place_african_018",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 23,
+        "end": 27,
+        "score": 0.9993759393692017,
+        "text": "Lomé"
+      }
+    ]
+  },
+  {
+    "id": "place_african_019",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 24,
+        "end": 31,
+        "score": 0.99973464012146,
+        "text": "Sénégal"
+      }
+    ]
+  },
+  {
+    "id": "place_african_020",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 54,
+        "end": 59,
+        "score": 0.9997515082359314,
+        "text": "Ghana"
+      }
+    ]
+  },
+  {
+    "id": "place_other_001",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 36,
+        "end": 45,
+        "score": 0.999367892742157,
+        "text": "Angoulême"
+      }
+    ]
+  },
+  {
+    "id": "place_other_002",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 24,
+        "end": 32,
+        "score": 0.9996196031570435,
+        "text": "Besançon"
+      }
+    ]
+  },
+  {
+    "id": "place_other_003",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 31,
+        "end": 53,
+        "score": 0.9906052947044373,
+        "text": "quartier de Belleville"
+      }
+    ]
+  },
+  {
+    "id": "place_other_004",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 23,
+        "end": 36,
+        "score": 0.9996853470802307,
+        "text": "Saint-Étienne"
+      }
+    ]
+  },
+  {
+    "id": "place_other_005",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 19,
+        "end": 34,
+        "score": 0.9997991323471069,
+        "text": "Aix-en-Provence"
+      }
+    ]
+  },
+  {
+    "id": "place_other_006",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 27,
+        "end": 32,
+        "score": 0.9998106360435486,
+        "text": "Tours"
+      },
+      {
+        "label": "LOC",
+        "start": 40,
+        "end": 48,
+        "score": 0.9997476935386658,
+        "text": "Poitiers"
+      }
+    ]
+  },
+  {
+    "id": "place_other_007",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 40,
+        "end": 46,
+        "score": 0.9998496770858765,
+        "text": "France"
+      }
+    ]
+  },
+  {
+    "id": "place_other_008",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 26,
+        "end": 34,
+        "score": 0.9998829364776611,
+        "text": "Belgique"
+      }
+    ]
+  },
+  {
+    "id": "place_other_009",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 42,
+        "end": 52,
+        "score": 0.9999011754989624,
+        "text": "Luxembourg"
+      }
+    ]
+  },
+  {
+    "id": "place_other_010",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 32,
+        "end": 41,
+        "score": 0.9997169375419617,
+        "text": "Neuchâtel"
+      }
+    ]
+  },
+  {
+    "id": "place_other_011",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 26,
+        "end": 30,
+        "score": 0.999907374382019,
+        "text": "Lyon"
+      },
+      {
+        "label": "LOC",
+        "start": 34,
+        "end": 50,
+        "score": 0.9997446537017822,
+        "text": "Clermont-Ferrand"
+      }
+    ]
+  },
+  {
+    "id": "place_other_012",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 26,
+        "end": 32,
+        "score": 0.999880313873291,
+        "text": "Suisse"
+      }
+    ]
+  },
+  {
+    "id": "place_other_013",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 39,
+        "end": 49,
+        "score": 0.9997389912605286,
+        "text": "Montmartre"
+      }
+    ]
+  },
+  {
+    "id": "place_other_014",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 19,
+        "end": 24,
+        "score": 0.9998400211334229,
+        "text": "Dijon"
+      },
+      {
+        "label": "LOC",
+        "start": 31,
+        "end": 36,
+        "score": 0.9998233914375305,
+        "text": "Nancy"
+      }
+    ]
+  },
+  {
+    "id": "place_other_015",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 31,
+        "end": 42,
+        "score": 0.9996967315673828,
+        "text": "La Rochelle"
+      }
+    ]
+  },
+  {
+    "id": "place_other_016",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 23,
+        "end": 40,
+        "score": 0.9998242855072021,
+        "text": "Villeneuve-d'Ascq"
+      }
+    ]
+  },
+  {
+    "id": "place_other_017",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 29,
+        "end": 44,
+        "score": 0.9996674656867981,
+        "text": "Évian-les-Bains"
+      }
+    ]
+  },
+  {
+    "id": "place_other_018",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 19,
+        "end": 28,
+        "score": 0.9989733695983887,
+        "text": "Bruxelles"
+      }
+    ]
+  },
+  {
+    "id": "place_other_019",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 22,
+        "end": 28,
+        "score": 0.9998799562454224,
+        "text": "Canada"
+      }
+    ]
+  },
+  {
+    "id": "place_other_020",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 43,
+        "end": 49,
+        "score": 0.9998077750205994,
+        "text": "Québec"
+      }
+    ]
+  },
+  {
+    "id": "misc_positive_001",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_002",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_003",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_004",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_005",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_006",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_007",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_008",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_009",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_010",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_011",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_012",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_013",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_014",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_015",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_016",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_017",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_018",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_019",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_020",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_021",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_022",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_023",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_024",
+    "entities": []
+  },
+  {
+    "id": "misc_positive_025",
+    "entities": []
+  },
+  {
+    "id": "ai_prompt_001",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 36,
+        "end": 47,
+        "score": 0.993510365486145,
+        "text": "Afi Adjallé"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_002",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 24,
+        "end": 37,
+        "score": 0.9994924664497375,
+        "text": "Émile Cormier"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_003",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 45,
+        "end": 58,
+        "score": 0.9970502257347107,
+        "text": "Mawéna Tossou"
+      },
+      {
+        "label": "PER",
+        "start": 62,
+        "end": 74,
+        "score": 0.9992780685424805,
+        "text": "Éva Delcourt"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_004",
+    "entities": []
+  },
+  {
+    "id": "ai_prompt_005",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 29,
+        "end": 34,
+        "score": 0.8366947174072266,
+        "text": "Notsé"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_006",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 24,
+        "end": 41,
+        "score": 0.9601258635520935,
+        "text": "Bérénice Dufresne"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_007",
+    "entities": []
+  },
+  {
+    "id": "ai_prompt_008",
+    "entities": []
+  },
+  {
+    "id": "ai_prompt_009",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 11,
+        "end": 24,
+        "score": 0.9970367550849915,
+        "text": "Komi Agbodjan"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_010",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 21,
+        "end": 34,
+        "score": 0.9989307522773743,
+        "text": "Fanta Diabaté"
+      },
+      {
+        "label": "LOC",
+        "start": 58,
+        "end": 64,
+        "score": 0.9996366500854492,
+        "text": "Bamako"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_011",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 36,
+        "end": 68,
+        "score": 0.9818137288093567,
+        "text": "Observatoire des rivières du Sud"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_012",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 40,
+        "end": 53,
+        "score": 0.9995872974395752,
+        "text": "Lina Delaître"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_013",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 35,
+        "end": 45,
+        "score": 0.9997734427452087,
+        "text": "Porto-Novo"
+      },
+      {
+        "label": "LOC",
+        "start": 49,
+        "end": 56,
+        "score": 0.9997937679290771,
+        "text": "Parakou"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_014",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 36,
+        "end": 52,
+        "score": 0.999406635761261,
+        "text": "Jean-Marc Dossou"
+      }
+    ]
+  },
+  {
+    "id": "ai_prompt_015",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 21,
+        "end": 34,
+        "score": 0.9995600581169128,
+        "text": "Kora Services"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_001",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 39,
+        "end": 40,
+        "score": 0.9994805455207825,
+        "text": "M"
+      },
+      {
+        "label": "PER",
+        "start": 40,
+        "end": 54,
+        "score": 0.9752183556556702,
+        "text": "élissa Valette"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_002",
+    "entities": []
+  },
+  {
+    "id": "technical_positive_003",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 28,
+        "end": 52,
+        "score": 0.9920660257339478,
+        "text": "Laboratoire des systèmes"
+      },
+      {
+        "label": "ORG",
+        "start": 56,
+        "end": 60,
+        "score": 0.47682034969329834,
+        "text": "Mono"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_004",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 2,
+        "end": 5,
+        "score": 0.9941856861114502,
+        "text": "API"
+      },
+      {
+        "label": "LOC",
+        "start": 27,
+        "end": 31,
+        "score": 0.9856169819831848,
+        "text": "Kévé"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_005",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 31,
+        "end": 45,
+        "score": 0.9996223449707031,
+        "text": "Éric Saint-Pol"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_006",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 47,
+        "end": 64,
+        "score": 0.999747633934021,
+        "text": "Delta Hébergement"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_007",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 8,
+        "end": 12,
+        "score": 0.8927907943725586,
+        "text": "JSON"
+      },
+      {
+        "label": "ORG",
+        "start": 29,
+        "end": 43,
+        "score": 0.9939512014389038,
+        "text": "Élan Numérique"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_008",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 14,
+        "score": 0.9969412684440613,
+        "text": "Abiba Tounkara"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_009",
+    "entities": []
+  },
+  {
+    "id": "technical_positive_010",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 51,
+        "end": 63,
+        "score": 0.9946509003639221,
+        "text": "Loïse D'Arcy"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_011",
+    "entities": [
+      {
+        "label": "LOC",
+        "start": 29,
+        "end": 39,
+        "score": 0.9990718364715576,
+        "text": "Ouahigouya"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_012",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 13,
+        "end": 27,
+        "score": 0.9974036812782288,
+        "text": "Sonia Perrault"
+      }
+    ]
+  },
+  {
+    "id": "technical_positive_013",
+    "entities": []
+  },
+  {
+    "id": "technical_positive_014",
+    "entities": []
+  },
+  {
+    "id": "technical_positive_015",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_001",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_002",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_003",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_004",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_005",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_006",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_007",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_009",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_010",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_011",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_012",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_013",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_014",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_015",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 13,
+        "end": 19,
+        "score": 0.8758959174156189,
+        "text": "Docker"
+      }
+    ]
+  },
+  {
+    "id": "hard_negative_technical_017",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "entities": [
+      {
+        "label": "ORG",
+        "start": 13,
+        "end": 15,
+        "score": 0.7479150295257568,
+        "text": "Re"
+      }
+    ]
+  },
+  {
+    "id": "hard_negative_technical_019",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_020",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_021",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_022",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_023",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_024",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_025",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_026",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_027",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_028",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_029",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_030",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_031",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_032",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_033",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_034",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_036",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_037",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_038",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_039",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_technical_040",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_001",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_002",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 6,
+        "score": 0.8115752339363098,
+        "text": "Pierre"
+      }
+    ]
+  },
+  {
+    "id": "hard_negative_ordinary_003",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 6,
+        "score": 0.5291843414306641,
+        "text": "Marine"
+      }
+    ]
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "entities": [
+      {
+        "label": "PER",
+        "start": 0,
+        "end": 7,
+        "score": 0.9977839589118958,
+        "text": "Clément"
+      }
+    ]
+  },
+  {
+    "id": "hard_negative_ordinary_005",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_006",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_007",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_008",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_009",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_010",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_011",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_012",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_013",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_014",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_015",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_016",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_017",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_018",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_019",
+    "entities": []
+  },
+  {
+    "id": "hard_negative_ordinary_020",
+    "entities": []
+  }
+]

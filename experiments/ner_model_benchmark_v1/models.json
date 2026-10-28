@@ -1,0 +1,48 @@
+[
+  {
+    "key": "distilcamembert",
+    "repo": "cmarkea/distilcamembert-base-ner",
+    "revision": "e539d952f70088b450c300c28ba455da87f2dc4b",
+    "license": "mit",
+    "language_scope": "français",
+    "family": "CamemBERT distillé",
+    "training": "WikiNER français",
+    "mapping": {"PER": "PERSONNE", "ORG": "ORGANISATION", "LOC": "LIEU", "MISC": "AUTRE"},
+    "reason": "Référence actuelle, légère, quatre labels cibles."
+  },
+  {
+    "key": "camembert",
+    "repo": "Jean-Baptiste/camembert-ner",
+    "revision": "ef35fe7767c1dad71f5c853838cdd80d0b3441ed",
+    "license": "mit",
+    "language_scope": "français",
+    "family": "CamemBERT base",
+    "training": "WikiNER français",
+    "mapping": {"PER": "PERSONNE", "ORG": "ORGANISATION", "LOC": "LIEU", "MISC": "AUTRE"},
+    "reason": "Comparaison française avec une architecture non distillée et le même inventaire de labels."
+  },
+  {
+    "key": "mbert",
+    "excluded_native_labels": ["DATE"],
+    "repo": "Davlan/bert-base-multilingual-cased-ner-hrl",
+    "revision": "e756de7f7b8f64fea0c3d7c3872f1322fab747b1",
+    "license": "afl-3.0",
+    "language_scope": "10 langues dont français",
+    "family": "BERT multilingue cased",
+    "training": "Agrégation NER de 10 langues ; partie française Europeana Newspapers",
+    "mapping": {"PER": "PERSONNE", "ORG": "ORGANISATION", "LOC": "LIEU"},
+    "reason": "Architecture multilingue WordPiece, labels BIO ; AUTRE non pris en charge."
+  },
+  {
+    "key": "xlmr",
+    "excluded_native_labels": ["DATE"],
+    "repo": "Davlan/xlm-roberta-base-ner-hrl",
+    "revision": "253f557bd8249b8515114cfd7f71974fe5fa4d2f",
+    "license": "afl-3.0",
+    "language_scope": "10 langues dont français",
+    "family": "XLM-RoBERTa base",
+    "training": "Agrégation NER de 10 langues ; partie française Europeana Newspapers",
+    "mapping": {"PER": "PERSONNE", "ORG": "ORGANISATION", "LOC": "LIEU"},
+    "reason": "Seconde architecture multilingue, SentencePiece et labels BIO ; AUTRE non pris en charge."
+  }
+]

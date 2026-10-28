@@ -1,0 +1,879 @@
+[
+  {
+    "id": "person_african_004",
+    "kind": "boundary",
+    "expected": {
+      "text": "Yao Adoté",
+      "label": "PERSONNE",
+      "start": 6,
+      "end": 15
+    },
+    "predicted": {
+      "text": "Dr Yao Adoté",
+      "label": "PERSONNE",
+      "start": 3,
+      "end": 15,
+      "source": "NER",
+      "score": 0.9057270884513855
+    }
+  },
+  {
+    "id": "org_african_001",
+    "kind": "absence",
+    "expected": {
+      "text": "Greniers du Mono",
+      "label": "ORGANISATION",
+      "start": 15,
+      "end": 31
+    },
+    "predicted": null
+  },
+  {
+    "id": "org_african_002",
+    "kind": "boundary",
+    "expected": {
+      "text": "Ateliers de la Kara",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 46
+    },
+    "predicted": {
+      "text": "Ateliers de",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 38,
+      "source": "NER",
+      "score": 0.6110854148864746
+    }
+  },
+  {
+    "id": "org_african_007",
+    "kind": "label",
+    "expected": {
+      "text": "Institut des métiers du Golfe",
+      "label": "ORGANISATION",
+      "start": 32,
+      "end": 61
+    },
+    "predicted": {
+      "text": "Institut des métiers du Golfe",
+      "label": "LIEU",
+      "start": 32,
+      "end": 61,
+      "source": "NER",
+      "score": 0.7120548486709595
+    }
+  },
+  {
+    "id": "org_african_009",
+    "kind": "label",
+    "expected": {
+      "text": "Flooz",
+      "label": "ORGANISATION",
+      "start": 11,
+      "end": 16
+    },
+    "predicted": {
+      "text": "Flooz",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 16,
+      "source": "NER",
+      "score": 0.8197239637374878
+    }
+  },
+  {
+    "id": "org_african_013",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Femmes du Haho",
+      "label": "ORGANISATION",
+      "start": 13,
+      "end": 27
+    },
+    "predicted": {
+      "text": "Haho",
+      "label": "LIEU",
+      "start": 23,
+      "end": 27,
+      "source": "NER",
+      "score": 0.673200786113739
+    }
+  },
+  {
+    "id": "org_african_014",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Centre régional de formation de Sokodé",
+      "label": "ORGANISATION",
+      "start": 20,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Centre régional de formation",
+      "label": "LIEU",
+      "start": 20,
+      "end": 48,
+      "source": "NER",
+      "score": 0.7149587273597717
+    }
+  },
+  {
+    "id": "org_african_018",
+    "kind": "boundary",
+    "expected": {
+      "text": "Union des artisans de Tsévié",
+      "label": "ORGANISATION",
+      "start": 17,
+      "end": 45
+    },
+    "predicted": {
+      "text": "Union des artisans de",
+      "label": "ORGANISATION",
+      "start": 17,
+      "end": 38,
+      "source": "NER",
+      "score": 0.795698881149292
+    }
+  },
+  {
+    "id": "org_african_020",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Maison des initiatives de Kpalimé",
+      "label": "ORGANISATION",
+      "start": 25,
+      "end": 58
+    },
+    "predicted": {
+      "text": "Maison des initiatives",
+      "label": "LIEU",
+      "start": 25,
+      "end": 47,
+      "source": "NER",
+      "score": 0.6194073557853699
+    }
+  },
+  {
+    "id": "org_other_001",
+    "kind": "label",
+    "expected": {
+      "text": "Vergers du Vercors",
+      "label": "ORGANISATION",
+      "start": 15,
+      "end": 33
+    },
+    "predicted": {
+      "text": "Vergers du Vercors",
+      "label": "LIEU",
+      "start": 15,
+      "end": 33,
+      "source": "NER",
+      "score": 0.6390880346298218
+    }
+  },
+  {
+    "id": "org_other_003",
+    "kind": "label",
+    "expected": {
+      "text": "Lectures en Partage",
+      "label": "ORGANISATION",
+      "start": 14,
+      "end": 33
+    },
+    "predicted": {
+      "text": "Lectures en Partage",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 33,
+      "source": "NER",
+      "score": 0.7970424890518188
+    }
+  },
+  {
+    "id": "org_other_007",
+    "kind": "boundary_and_label",
+    "expected": {
+      "text": "Institut des métiers du Val de Loire",
+      "label": "ORGANISATION",
+      "start": 21,
+      "end": 57
+    },
+    "predicted": {
+      "text": "des métiers du Val de Loire",
+      "label": "LIEU",
+      "start": 30,
+      "end": 57,
+      "source": "NER",
+      "score": 0.6499443650245667
+    }
+  },
+  {
+    "id": "org_other_010",
+    "kind": "label",
+    "expected": {
+      "text": "Mairie de Besançon",
+      "label": "ORGANISATION",
+      "start": 19,
+      "end": 37
+    },
+    "predicted": {
+      "text": "Mairie de Besançon",
+      "label": "LIEU",
+      "start": 19,
+      "end": 37,
+      "source": "NER",
+      "score": 0.9401459693908691
+    }
+  },
+  {
+    "id": "org_other_014",
+    "kind": "label",
+    "expected": {
+      "text": "Centre de recherche des Hautes Vallées",
+      "label": "ORGANISATION",
+      "start": 18,
+      "end": 56
+    },
+    "predicted": {
+      "text": "Centre de recherche des Hautes Vallées",
+      "label": "LIEU",
+      "start": 18,
+      "end": 56,
+      "source": "NER",
+      "score": 0.9460659623146057
+    }
+  },
+  {
+    "id": "org_other_019",
+    "kind": "label",
+    "expected": {
+      "text": "Bibliothèque nationale de France",
+      "label": "ORGANISATION",
+      "start": 14,
+      "end": 46
+    },
+    "predicted": {
+      "text": "Bibliothèque nationale de France",
+      "label": "LIEU",
+      "start": 14,
+      "end": 46,
+      "source": "NER",
+      "score": 0.8741137385368347
+    }
+  },
+  {
+    "id": "org_other_020",
+    "kind": "label",
+    "expected": {
+      "text": "Ligue des jardins partagés",
+      "label": "ORGANISATION",
+      "start": 18,
+      "end": 44
+    },
+    "predicted": {
+      "text": "Ligue des jardins partagés",
+      "label": "LIEU",
+      "start": 18,
+      "end": 44,
+      "source": "NER",
+      "score": 0.9286298751831055
+    }
+  },
+  {
+    "id": "place_other_007",
+    "kind": "boundary",
+    "expected": {
+      "text": "France",
+      "label": "LIEU",
+      "start": 40,
+      "end": 46
+    },
+    "predicted": {
+      "text": "les communes de France",
+      "label": "LIEU",
+      "start": 24,
+      "end": 46,
+      "source": "NER",
+      "score": 0.8708847165107727
+    }
+  },
+  {
+    "id": "misc_positive_016",
+    "kind": "absence",
+    "expected": {
+      "text": "AUBE",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 14
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_017",
+    "kind": "boundary",
+    "expected": {
+      "text": "JSON",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 13
+    },
+    "predicted": {
+      "text": "`JSON`",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 14,
+      "source": "NER",
+      "score": 0.8718080520629883
+    }
+  },
+  {
+    "id": "misc_positive_018",
+    "kind": "absence",
+    "expected": {
+      "text": "Passerelle",
+      "label": "AUTRE",
+      "start": 24,
+      "end": 34
+    },
+    "predicted": null
+  },
+  {
+    "id": "misc_positive_020",
+    "kind": "boundary",
+    "expected": {
+      "text": "V2",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 11
+    },
+    "predicted": {
+      "text": "`V2`",
+      "label": "AUTRE",
+      "start": 8,
+      "end": 12,
+      "source": "NER",
+      "score": 0.9589858055114746
+    }
+  },
+  {
+    "id": "ai_prompt_004",
+    "kind": "label",
+    "expected": {
+      "text": "Lire sous les Manguiers",
+      "label": "ORGANISATION",
+      "start": 39,
+      "end": 62
+    },
+    "predicted": {
+      "text": "Lire sous les Manguiers",
+      "label": "AUTRE",
+      "start": 39,
+      "end": 62,
+      "source": "NER",
+      "score": 0.8541095852851868
+    }
+  },
+  {
+    "id": "ai_prompt_007",
+    "kind": "absence",
+    "expected": {
+      "text": "Réseau des ateliers citoyens",
+      "label": "ORGANISATION",
+      "start": 27,
+      "end": 55
+    },
+    "predicted": null
+  },
+  {
+    "id": "ai_prompt_012",
+    "kind": "boundary",
+    "expected": {
+      "text": "Lina Delaître",
+      "label": "PERSONNE",
+      "start": 40,
+      "end": 53
+    },
+    "predicted": {
+      "text": "Dr Lina Delaître",
+      "label": "PERSONNE",
+      "start": 37,
+      "end": 53,
+      "source": "NER",
+      "score": 0.9296337962150574
+    }
+  },
+  {
+    "id": "technical_positive_007",
+    "kind": "label",
+    "expected": {
+      "text": "Élan Numérique",
+      "label": "ORGANISATION",
+      "start": 29,
+      "end": 43
+    },
+    "predicted": {
+      "text": "Élan Numérique",
+      "label": "AUTRE",
+      "start": 29,
+      "end": 43,
+      "source": "NER",
+      "score": 0.9597856998443604
+    }
+  },
+  {
+    "id": "technical_positive_008",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Python",
+      "label": "AUTRE",
+      "start": 35,
+      "end": 41,
+      "source": "NER",
+      "score": 0.9979990124702454
+    }
+  },
+  {
+    "id": "technical_positive_009",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "PDF",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 13,
+      "source": "NER",
+      "score": 0.9795953631401062
+    }
+  },
+  {
+    "id": "technical_positive_014",
+    "kind": "absence",
+    "expected": {
+      "text": "AUBE",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15
+    },
+    "predicted": null
+  },
+  {
+    "id": "hard_negative_technical_001",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "HTTP",
+      "label": "AUTRE",
+      "start": 30,
+      "end": 34,
+      "source": "NER",
+      "score": 0.9968554973602295
+    }
+  },
+  {
+    "id": "hard_negative_technical_002",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "`JSON",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 15,
+      "source": "NER",
+      "score": 0.7953341007232666
+    }
+  },
+  {
+    "id": "hard_negative_technical_003",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SMS",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 14,
+      "source": "NER",
+      "score": 0.985519528388977
+    }
+  },
+  {
+    "id": "hard_negative_technical_006",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "VPN",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 13,
+      "source": "NER",
+      "score": 0.873364269733429
+    }
+  },
+  {
+    "id": "hard_negative_technical_007",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "BIC",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 14,
+      "source": "NER",
+      "score": 0.7492109537124634
+    }
+  },
+  {
+    "id": "hard_negative_technical_008",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SWIFT",
+      "label": "AUTRE",
+      "start": 20,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9749571681022644
+    }
+  },
+  {
+    "id": "hard_negative_technical_011",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "conversion PDF",
+      "label": "AUTRE",
+      "start": 3,
+      "end": 17,
+      "source": "NER",
+      "score": 0.7865238785743713
+    }
+  },
+  {
+    "id": "hard_negative_technical_012",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "REST",
+      "label": "AUTRE",
+      "start": 21,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9835584163665771
+    }
+  },
+  {
+    "id": "hard_negative_technical_013",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "JWT",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 12,
+      "source": "NER",
+      "score": 0.7562559247016907
+    }
+  },
+  {
+    "id": "hard_negative_technical_014",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Java",
+      "label": "AUTRE",
+      "start": 3,
+      "end": 7,
+      "source": "NER",
+      "score": 0.9945937991142273
+    }
+  },
+  {
+    "id": "hard_negative_technical_015",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Python",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 16,
+      "source": "NER",
+      "score": 0.9983071088790894
+    }
+  },
+  {
+    "id": "hard_negative_technical_016",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Docker",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9929296970367432
+    }
+  },
+  {
+    "id": "hard_negative_technical_017",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Spring Boot",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 25,
+      "source": "NER",
+      "score": 0.9984981417655945
+    }
+  },
+  {
+    "id": "hard_negative_technical_018",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "React",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9960657358169556
+    }
+  },
+  {
+    "id": "hard_negative_technical_019",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "MySQL",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 16,
+      "source": "NER",
+      "score": 0.9984459280967712
+    }
+  },
+  {
+    "id": "hard_negative_technical_020",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "`TLS`",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 18,
+      "source": "NER",
+      "score": 0.8047583103179932
+    }
+  },
+  {
+    "id": "hard_negative_technical_021",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "YAML",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.8163838386535645
+    }
+  },
+  {
+    "id": "hard_negative_technical_023",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "`kubectl",
+      "label": "AUTRE",
+      "start": 12,
+      "end": 20,
+      "source": "NER",
+      "score": 0.7929382920265198
+    }
+  },
+  {
+    "id": "hard_negative_technical_024",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Content-Type",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 22,
+      "source": "NER",
+      "score": 0.9416400790214539
+    }
+  },
+  {
+    "id": "hard_negative_technical_025",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SameSite",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9810240864753723
+    }
+  },
+  {
+    "id": "hard_negative_technical_027",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "OpenTelemetry",
+      "label": "AUTRE",
+      "start": 13,
+      "end": 26,
+      "source": "NER",
+      "score": 0.9925764799118042
+    }
+  },
+  {
+    "id": "hard_negative_technical_028",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "AMQP",
+      "label": "AUTRE",
+      "start": 14,
+      "end": 18,
+      "source": "NER",
+      "score": 0.9844953417778015
+    }
+  },
+  {
+    "id": "hard_negative_technical_029",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "`WebP`",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 16,
+      "source": "NER",
+      "score": 0.8905637860298157
+    }
+  },
+  {
+    "id": "hard_negative_technical_030",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "SHA-25",
+      "label": "AUTRE",
+      "start": 9,
+      "end": 15,
+      "source": "NER",
+      "score": 0.7877442240715027
+    }
+  },
+  {
+    "id": "hard_negative_technical_031",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "XPath",
+      "label": "AUTRE",
+      "start": 17,
+      "end": 22,
+      "source": "NER",
+      "score": 0.9840255379676819
+    }
+  },
+  {
+    "id": "hard_negative_technical_032",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "TOML",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 15,
+      "source": "NER",
+      "score": 0.7670583724975586
+    }
+  },
+  {
+    "id": "hard_negative_technical_034",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Rust",
+      "label": "AUTRE",
+      "start": 15,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9396392703056335
+    }
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "UTF-8",
+      "label": "AUTRE",
+      "start": 43,
+      "end": 48,
+      "source": "NER",
+      "score": 0.9982044100761414
+    }
+  },
+  {
+    "id": "hard_negative_technical_035",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "UTF-16",
+      "label": "AUTRE",
+      "start": 52,
+      "end": 58,
+      "source": "NER",
+      "score": 0.9980385899543762
+    }
+  },
+  {
+    "id": "hard_negative_technical_036",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Passeport",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 19,
+      "source": "NER",
+      "score": 0.6775856614112854
+    }
+  },
+  {
+    "id": "hard_negative_technical_039",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "`CSV`",
+      "label": "AUTRE",
+      "start": 10,
+      "end": 15,
+      "source": "NER",
+      "score": 0.778835117816925
+    }
+  },
+  {
+    "id": "hard_negative_technical_040",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Markdown",
+      "label": "AUTRE",
+      "start": 11,
+      "end": 19,
+      "source": "NER",
+      "score": 0.9985347986221313
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_002",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Pierre",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 6,
+      "source": "NER",
+      "score": 0.6932142376899719
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_003",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Marine",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 6,
+      "source": "NER",
+      "score": 0.6083939075469971
+    }
+  },
+  {
+    "id": "hard_negative_ordinary_004",
+    "kind": "unannotated_prediction",
+    "predicted": {
+      "text": "Clément",
+      "label": "PERSONNE",
+      "start": 0,
+      "end": 7,
+      "source": "NER",
+      "score": 0.6653835773468018
+    }
+  }
+]

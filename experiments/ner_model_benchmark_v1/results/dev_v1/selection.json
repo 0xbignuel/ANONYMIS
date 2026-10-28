@@ -1,0 +1,39 @@
+{
+  "candidate_full_ontology": null,
+  "highest_full_f1": "distilcamembert",
+  "highest_common_f1": "camembert",
+  "checks": {
+    "camembert": {
+      "supports_all_four_labels": true,
+      "person_recall_maintained": true,
+      "org_recall_improved": true,
+      "fp_reduced": false,
+      "boundaries_not_increased": false,
+      "lieu_autre_recall_preserved": true,
+      "person_org_precision_preserved": false,
+      "f1_maintained": false
+    },
+    "mbert": {
+      "supports_all_four_labels": false,
+      "person_recall_maintained": false,
+      "org_recall_improved": true,
+      "fp_reduced": true,
+      "boundaries_not_increased": false,
+      "lieu_autre_recall_preserved": false,
+      "person_org_precision_preserved": false,
+      "f1_maintained": false
+    },
+    "xlmr": {
+      "supports_all_four_labels": false,
+      "person_recall_maintained": false,
+      "org_recall_improved": true,
+      "fp_reduced": false,
+      "boundaries_not_increased": false,
+      "lieu_autre_recall_preserved": false,
+      "person_org_precision_preserved": false,
+      "f1_maintained": false
+    }
+  },
+  "threshold": 0.7,
+  "scope": "DEV only; no production promotion"
+}
